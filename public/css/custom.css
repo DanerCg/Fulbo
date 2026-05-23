@@ -1,0 +1,51 @@
+:root {
+    --primary-color: #8FBC8F;
+    --secondary-color: #FFFAF0;
+    --tertiary-color: #000000;
+}
+
+body {
+    background-color: var(--secondary-color);
+    color: var(--tertiary-color);
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--primary-color) !important;
+}
+
+.navbar a {
+    color: var(--tertiary-color) !important;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: var(--primary-color);
+    min-height: 100vh;
+    color: var(--tertiary-color);
+}
+
+.sidebar a {
+    color: var(--tertiary-color);
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    padding-left: 10px;
+    transition: 0.3s;
+}
+
+/* Botones */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--tertiary-color);
+}
+
+.btn-primary:hover {
+    background-color: var(--tertiary-color);
+    border-color: var(--tertiary-color);
+    color: var(--secondary-color);
+}
