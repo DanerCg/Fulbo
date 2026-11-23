@@ -38,7 +38,7 @@
             </div>
         @endif
 
-        {{-- HEADER DE TABLA (estilo igual a usuarios) --}}
+        {{-- HEADER DE TABLA --}}
         <div class="d-flex align-items-center justify-content-between mb-3 flex-wrap gap-2">
             <div>
                 <div style="font-size:0.72rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#606060;">
@@ -46,10 +46,10 @@
                 </div>
                 <div style="font-size:1.05rem;font-weight:600;color:#f0f0eb;">
                     Gestión de Jugadores
-                    <span style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.1);
+                    <span id="badgeTotal" style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.1);
                                  color:#a0a09a;font-size:0.75rem;font-weight:400;
                                  padding:2px 10px;border-radius:100px;margin-left:8px;">
-                        {{ $jugadores->count() }} registros
+                        ... registros
                     </span>
                 </div>
             </div>
@@ -58,9 +58,9 @@
             </button>
         </div>
 
-        {{-- TABLA (con la misma clase tabla-moderna) --}}
+        {{-- TABLA --}}
         <div class="tabla-card">
-            <table id="tablaJugadores" class="tabla-moderna">
+            <table id="tablaJugadores" class="tabla-moderna" style="width:100%">
                 <thead>
                     <tr>
                         <th>ID</th>
@@ -75,191 +75,14 @@
                     </tr>
                 </thead>
                 <tbody>
-                    @foreach($jugadores as $jugador)
-                        <tr>
-                            <td style="color:#606060;font-size:0.8rem;">{{ $jugador->id }}</td>
-                            <td>
-                                <div class="avatar-jugador">
-                                    @if($jugador->foto)
-                                        <img src="{{ asset('storage/' . $jugador->foto) }}" alt="Foto">
-                                    @else
-                                        <i class="bi bi-person-circle"></i>
-                                    @endif
-                                </div>
-                            </td>
-                            <td><span style="font-weight:500;color:#f0f0eb;">{{ $jugador->nombre }}</span></td>
-                            <td style="color:#a0a09a;">{{ $jugador->apellido }}</td>
-                            <td style="color:#a0a09a;">{{ $jugador->tipo->nombre ?? '-' }}</td>
-                            <td style="color:#a0a09a;">{{ $jugador->equipo->nombre ?? '—' }}</td>
-                            <td style="color:#a0a09a;">{{ $jugador->nacionalidad ?? '—' }}</td>
-                            <td style="color:#a0a09a;">{{ $jugador->seleccion->nombre ?? $jugador->seleccion->pais ?? '—' }}</td>
-                            <td style="text-align:center;">
-                                <div style="display:flex;align-items:center;justify-content:center;gap:6px;">
-                                    <button class="accion-btn info" title="Ver detalles"
-                                            data-bs-toggle="modal" data-bs-target="#modalShow{{ $jugador->id }}">
-                                        <i class="bi bi-eye"></i>
-                                    </button>
-                                    <button class="accion-btn warning" title="Editar"
-                                            data-bs-toggle="modal" data-bs-target="#modalEdit{{ $jugador->id }}">
-                                        <i class="bi bi-pencil"></i>
-                                    </button>
-                                    <form action="{{ route('jugadores.destroy', $jugador->id) }}" method="POST" class="d-inline delete-form">
-                                        @csrf @method('DELETE')
-                                        <button type="button" class="accion-btn danger delete-btn" title="Eliminar">
-                                            <i class="bi bi-trash"></i>
-                                        </button>
-                                    </form>
-                                </div>
-                            </td>
-                        </tr>
-
-                        {{-- MODAL SHOW (estilo oscuro) --}}
-                        <div class="modal fade" id="modalShow{{ $jugador->id }}" tabindex="-1" aria-hidden="true">
-                            <div class="modal-dialog modal-dialog-centered">
-                                <div class="modal-content modal-dark">
-                                    <div class="modal-header-custom">
-                                        <div style="display:flex;align-items:center;gap:12px;">
-                                            <div class="avatar-jugador lg">
-                                                @if($jugador->foto)
-                                                    <img src="{{ asset('storage/' . $jugador->foto) }}" alt="Foto">
-                                                @else
-                                                    <i class="bi bi-person-circle"></i>
-                                                @endif
-                                            </div>
-                                            <div>
-                                                <div style="font-weight:600;font-size:1rem;color:#f0f0eb;">{{ $jugador->nombre }} {{ $jugador->apellido }}</div>
-                                                <div style="font-size:0.78rem;color:#606060;">
-                                                    {{ $jugador->tipo->nombre ?? 'Sin tipo' }}
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <button type="button" class="modal-close-btn" data-bs-dismiss="modal">
-                                            <i class="bi bi-x-lg"></i>
-                                        </button>
-                                    </div>
-                                    <div class="modal-body-custom">
-                                        <div class="info-row">
-                                            <span class="info-lbl"><i class="bi bi-tag"></i> Nombre completo</span>
-                                            <span class="info-val">{{ $jugador->nombre }} {{ $jugador->apellido }}</span>
-                                        </div>
-                                        <div class="info-row">
-                                            <span class="info-lbl"><i class="bi bi-building"></i> Equipo</span>
-                                            <span class="info-val">{{ $jugador->equipo->nombre ?? 'Sin equipo' }}</span>
-                                        </div>
-                                        <div class="info-row">
-                                            <span class="info-lbl"><i class="bi bi-flag"></i> Nacionalidad</span>
-                                            <span class="info-val">{{ $jugador->nacionalidad ?? '—' }}</span>
-                                        </div>
-                                        <div class="info-row">
-                                            <span class="info-lbl"><i class="bi bi-globe2"></i> Selección</span>
-                                            <span class="info-val">{{ $jugador->seleccion->nombre ?? $jugador->seleccion->pais ?? 'Sin selección' }}</span>
-                                        </div>
-                                        <div class="info-row">
-                                            <span class="info-lbl"><i class="bi bi-calendar"></i> Registrado</span>
-                                            <span class="info-val">{{ $jugador->created_at->format('d/m/Y H:i') }}</span>
-                                        </div>
-                                        @if($jugador->updated_at)
-                                        <div class="info-row" style="border:none;">
-                                            <span class="info-lbl"><i class="bi bi-clock-history"></i> Actualizado</span>
-                                            <span class="info-val">{{ $jugador->updated_at->format('d/m/Y H:i') }}</span>
-                                        </div>
-                                        @endif
-                                    </div>
-                                    <div class="modal-footer-custom">
-                                        <button class="btn-modal-sec" data-bs-dismiss="modal">Cerrar</button>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        {{-- MODAL EDIT (estilo oscuro) --}}
-                        <div class="modal fade" id="modalEdit{{ $jugador->id }}" tabindex="-1" aria-hidden="true">
-                            <div class="modal-dialog modal-lg modal-dialog-centered">
-                                <div class="modal-content modal-dark">
-                                    <div class="modal-header-custom" style="background:rgba(234,179,8,0.08);border-bottom-color:rgba(234,179,8,0.15);">
-                                        <div style="display:flex;align-items:center;gap:10px;">
-                                            <i class="bi bi-pencil-square" style="color:#fde047;"></i>
-                                            <span style="font-weight:600;color:#f0f0eb;">Editar Jugador — {{ $jugador->nombre }}</span>
-                                        </div>
-                                        <button type="button" class="modal-close-btn" data-bs-dismiss="modal">
-                                            <i class="bi bi-x-lg"></i>
-                                        </button>
-                                    </div>
-                                    <form action="{{ route('jugadores.update', $jugador->id) }}" method="POST" enctype="multipart/form-data">
-                                        @csrf @method('PUT')
-                                        <div class="modal-body-custom">
-                                            <div class="row g-3">
-                                                <div class="col-md-6">
-                                                    <label class="form-label-custom">Nombre</label>
-                                                    <input type="text" name="nombre" class="form-input-custom" value="{{ $jugador->nombre }}" required>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <label class="form-label-custom">Apellido</label>
-                                                    <input type="text" name="apellido" class="form-input-custom" value="{{ $jugador->apellido }}" required>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <label class="form-label-custom">Tipo de Jugador</label>
-                                                    <select name="tipo_jugador_id" class="form-input-custom" required>
-                                                        @foreach($tipos as $tipo)
-                                                            <option value="{{ $tipo->id }}" {{ $jugador->tipo_jugador_id == $tipo->id ? 'selected' : '' }}>{{ $tipo->nombre }}</option>
-                                                        @endforeach
-                                                    </select>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <label class="form-label-custom">Equipo</label>
-                                                    <select name="equipo_id" class="form-input-custom">
-                                                        <option value="">-- Sin equipo --</option>
-                                                        @foreach($equipos as $equipo)
-                                                            <option value="{{ $equipo->id }}" {{ $jugador->equipo_id == $equipo->id ? 'selected' : '' }}>{{ $equipo->nombre }}</option>
-                                                        @endforeach
-                                                    </select>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <label class="form-label-custom">Nacionalidad</label>
-                                                    <input type="text" name="nacionalidad" class="form-input-custom" value="{{ $jugador->nacionalidad }}" placeholder="Ej: España, Brasil">
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <label class="form-label-custom">Selección nacional</label>
-                                                    <select name="seleccion_id" class="form-input-custom">
-                                                        <option value="">— Sin selección —</option>
-                                                        @foreach($selecciones as $sel)
-                                                            <option value="{{ $sel->id }}" {{ $jugador->seleccion_id == $sel->id ? 'selected' : '' }}>{{ $sel->nombre ?? $sel->pais }}</option>
-                                                        @endforeach
-                                                    </select>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <label class="form-label-custom">Foto actual</label>
-                                                    @if($jugador->foto)
-                                                        <div class="avatar-jugador" style="width:60px;height:60px;">
-                                                            <img src="{{ asset('storage/' . $jugador->foto) }}" alt="Foto">
-                                                        </div>
-                                                    @else
-                                                        <span class="text-muted">Sin foto</span>
-                                                    @endif
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <label class="form-label-custom">Actualizar foto</label>
-                                                    <input type="file" name="foto" class="form-input-custom" accept="image/*">
-                                                    <div class="small text-muted mt-1">Máx. 2MB. Deja vacío para mantener.</div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="modal-footer-custom">
-                                            <button type="button" class="btn-modal-sec" data-bs-dismiss="modal">Cancelar</button>
-                                            <button type="submit" class="btn-modal-pri">Guardar cambios</button>
-                                        </div>
-                                    </form>
-                                </div>
-                            </div>
-                        </div>
-                    @endforeach
+                    {{-- Vacío a propósito: DataTables la llena vía AJAX (server-side) --}}
                 </tbody>
             </table>
         </div>
 
     </div>
 
-    {{-- MODAL CREATE (estilo oscuro) --}}
+    {{-- MODAL CREATE --}}
     <div class="modal fade" id="modalCreateJugador" tabindex="-1" aria-hidden="true">
         <div class="modal-dialog modal-lg modal-dialog-centered">
             <div class="modal-content modal-dark">
@@ -331,9 +154,120 @@
         </div>
     </div>
 
+    {{-- MODAL SHOW (compartido, se llena por JS) --}}
+    <div class="modal fade" id="modalShowJugador" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal-dark">
+                <div class="modal-header-custom">
+                    <div style="display:flex;align-items:center;gap:12px;">
+                        <div class="avatar-jugador lg" id="showFotoWrap">
+                            <i class="bi bi-person-circle"></i>
+                        </div>
+                        <div>
+                            <div style="font-weight:600;font-size:1rem;color:#f0f0eb;" id="showNombreCompleto"></div>
+                            <div style="font-size:0.78rem;color:#606060;" id="showTipo"></div>
+                        </div>
+                    </div>
+                    <button type="button" class="modal-close-btn" data-bs-dismiss="modal">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+                </div>
+                <div class="modal-body-custom">
+                    <div class="info-row">
+                        <span class="info-lbl"><i class="bi bi-building"></i> Equipo</span>
+                        <span class="info-val" id="showEquipo"></span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-lbl"><i class="bi bi-flag"></i> Nacionalidad</span>
+                        <span class="info-val" id="showNacionalidad"></span>
+                    </div>
+                    <div class="info-row" style="border:none;">
+                        <span class="info-lbl"><i class="bi bi-globe2"></i> Selección</span>
+                        <span class="info-val" id="showSeleccion"></span>
+                    </div>
+                </div>
+                <div class="modal-footer-custom">
+                    <button class="btn-modal-sec" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    {{-- MODAL EDIT (compartido, se llena por JS) --}}
+    <div class="modal fade" id="modalEditJugador" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content modal-dark">
+                <div class="modal-header-custom" style="background:rgba(234,179,8,0.08);border-bottom-color:rgba(234,179,8,0.15);">
+                    <div style="display:flex;align-items:center;gap:10px;">
+                        <i class="bi bi-pencil-square" style="color:#fde047;"></i>
+                        <span style="font-weight:600;color:#f0f0eb;">Editar Jugador</span>
+                    </div>
+                    <button type="button" class="modal-close-btn" data-bs-dismiss="modal">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+                </div>
+                <form id="formEditJugador" method="POST" enctype="multipart/form-data">
+                    @csrf
+                    <input type="hidden" name="_method" value="PUT">
+                    <div class="modal-body-custom">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label-custom">Nombre</label>
+                                <input type="text" name="nombre" id="editNombre" class="form-input-custom" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label-custom">Apellido</label>
+                                <input type="text" name="apellido" id="editApellido" class="form-input-custom" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label-custom">Tipo de Jugador</label>
+                                <select name="tipo_jugador_id" id="editTipo" class="form-input-custom" required>
+                                    @foreach($tipos as $tipo)
+                                        <option value="{{ $tipo->id }}">{{ $tipo->nombre }}</option>
+                                    @endforeach
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label-custom">Equipo</label>
+                                <select name="equipo_id" id="editEquipo" class="form-input-custom">
+                                    <option value="">-- Sin equipo --</option>
+                                    @foreach($equipos as $equipo)
+                                        <option value="{{ $equipo->id }}">{{ $equipo->nombre }}</option>
+                                    @endforeach
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label-custom">Nacionalidad</label>
+                                <input type="text" name="nacionalidad" id="editNacionalidad" class="form-input-custom">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label-custom">Selección nacional</label>
+                                <select name="seleccion_id" id="editSeleccion" class="form-input-custom">
+                                    <option value="">— Sin selección —</option>
+                                    @foreach($selecciones as $sel)
+                                        <option value="{{ $sel->id }}">{{ $sel->nombre ?? $sel->pais }}</option>
+                                    @endforeach
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label-custom">Actualizar foto</label>
+                                <input type="file" name="foto" class="form-input-custom" accept="image/*">
+                                <div class="small text-muted mt-1">Máx. 2MB. Deja vacío para mantener.</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer-custom">
+                        <button type="button" class="btn-modal-sec" data-bs-dismiss="modal">Cancelar</button>
+                        <button type="submit" class="btn-modal-pri">Guardar cambios</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
     @push('styles')
     <style>
-        /* ── Botón nuevo (idéntico a usuarios) ─────────────────── */
+        /* ── Botón nuevo ─────────────────── */
         .btn-nuevo {
             background: #1a7a3c;
             color: #fff;
@@ -351,7 +285,7 @@
         }
         .btn-nuevo:hover { background: #23a352; transform: translateY(-1px); }
 
-        /* ── Tabla (mismo estilo que usuarios) ──────────────────── */
+        /* ── Tabla ──────────────────── */
         .tabla-card {
             background: #111;
             border: 1px solid rgba(255,255,255,0.06);
@@ -382,7 +316,7 @@
         .tabla-moderna tbody tr:last-child td { border-bottom: none; }
         .tabla-moderna tbody tr:hover td { background: rgba(255,255,255,0.02); }
 
-        /* ── Avatar para foto (circular, similar a avatar-user) ─── */
+        /* ── Avatar ─── */
         .avatar-jugador {
             width: 40px; height: 40px;
             border-radius: 50%;
@@ -406,7 +340,7 @@
             object-fit: cover;
         }
 
-        /* ── Botones de acción (mismos que usuarios) ────────────── */
+        /* ── Botones de acción ────────────── */
         .accion-btn {
             width: 32px; height: 32px;
             border-radius: 8px;
@@ -422,7 +356,7 @@
         .accion-btn.warning:hover { background: rgba(234,179,8,0.15); border-color: rgba(234,179,8,0.3); color: #fde047; }
         .accion-btn.danger:hover  { background: rgba(220,38,38,0.15); border-color: rgba(220,38,38,0.3); color: #f87171; }
 
-        /* ── Modales oscuros (idénticos) ───────────────────────── */
+        /* ── Modales oscuros ───────────────────────── */
         .modal-dark {
             background: #161616 !important;
             border: 1px solid rgba(255,255,255,0.08) !important;
@@ -551,7 +485,7 @@
         }
         .btn-modal-pri:hover { background: #23a352; }
 
-        /* Personalización de DataTables para que combine con el modo oscuro */
+        /* Personalización de DataTables para modo oscuro */
         .dataTables_wrapper .dataTables_filter input,
         .dataTables_wrapper .dataTables_length select {
             background: #1e1e1e;
@@ -624,7 +558,52 @@
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script>
         $(document).ready(function () {
-            $('#tablaJugadores').DataTable({
+
+            const tabla = $('#tablaJugadores').DataTable({
+                processing: true,
+                serverSide: true, // ← búsqueda y paginación ahora las resuelve el backend
+                ajax: {
+                    url: "{{ route('jugadores.data') }}",
+                    type: "GET",
+                    dataSrc: function (json) {
+                        $('#badgeTotal').text(json.recordsTotal + ' registros');
+                        return json.data;
+                    }
+                },
+                columns: [
+                    { data: 'id' },
+                    {
+                        data: 'foto',
+                        orderable: false,
+                        render: function (foto) {
+                            return `<div class="avatar-jugador">${
+                                foto ? `<img src="${foto}" alt="Foto">` : '<i class="bi bi-person-circle"></i>'
+                            }</div>`;
+                        }
+                    },
+                    { data: 'nombre' },
+                    { data: 'apellido' },
+                    { data: 'tipo' },
+                    { data: 'equipo' },
+                    { data: 'nacionalidad' },
+                    { data: 'seleccion' },
+                    {
+                        data: null,
+                        orderable: false,
+                        render: function (row) {
+                            return `
+                                <div style="display:flex;align-items:center;justify-content:center;gap:6px;">
+                                    <button class="accion-btn info btn-show" data-id="${row.id}" title="Ver detalles"><i class="bi bi-eye"></i></button>
+                                    <button class="accion-btn warning btn-edit" data-id="${row.id}" title="Editar"><i class="bi bi-pencil"></i></button>
+                                    <button class="accion-btn danger btn-delete" data-id="${row.id}" data-nombre="${row.nombre}" title="Eliminar"><i class="bi bi-trash"></i></button>
+                                </div>`;
+                        }
+                    }
+                ],
+                language: {
+                    url: "https://cdn.datatables.net/plug-ins/1.13.6/i18n/es-ES.json"
+                },
+                pageLength: 15,
                 dom: 'Bfrtip',
                 buttons: [
                     {
@@ -645,21 +624,101 @@
                         className: 'btn btn-dark btn-sm'
                     }
                 ],
-                language: {
-                    url: "https://cdn.datatables.net/plug-ins/1.13.6/i18n/es-ES.json"
-                },
-                pageLength: 15,
-                ordering: true,
-                responsive: true
+                initComplete: function () {
+                    // Debounce: espera 400ms tras dejar de escribir antes de golpear el backend
+                    let timer;
+                    $('.dataTables_filter input')
+                        .off('keyup.DT input.DT')
+                        .on('keyup', function () {
+                            clearTimeout(timer);
+                            const value = this.value;
+                            timer = setTimeout(() => tabla.search(value).draw(), 400);
+                        });
+                }
             });
-        });
 
-        // Confirmación de eliminación (SweetAlert oscuro, igual que en usuarios)
-        document.querySelectorAll('.delete-btn').forEach(btn => {
-            btn.addEventListener('click', function() {
-                const form = this.closest('form');
-                const row = this.closest('tr');
-                const nombre = row.querySelector('td:nth-child(3) span')?.innerText || 'este jugador';
+            // 👀 Ver detalles
+            $('#tablaJugadores').on('click', '.btn-show', function () {
+                const id = $(this).data('id');
+                fetch(`/jugadores/${id}`, {
+                    headers: { 'Accept': 'application/json', 'X-Requested-With': 'XMLHttpRequest' }
+                })
+                .then(r => r.json())
+                .then(j => {
+                    $('#showNombreCompleto').text(`${j.nombre} ${j.apellido}`);
+                    $('#showTipo').text(j.tipo?.nombre ?? 'Sin tipo');
+                    $('#showEquipo').text(j.equipo?.nombre ?? 'Sin equipo');
+                    $('#showNacionalidad').text(j.nacionalidad ?? '—');
+                    $('#showSeleccion').text(j.seleccion?.nombre ?? j.seleccion?.pais ?? 'Sin selección');
+                    $('#showFotoWrap').html(j.foto
+                        ? `<img src="/storage/${j.foto}" alt="Foto">`
+                        : '<i class="bi bi-person-circle"></i>');
+                    new bootstrap.Modal('#modalShowJugador').show();
+                });
+            });
+
+            // ✏️ Editar: precarga el formulario
+            $('#tablaJugadores').on('click', '.btn-edit', function () {
+                const id = $(this).data('id');
+                fetch(`/jugadores/${id}`, {
+                    headers: { 'Accept': 'application/json', 'X-Requested-With': 'XMLHttpRequest' }
+                })
+                .then(r => r.json())
+                .then(j => {
+                    $('#formEditJugador').attr('action', `/jugadores/${id}`);
+                    $('#editNombre').val(j.nombre);
+                    $('#editApellido').val(j.apellido);
+                    $('#editTipo').val(j.tipo_jugador_id);
+                    $('#editEquipo').val(j.equipo_id ?? '');
+                    $('#editNacionalidad').val(j.nacionalidad ?? '');
+                    $('#editSeleccion').val(j.seleccion_id ?? '');
+                    new bootstrap.Modal('#modalEditJugador').show();
+                });
+            });
+
+            // 💾 Guardar edición vía AJAX
+            $('#formEditJugador').on('submit', function (e) {
+                e.preventDefault();
+                const form = this;
+                const formData = new FormData(form);
+
+                fetch(form.action, {
+                    method: 'POST', // Laravel usa _method=PUT (spoofing) dentro del formData
+                    headers: {
+                        'X-CSRF-TOKEN': '{{ csrf_token() }}',
+                        'Accept': 'application/json'
+                    },
+                    body: formData
+                })
+                .then(r => r.json())
+                .then(res => {
+                    bootstrap.Modal.getInstance(document.getElementById('modalEditJugador')).hide();
+                    tabla.ajax.reload(null, false);
+                    Swal.fire({
+                        icon: 'success',
+                        title: 'Actualizado',
+                        text: 'Jugador actualizado correctamente.',
+                        background: '#161616',
+                        color: '#f0f0eb',
+                        confirmButtonColor: '#1a7a3c'
+                    });
+                })
+                .catch(() => {
+                    Swal.fire({
+                        icon: 'error',
+                        title: 'Error',
+                        text: 'No se pudo actualizar el jugador.',
+                        background: '#161616',
+                        color: '#f0f0eb',
+                        confirmButtonColor: '#dc2626'
+                    });
+                });
+            });
+
+            // 🗑️ Eliminar
+            $('#tablaJugadores').on('click', '.btn-delete', function () {
+                const id = $(this).data('id');
+                const nombre = $(this).data('nombre');
                 Swal.fire({
                     title: '¿Eliminar jugador?',
                     html: `Estás a punto de eliminar a <strong>${nombre}</strong><br><span style="color:#f87171;">Esta acción no se puede deshacer.</span>`,
@@ -680,7 +739,25 @@
                             background: '#161616',
                             didOpen: () => Swal.showLoading()
                         });
-                        form.submit();
+
+                        fetch(`/jugadores/${id}`, {
+                            method: 'DELETE',
+                            headers: {
+                                'X-CSRF-TOKEN': '{{ csrf_token() }}',
+                                'Accept': 'application/json'
+                            }
+                        })
+                        .then(r => r.json())
+                        .then(() => {
+                            tabla.ajax.reload(null, false);
+                            Swal.fire({
+                                icon: 'success',
+                                title: 'Eliminado',
+                                background: '#161616',
+                                color: '#f0f0eb',
+                                confirmButtonColor: '#1a7a3c'
+                            });
+                        });
                     }
                 });
             });

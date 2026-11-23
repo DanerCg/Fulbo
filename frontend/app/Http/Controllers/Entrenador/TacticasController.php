@@ -11,6 +11,7 @@ use App\Models\TipoJugador;
 use App\Models\EstiloOfensivo;
 use App\Models\EstiloDefensivo;
 use App\Models\Jugador;
+use App\Models\RolBalonParado;
 use Illuminate\Http\Request;
 
 class TacticasController extends Controller
@@ -68,11 +69,22 @@ class TacticasController extends Controller
         if (!$equipo) abort(403);
 
         $request->validate([
-            'nombre'    => 'required|string|max:100',
-            'posiciones'=> 'nullable|string',
+            'nombre'               => 'required|string|max:100',
+            'descripcion'          => 'nullable|string',
+            'posiciones'           => 'nullable|string',
+            'alineacion_id'        => 'nullable|integer|exists:alineaciones,id',
+            'estilo_ofensivo_id'   => 'nullable|integer|exists:estilos_ofensivos,id',
+            'estilo_defensivo_id'  => 'nullable|integer|exists:estilos_defensivos,id',
+            'linea_defensiva'      => 'nullable|integer|min:1|max:5',
+
+            'rol_faltas'           => 'nullable|integer|exists:jugadores,id',
+            'rol_penales'          => 'nullable|integer|exists:jugadores,id',
+            'rol_corner_derecho'   => 'nullable|integer|exists:jugadores,id',
+            'rol_corner_izquierdo' => 'nullable|integer|exists:jugadores,id',
         ]);
 
-        TacticaPredefinida::create([
+        // Crear táctica
+        $tactica = TacticaPredefinida::create([
             'nombre'              => $request->nombre,
             'descripcion'         => $request->descripcion,
             'equipo_id'           => $equipo->id,
@@ -81,7 +93,26 @@ class TacticasController extends Controller
             'estilo_defensivo_id' => $request->estilo_defensivo_id,
             'linea_defensiva'     => $request->linea_defensiva ?? 3,
             'posiciones'          => $request->posiciones,
+            'creada_por'          => Auth::id(),
         ]);
+
+        // Guardar roles de balón parado
+        $roles = [
+            'faltas'           => $request->rol_faltas,
+            'penales'          => $request->rol_penales,
+            'corner_derecho'   => $request->rol_corner_derecho,
+            'corner_izquierdo' => $request->rol_corner_izquierdo,
+        ];
+
+        foreach ($roles as $tipo => $jugadorId) {
+            if ($jugadorId) {
+                RolBalonParado::create([
+                    'tactica_predefinida_id' => $tactica->id,
+                    'jugador_id'             => $jugadorId,
+                    'tipo_rol'               => $tipo,
+                ]);
+            }
+        }
 
         return redirect()->route('entrenador.tacticas.index')
             ->with('success', 'Táctica creada correctamente.');
@@ -103,9 +134,14 @@ class TacticasController extends Controller
                                 ->where('equipo_id', $equipo->id)
                                 ->get();
 
+        // Roles de balón parado ya guardados, indexados por tipo
+        $roles = RolBalonParado::where('tactica_predefinida_id', $tactica->id)
+            ->get()
+            ->keyBy('tipo_rol');
+
         return view('entrenador.tacticas.edit', compact(
             'equipo', 'tactica', 'equipos', 'alineaciones',
-            'estilosOfensivos', 'estilosDefensivos', 'jugadores'
+            'estilosOfensivos', 'estilosDefensivos', 'jugadores', 'roles'
         ));
     }
 
@@ -115,6 +151,21 @@ class TacticasController extends Controller
         $tactica = TacticaPredefinida::findOrFail($id);
 
         if ($tactica->equipo_id !== $equipo->id) abort(403);
+
+        $request->validate([
+            'nombre'               => 'required|string|max:100',
+            'descripcion'          => 'nullable|string',
+            'posiciones'           => 'nullable|string',
+            'alineacion_id'        => 'nullable|integer|exists:alineaciones,id',
+            'estilo_ofensivo_id'   => 'nullable|integer|exists:estilos_ofensivos,id',
+            'estilo_defensivo_id'  => 'nullable|integer|exists:estilos_defensivos,id',
+            'linea_defensiva'      => 'nullable|integer|min:1|max:5',
+
+            'rol_faltas'           => 'nullable|integer|exists:jugadores,id',
+            'rol_penales'          => 'nullable|integer|exists:jugadores,id',
+            'rol_corner_derecho'   => 'nullable|integer|exists:jugadores,id',
+            'rol_corner_izquierdo' => 'nullable|integer|exists:jugadores,id',
+        ]);
 
         $tactica->update([
             'nombre'              => $request->nombre,
@@ -126,6 +177,26 @@ class TacticasController extends Controller
             'posiciones'          => $request->posiciones,
         ]);
 
+        // Actualizar roles de balón parado — borrar y volver a crear
+        $roles = [
+            'faltas'           => $request->rol_faltas,
+            'penales'          => $request->rol_penales,
+            'corner_derecho'   => $request->rol_corner_derecho,
+            'corner_izquierdo' => $request->rol_corner_izquierdo,
+        ];
+
+        RolBalonParado::where('tactica_predefinida_id', $tactica->id)->delete();
+
+        foreach ($roles as $tipo => $jugadorId) {
+            if ($jugadorId) {
+                RolBalonParado::create([
+                    'tactica_predefinida_id' => $tactica->id,
+                    'jugador_id'             => $jugadorId,
+                    'tipo_rol'               => $tipo,
+                ]);
+            }
+        }
+
         return redirect()->route('entrenador.tacticas.index')
             ->with('success', 'Táctica actualizada correctamente.');
     }
@@ -136,6 +207,9 @@ class TacticasController extends Controller
         $tactica = TacticaPredefinida::findOrFail($id);
 
         if ($tactica->equipo_id !== $equipo->id) abort(403);
+
+        // Eliminar roles de balón parado asociados
+        RolBalonParado::where('tactica_predefinida_id', $tactica->id)->delete();
 
         $tactica->delete();
 

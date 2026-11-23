@@ -81,8 +81,10 @@ Route::middleware(['auth'])->group(function () {
     Route::resource('alineaciones', AlineacionesController::class)
         ->parameters(['alineaciones' => 'alineacion']);
 
-    Route::resource('jugadores', JugadorController::class)
-        ->parameters(['jugadores' => 'jugador']);
+Route::get('/jugadores/data', [JugadorController::class, 'data'])->name('jugadores.data');
+
+Route::resource('jugadores', JugadorController::class)
+    ->parameters(['jugadores' => 'jugador']);
 
     Route::resource('tipos-jugadores', TipoJugadorController::class)
         ->parameters(['tipos-jugadores' => 'tipo']);

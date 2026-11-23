@@ -6,55 +6,71 @@ use App\Models\Jugador;
 use App\Models\TipoJugador;
 use App\Models\Equipo;
 use App\Models\TipoEstadistica;
-use App\Models\Seleccion;              // ✅ NUEVO
+use App\Models\Seleccion;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
-use Illuminate\Support\Facades\Storage; // ✅ NUEVO
+use Illuminate\Support\Facades\Storage;
 
 class JugadorController extends Controller
 {
-    // 📋 Mostrar lista de jugadores
+    // 📋 Mostrar vista (ya NO carga todos los jugadores, eso lo hace data())
     public function index()
     {
-        $jugadores = Jugador::with(['tipo', 'equipo', 'seleccion'])->get(); // ✅ incluye selección
-
-        $estadisticasPromedio = DB::table('estadisticas_jugador_partido')
-            ->select(
-                'jugador_id',
-                'tipo_estadistica_id',
-                DB::raw("
-                    AVG(
-                        CASE
-                            WHEN valor ~ E'^\\d+\\/\\d+$' THEN
-                                (CAST(split_part(valor, '/', 1) AS DECIMAL)
-                                / NULLIF(CAST(split_part(valor, '/', 2) AS DECIMAL), 0)) * 100
-                            WHEN valor ~ E'^\\d+(\\.\\d+)?$' THEN CAST(valor AS DECIMAL)
-                            ELSE NULL
-                        END
-                    ) AS promedio
-                "),
-                DB::raw('COUNT(DISTINCT partido_id) AS partidos')
-            )
-            ->groupBy('jugador_id', 'tipo_estadistica_id')
-            ->get()
-            ->groupBy('jugador_id');
-
-        $tipos            = TipoJugador::orderBy('nombre')->get();
-        $equipos          = Equipo::orderBy('nombre')->get();
+        $tipos             = TipoJugador::orderBy('nombre')->get();
+        $equipos           = Equipo::orderBy('nombre')->get();
         $tiposEstadisticas = TipoEstadistica::pluck('nombre', 'id');
-        $selecciones      = Seleccion::orderBy('pais')->get(); // ✅ para selects (crear/editar)
+        $selecciones       = Seleccion::orderBy('pais')->get();
 
         return view('jugadores.index', compact(
-            'jugadores',
-            'estadisticasPromedio',
             'tiposEstadisticas',
             'tipos',
             'equipos',
-            'selecciones'  // ✅
+            'selecciones'
         ));
     }
 
-    // 🆕 Guardar jugador nuevo
+    // 🔍 Endpoint para DataTables server-side (con búsqueda heurística)
+    public function data(Request $request)
+    {
+        $draw   = (int) $request->input('draw');
+        $start  = (int) $request->input('start', 0);
+        $length = (int) $request->input('length', 15);
+        $buscar = $request->input('search.value');
+
+        $totalRegistros = Jugador::count();
+
+        if (!empty($buscar)) {
+            $query     = Jugador::busquedaHeuristica($buscar)->with(['tipo', 'equipo', 'seleccion']);
+            $filtrados = (clone $query)->count();
+        } else {
+            $query     = Jugador::with(['tipo', 'equipo', 'seleccion'])->orderBy('id', 'desc');
+            $filtrados = $totalRegistros;
+        }
+
+        $jugadores = $query->skip($start)->take($length)->get();
+
+        $data = $jugadores->map(function ($j) {
+            return [
+                'id'              => $j->id,
+                'foto'            => $j->foto ? asset('storage/' . $j->foto) : null,
+                'nombre'          => $j->nombre,
+                'apellido'        => $j->apellido,
+                'tipo'            => $j->tipo->nombre ?? '-',
+                'equipo'          => $j->equipo->nombre ?? '—',
+                'nacionalidad'    => $j->nacionalidad ?? '—',
+                'seleccion'       => $j->seleccion->nombre ?? $j->seleccion->pais ?? '—',
+            ];
+        });
+
+        return response()->json([
+            'draw'            => $draw,
+            'recordsTotal'    => $totalRegistros,
+            'recordsFiltered' => $filtrados,
+            'data'            => $data,
+        ]);
+    }
+
+    // 🆕 Guardar jugador nuevo (sin cambios en la lógica)
     public function store(Request $request)
     {
         $data = $request->validate([
@@ -69,7 +85,6 @@ class JugadorController extends Controller
             'foto'            => 'nullable|image|max:2048',
         ]);
 
-        // decode habilidades si viene en json
         if (!empty($data['habilidades'])) {
             $decoded = json_decode($data['habilidades'], true);
             $data['habilidades'] = json_last_error() === JSON_ERROR_NONE ? $decoded : null;
@@ -77,34 +92,28 @@ class JugadorController extends Controller
             $data['habilidades'] = null;
         }
 
-        // ✅ manejar foto
         if ($request->hasFile('foto')) {
             $data['foto'] = $request->file('foto')->store('jugadores', 'public');
         }
 
-        // Crear jugador
         $jugador = Jugador::create($data);
 
-        // 🔥 SI EL JUGADOR SE CREA DESDE EL MODAL DEL EQUIPO
         if ($request->redirect === 'desde_equipo') {
-
             return redirect()
                 ->back()
                 ->with('success_modal', 'Jugador registrado correctamente. Puedes agregar otro.')
                 ->with('equipo_creado_id', $data['equipo_id']);
         }
 
-        // 🔥 FLUJO NORMAL
         return redirect()
             ->route('jugadores.index')
             ->with('success', 'Jugador creado correctamente.');
     }
 
-
-    // 👀 Mostrar un jugador con estadísticas
-    public function show(Jugador $jugador)
+    // 👀 Mostrar un jugador — ahora responde JSON si es AJAX (para el modal "Ver")
+    public function show(Request $request, Jugador $jugador)
     {
-        $jugador->load(['tipo', 'equipo', 'seleccion']); // ✅ incluye selección
+        $jugador->load(['tipo', 'equipo', 'seleccion']);
 
         $rawStats = DB::table('estadisticas_jugador_partido')
             ->join('tipos_estadisticas', 'estadisticas_jugador_partido.tipo_estadistica_id', '=', 'tipos_estadisticas.id')
@@ -149,20 +158,25 @@ class JugadorController extends Controller
                 ];
             });
 
+        // 🔑 Nuevo: si viene del fetch() del modal, devolvemos JSON
+        if ($request->wantsJson() || $request->ajax()) {
+            return response()->json($jugador);
+        }
+
         return view('jugadores.show', compact('jugador', 'estadisticasPromedio'));
     }
 
-    // ✏️ Editar jugador
+    // ✏️ Editar jugador (vista clásica, ya no se usa desde el nuevo index, pero la dejamos por si acaso)
     public function edit(Jugador $jugador)
     {
         $tipos       = TipoJugador::orderBy('nombre')->get();
         $equipos     = Equipo::orderBy('nombre')->get();
-        $selecciones = Seleccion::orderBy('pais')->get(); // ✅ para select de selección
+        $selecciones = Seleccion::orderBy('pais')->get();
 
         return view('jugadores.edit', compact('jugador', 'tipos', 'equipos', 'selecciones'));
     }
 
-    // 🔄 Actualizar jugador
+    // 🔄 Actualizar jugador — ahora responde JSON si es AJAX
     public function update(Request $request, Jugador $jugador)
     {
         $data = $request->validate([
@@ -177,32 +191,36 @@ class JugadorController extends Controller
             'foto'            => 'nullable|image|max:2048',
         ]);
 
-        // ✅ manejar foto (reemplazo)
         if ($request->hasFile('foto')) {
-
             if ($jugador->foto && Storage::disk('public')->exists($jugador->foto)) {
                 Storage::disk('public')->delete($jugador->foto);
             }
-
             $data['foto'] = $request->file('foto')->store('jugadores', 'public');
         }
 
         $jugador->update($data);
+
+        if ($request->wantsJson() || $request->ajax()) {
+            return response()->json(['success' => true, 'jugador' => $jugador]);
+        }
 
         return redirect()
             ->route('jugadores.index')
             ->with('success', 'Jugador actualizado correctamente.');
     }
 
-    // 🗑️ Eliminar jugador
-    public function destroy(Jugador $jugador)
+    // 🗑️ Eliminar jugador — ahora responde JSON si es AJAX
+    public function destroy(Request $request, Jugador $jugador)
     {
-        // ✅ borrar foto si existe
         if ($jugador->foto && Storage::disk('public')->exists($jugador->foto)) {
             Storage::disk('public')->delete($jugador->foto);
         }
 
         $jugador->delete();
+
+        if ($request->wantsJson() || $request->ajax()) {
+            return response()->json(['success' => true]);
+        }
 
         return redirect()
             ->route('jugadores.index')

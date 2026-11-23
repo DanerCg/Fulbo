@@ -64,4 +64,17 @@ class Jugador extends Model
 {
     return $this->belongsTo(TipoJugador::class, 'tipo_jugador_id');
 }
+
+public function scopeBusquedaHeuristica($query, string $termino)
+{
+    return $query
+        ->selectRaw("jugadores.*, similarity(nombre || ' ' || apellido, ?) as score", [$termino])
+        ->whereRaw("
+            levenshtein(lower(nombre), lower(?)) <= 1
+            OR levenshtein(lower(apellido), lower(?)) <= 1
+            OR levenshtein(lower(nombre || ' ' || apellido), lower(?)) <= 1
+            OR similarity(nombre || ' ' || apellido, ?) > 0.3
+        ", [$termino, $termino, $termino, $termino])
+        ->orderByDesc('score');
+}
 }

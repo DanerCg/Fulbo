@@ -10,4 +10,6 @@ backend/.env
 
 # Archivos temporales
 *.log
-.DS_Store
+.DS_Store__pycache__/ 
+*.pyc 
+recomendador_basico.zip 

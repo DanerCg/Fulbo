@@ -1,0 +1,721 @@
+torneo,equipo_local,equipo_visitante,tiros_totales_local,tiros_a_puerta_local,goles_local,corners_local,posesion_pct_local,pases_totales_local,pases_completados_local,faltas_local,tarjetas_amarillas_local,tarjetas_rojas_local,fueras_de_juego_local,es_local_local,formacion_local,estilo_local,tiros_totales_visitante,tiros_a_puerta_visitante,goles_visitante,corners_visitante,posesion_pct_visitante,pases_totales_visitante,pases_completados_visitante,faltas_visitante,tarjetas_amarillas_visitante,tarjetas_rojas_visitante,fueras_de_juego_visitante,es_local_visitante,formacion_visitante,estilo_visitante,resultado
+Apertura_2024,The Strongest,San Antonio Bulo Bulo,19,9,5,8,57,441,315,14,2,1,3,1,4-3-3,presion_alta,21,6,2,1,43,527,361,12,1,0,3,0,4-3-3,directo,Victoria_Local
+Apertura_2024,The Strongest,Real Tomayapo,17,7,3,8,61,477,365,11,1,0,4,1,4-3-3,presion_alta,18,5,0,6,39,451,326,10,0,0,2,0,5-3-2,directo,Victoria_Local
+Apertura_2024,The Strongest,Real Santa Cruz,19,7,2,5,59,516,440,11,1,0,3,1,3-5-2,presion_alta,10,4,1,5,41,392,321,15,2,0,1,0,5-3-2,directo,Victoria_Local
+Apertura_2024,The Strongest,Aurora,19,9,1,5,50,592,493,10,0,0,6,1,4-4-2,presion_alta,13,4,1,6,50,514,401,6,1,0,4,0,4-4-2,bloque_medio,Empate
+Apertura_2024,The Strongest,Nacional Potosi,21,6,1,8,60,370,269,8,1,0,4,1,4-3-3,presion_alta,16,5,2,9,40,437,320,13,1,0,3,0,4-3-3,presion_alta,Victoria_Visitante
+Apertura_2024,The Strongest,Blooming,22,7,2,10,51,457,374,11,3,0,3,1,4-4-2,presion_alta,20,7,0,8,49,507,369,12,1,0,3,0,3-4-3,posesion,Victoria_Local
+Apertura_2024,The Strongest,Royal Pari,16,8,4,12,61,555,406,10,2,0,5,1,3-5-2,presion_alta,13,6,1,7,39,489,424,17,2,0,2,0,5-3-2,bloque_medio,Victoria_Local
+Apertura_2024,The Strongest,Universitario de Vinto,17,7,6,9,59,513,412,9,1,0,5,1,3-5-2,presion_alta,9,4,1,5,41,411,339,13,4,0,3,0,4-4-2,bloque_medio,Victoria_Local
+Apertura_2024,The Strongest,Independiente Petrolero,18,6,1,6,57,373,286,6,3,0,2,1,4-3-3,presion_alta,17,7,1,3,43,413,307,9,1,1,3,0,4-3-3,presion_alta,Empate
+Apertura_2024,The Strongest,Guabira,26,12,0,6,53,430,385,10,1,0,1,1,4-3-3,presion_alta,19,6,3,4,47,453,349,12,0,0,0,0,5-3-2,directo,Victoria_Visitante
+Apertura_2024,The Strongest,Always Ready,19,6,2,8,51,563,464,10,3,0,2,1,3-5-2,presion_alta,18,5,7,4,49,564,444,9,0,0,2,0,4-3-3,ofensivo,Victoria_Visitante
+Apertura_2024,The Strongest,Bolivar,21,9,2,7,50,447,383,11,2,0,2,1,4-3-3,presion_alta,18,6,4,6,50,501,433,8,2,0,5,0,4-3-3,posesion,Victoria_Visitante
+Apertura_2024,The Strongest,GV San Jose,23,12,2,9,52,470,397,8,2,0,5,1,4-4-2,presion_alta,17,5,3,6,48,454,404,13,1,0,4,0,4-5-1,contraataque,Victoria_Visitante
+Apertura_2024,The Strongest,Oriente Petrolero,20,8,4,7,53,523,396,11,3,0,4,1,4-4-2,presion_alta,18,6,1,7,47,455,360,7,2,0,3,0,4-2-3-1,posesion,Victoria_Local
+Apertura_2024,The Strongest,Jorge Wilstermann,15,6,1,8,61,520,447,12,2,0,3,1,4-3-3,presion_alta,15,8,2,6,39,454,309,14,2,0,3,0,4-4-2,bloque_medio,Victoria_Visitante
+Apertura_2024,San Antonio Bulo Bulo,The Strongest,18,9,1,5,54,475,334,7,1,0,2,1,4-4-2,directo,20,7,4,5,46,548,470,11,0,0,6,0,4-4-2,presion_alta,Victoria_Visitante
+Apertura_2024,San Antonio Bulo Bulo,Real Tomayapo,22,11,1,6,53,442,304,11,1,0,4,1,4-3-3,directo,15,6,4,6,47,488,345,12,2,0,2,0,4-3-3,directo,Victoria_Visitante
+Apertura_2024,San Antonio Bulo Bulo,Real Santa Cruz,18,7,3,9,64,519,433,9,1,1,4,1,5-3-2,directo,11,5,2,7,36,435,348,12,1,0,0,0,4-4-2,directo,Victoria_Local
+Apertura_2024,San Antonio Bulo Bulo,Aurora,13,4,2,4,54,506,364,12,1,0,2,1,5-3-2,directo,20,7,2,7,46,446,337,8,0,0,4,0,4-4-2,bloque_medio,Empate
+Apertura_2024,San Antonio Bulo Bulo,Nacional Potosi,17,8,1,7,58,444,322,9,0,0,2,1,4-4-2,directo,19,9,1,4,42,406,343,5,2,0,3,0,3-5-2,presion_alta,Empate
+Apertura_2024,San Antonio Bulo Bulo,Blooming,21,9,1,9,51,481,336,17,2,0,2,1,4-4-2,directo,19,8,2,2,49,464,340,10,1,0,2,0,4-2-3-1,posesion,Victoria_Visitante
+Apertura_2024,San Antonio Bulo Bulo,Royal Pari,20,10,2,4,53,443,395,11,2,0,4,1,4-4-2,directo,15,6,1,3,47,522,451,14,1,0,5,0,5-3-2,bloque_medio,Victoria_Local
+Apertura_2024,San Antonio Bulo Bulo,Universitario de Vinto,17,5,2,5,58,523,384,14,2,0,0,1,5-3-2,directo,13,6,0,4,42,511,458,8,1,1,3,0,4-4-2,bloque_medio,Victoria_Local
+Apertura_2024,San Antonio Bulo Bulo,Independiente Petrolero,17,7,1,7,61,384,335,14,1,0,2,1,5-3-2,directo,9,3,5,7,39,503,381,4,0,0,5,0,3-5-2,presion_alta,Victoria_Visitante
+Apertura_2024,San Antonio Bulo Bulo,Guabira,15,7,3,5,55,471,399,9,2,0,3,1,4-4-2,directo,12,4,2,6,45,579,492,11,3,0,3,0,4-3-3,directo,Victoria_Local
+Apertura_2024,San Antonio Bulo Bulo,Always Ready,15,6,1,8,49,542,413,8,1,0,3,1,5-3-2,directo,26,10,2,9,51,517,357,8,2,0,1,0,4-2-4,ofensivo,Victoria_Visitante
+Apertura_2024,San Antonio Bulo Bulo,Bolivar,19,8,0,5,48,524,388,8,1,0,3,1,5-3-2,directo,19,6,0,5,52,540,402,4,3,0,3,0,4-2-3-1,posesion,Empate
+Apertura_2024,San Antonio Bulo Bulo,GV San Jose,14,4,1,9,56,482,383,4,0,0,3,1,4-4-2,directo,19,6,0,10,44,455,399,10,1,0,5,0,5-4-1,contraataque,Victoria_Local
+Apertura_2024,San Antonio Bulo Bulo,Oriente Petrolero,17,5,3,8,49,425,298,13,0,0,3,1,4-4-2,directo,15,5,1,8,51,436,304,13,2,0,4,0,4-3-3,posesion,Victoria_Local
+Apertura_2024,San Antonio Bulo Bulo,Jorge Wilstermann,23,10,1,5,52,387,343,9,2,0,4,1,4-4-2,directo,23,11,0,3,48,332,276,9,0,0,5,0,4-4-2,bloque_medio,Victoria_Local
+Apertura_2024,Real Tomayapo,The Strongest,18,7,3,7,50,504,365,16,3,0,1,1,5-3-2,directo,13,7,3,7,50,411,296,9,2,0,3,0,3-5-2,presion_alta,Empate
+Apertura_2024,Real Tomayapo,San Antonio Bulo Bulo,17,9,3,4,50,494,387,7,0,0,4,1,4-4-2,directo,19,9,8,7,50,452,376,5,1,0,3,0,4-4-2,directo,Victoria_Visitante
+Apertura_2024,Real Tomayapo,Real Santa Cruz,17,7,1,5,57,476,428,7,4,0,3,1,4-3-3,directo,13,6,1,7,43,472,408,10,1,0,2,0,4-4-2,directo,Empate
+Apertura_2024,Real Tomayapo,Aurora,15,6,0,8,51,442,361,12,2,0,4,1,4-3-3,directo,18,8,2,5,49,441,326,9,2,0,1,0,4-4-2,bloque_medio,Victoria_Visitante
+Apertura_2024,Real Tomayapo,Nacional Potosi,13,6,1,5,47,500,443,18,1,0,3,1,4-4-2,directo,17,5,5,7,53,445,396,12,0,0,4,0,4-4-2,presion_alta,Victoria_Visitante
+Apertura_2024,Real Tomayapo,Blooming,14,5,2,6,42,424,367,10,1,0,2,1,4-3-3,directo,17,9,7,8,58,459,323,10,3,0,4,0,4-3-3,posesion,Victoria_Visitante
+Apertura_2024,Real Tomayapo,Royal Pari,18,9,1,6,51,460,346,9,2,0,3,1,4-3-3,directo,16,5,2,4,49,378,288,10,1,0,2,0,4-5-1,bloque_medio,Victoria_Visitante
+Apertura_2024,Real Tomayapo,Universitario de Vinto,14,4,4,8,62,404,329,9,2,0,3,1,4-3-3,directo,14,7,2,6,38,376,264,15,1,0,4,0,4-5-1,bloque_medio,Victoria_Local
+Apertura_2024,Real Tomayapo,Independiente Petrolero,22,8,1,6,48,459,402,9,1,1,1,1,4-3-3,directo,24,8,2,9,52,397,287,4,2,0,3,0,4-4-2,presion_alta,Victoria_Visitante
+Apertura_2024,Real Tomayapo,Guabira,18,6,0,8,52,400,323,12,1,0,5,1,5-3-2,directo,23,8,1,6,48,429,357,13,1,0,2,0,4-4-2,directo,Victoria_Visitante
+Apertura_2024,Real Tomayapo,Always Ready,16,6,1,4,47,462,403,7,0,0,4,1,4-3-3,directo,17,5,5,10,53,455,373,10,2,0,4,0,4-2-4,ofensivo,Victoria_Visitante
+Apertura_2024,Real Tomayapo,Bolivar,13,6,0,8,47,549,431,6,2,0,4,1,4-4-2,directo,19,8,4,7,53,586,491,10,2,0,2,0,3-4-3,posesion,Victoria_Visitante
+Apertura_2024,Real Tomayapo,GV San Jose,19,9,0,7,51,627,497,9,1,0,5,1,5-3-2,directo,16,6,3,6,49,422,330,11,1,0,5,0,4-5-1,contraataque,Victoria_Visitante
+Apertura_2024,Real Tomayapo,Oriente Petrolero,16,6,1,6,54,379,307,10,0,0,4,1,4-3-3,directo,21,8,2,6,46,529,387,10,0,0,2,0,4-2-3-1,posesion,Victoria_Visitante
+Apertura_2024,Real Tomayapo,Jorge Wilstermann,12,5,0,2,46,484,412,9,3,0,5,1,5-3-2,directo,13,4,4,6,54,510,356,8,1,0,5,0,4-5-1,bloque_medio,Victoria_Visitante
+Apertura_2024,Real Santa Cruz,The Strongest,13,4,0,6,55,441,365,10,3,0,3,1,4-3-3,directo,19,5,5,7,45,468,343,10,1,0,4,0,4-3-3,presion_alta,Victoria_Visitante
+Apertura_2024,Real Santa Cruz,San Antonio Bulo Bulo,16,8,1,4,46,434,305,16,2,0,3,1,4-4-2,directo,16,8,3,6,54,523,369,10,0,0,1,0,4-4-2,directo,Victoria_Visitante
+Apertura_2024,Real Santa Cruz,Real Tomayapo,15,6,0,8,54,450,359,7,1,0,3,1,5-3-2,directo,15,7,5,5,46,453,314,12,1,0,2,0,5-3-2,directo,Victoria_Visitante
+Apertura_2024,Real Santa Cruz,Aurora,13,4,0,6,47,408,324,10,2,0,4,1,4-4-2,directo,19,6,4,7,53,361,245,17,2,0,4,0,5-3-2,bloque_medio,Victoria_Visitante
+Apertura_2024,Real Santa Cruz,Nacional Potosi,15,7,1,6,49,496,353,9,1,0,2,1,4-4-2,directo,21,9,2,9,51,547,399,5,2,0,3,0,4-3-3,presion_alta,Victoria_Visitante
+Apertura_2024,Real Santa Cruz,Blooming,12,5,0,4,52,504,428,14,0,0,0,1,5-3-2,directo,16,6,2,5,48,457,317,12,2,0,3,0,4-2-3-1,posesion,Victoria_Visitante
+Apertura_2024,Real Santa Cruz,Royal Pari,10,5,1,4,54,360,290,16,2,0,0,1,4-3-3,directo,12,5,3,3,46,487,416,11,2,0,3,0,5-3-2,bloque_medio,Victoria_Visitante
+Apertura_2024,Real Santa Cruz,Universitario de Vinto,10,3,1,3,48,401,317,10,2,0,3,1,4-4-2,directo,15,5,1,8,52,354,282,15,3,0,3,0,4-5-1,bloque_medio,Empate
+Apertura_2024,Real Santa Cruz,Independiente Petrolero,18,9,1,6,52,500,354,19,1,0,2,1,4-4-2,directo,18,5,0,3,48,490,384,11,2,0,2,0,4-4-2,presion_alta,Victoria_Local
+Apertura_2024,Real Santa Cruz,Guabira,13,5,1,1,50,515,371,12,0,0,0,1,4-3-3,directo,14,4,5,6,50,445,332,9,1,0,2,0,4-4-2,directo,Victoria_Visitante
+Apertura_2024,Real Santa Cruz,Always Ready,18,7,0,5,41,390,298,11,0,0,4,1,4-3-3,directo,14,7,4,7,59,538,440,8,2,0,2,0,3-4-3,ofensivo,Victoria_Visitante
+Apertura_2024,Real Santa Cruz,Bolivar,15,5,0,3,46,485,430,13,1,0,3,1,4-3-3,directo,21,9,3,7,54,505,411,7,2,0,3,0,4-3-3,posesion,Victoria_Visitante
+Apertura_2024,Real Santa Cruz,GV San Jose,14,5,1,1,42,389,311,10,1,0,2,1,4-4-2,directo,18,9,3,6,58,464,364,12,1,0,2,0,4-4-2,contraataque,Victoria_Visitante
+Apertura_2024,Real Santa Cruz,Oriente Petrolero,8,3,1,5,44,478,350,11,1,0,1,1,5-3-2,directo,15,7,2,7,56,494,385,13,2,0,4,0,4-2-3-1,posesion,Victoria_Visitante
+Apertura_2024,Real Santa Cruz,Jorge Wilstermann,14,7,0,5,49,402,303,16,1,0,1,1,4-3-3,directo,19,8,6,6,51,479,405,7,1,0,2,0,4-5-1,bloque_medio,Victoria_Visitante
+Apertura_2024,Aurora,The Strongest,19,9,2,9,55,520,440,9,2,0,3,1,5-3-2,bloque_medio,20,7,3,4,45,501,386,13,1,0,7,0,4-3-3,presion_alta,Victoria_Visitante
+Apertura_2024,Aurora,San Antonio Bulo Bulo,23,7,2,6,55,474,404,13,2,0,2,1,4-5-1,bloque_medio,14,5,2,7,45,495,343,12,0,0,4,0,5-3-2,directo,Empate
+Apertura_2024,Aurora,Real Tomayapo,23,7,1,4,58,430,294,10,0,0,5,1,4-4-2,bloque_medio,12,4,0,8,42,329,291,15,1,1,3,0,4-4-2,directo,Victoria_Local
+Apertura_2024,Aurora,Real Santa Cruz,22,11,1,5,55,446,327,9,2,0,3,1,4-4-2,bloque_medio,11,5,2,7,45,442,305,18,0,0,1,0,5-3-2,directo,Victoria_Visitante
+Apertura_2024,Aurora,Nacional Potosi,17,8,2,8,52,418,336,11,1,0,2,1,5-3-2,bloque_medio,16,5,2,7,48,533,442,10,1,0,2,0,3-5-2,presion_alta,Empate
+Apertura_2024,Aurora,Blooming,25,10,1,11,51,505,350,14,1,0,3,1,5-3-2,bloque_medio,21,9,1,6,49,437,316,12,2,0,3,0,3-4-3,posesion,Empate
+Apertura_2024,Aurora,Royal Pari,17,6,3,4,61,394,276,6,1,0,3,1,4-4-2,bloque_medio,20,9,1,5,39,492,377,14,2,0,1,0,4-5-1,bloque_medio,Victoria_Local
+Apertura_2024,Aurora,Universitario de Vinto,18,8,3,8,55,457,391,11,1,0,3,1,4-4-2,bloque_medio,18,6,0,3,45,520,454,11,1,0,2,0,4-4-2,bloque_medio,Victoria_Local
+Apertura_2024,Aurora,Independiente Petrolero,18,5,3,8,56,500,374,12,1,0,1,1,5-3-2,bloque_medio,15,5,1,9,44,443,335,10,2,0,5,0,4-3-3,presion_alta,Victoria_Local
+Apertura_2024,Aurora,Guabira,20,9,4,5,51,463,403,8,0,1,3,1,5-3-2,bloque_medio,15,7,1,6,49,483,334,13,1,0,1,0,5-3-2,directo,Victoria_Local
+Apertura_2024,Aurora,Always Ready,19,7,2,8,51,466,410,12,2,1,4,1,4-5-1,bloque_medio,20,6,5,7,49,562,412,8,2,0,2,0,3-4-3,ofensivo,Victoria_Visitante
+Apertura_2024,Aurora,Bolivar,19,7,1,6,55,420,358,15,2,0,3,1,4-4-2,bloque_medio,22,11,2,2,45,492,396,11,1,0,1,0,4-3-3,posesion,Victoria_Visitante
+Apertura_2024,Aurora,GV San Jose,22,10,2,6,57,471,401,9,0,0,3,1,5-3-2,bloque_medio,16,6,1,6,43,392,270,8,0,0,3,0,4-4-2,contraataque,Victoria_Local
+Apertura_2024,Aurora,Oriente Petrolero,20,7,6,4,51,378,275,8,1,0,3,1,4-4-2,bloque_medio,15,6,1,9,49,444,387,11,1,0,1,0,4-3-3,posesion,Victoria_Local
+Apertura_2024,Aurora,Jorge Wilstermann,21,6,0,2,57,456,347,9,0,0,4,1,4-5-1,bloque_medio,20,10,1,4,43,517,419,11,2,0,2,0,4-4-2,bloque_medio,Victoria_Visitante
+Apertura_2024,Nacional Potosi,The Strongest,18,6,1,5,50,600,413,10,0,0,4,1,4-3-3,presion_alta,17,7,1,9,50,561,415,7,3,0,3,0,3-5-2,presion_alta,Empate
+Apertura_2024,Nacional Potosi,San Antonio Bulo Bulo,18,7,2,13,52,540,386,9,1,0,3,1,4-4-2,presion_alta,21,8,1,3,48,528,367,8,2,0,5,0,5-3-2,directo,Victoria_Local
+Apertura_2024,Nacional Potosi,Real Tomayapo,18,7,3,6,55,436,298,9,3,0,3,1,3-5-2,presion_alta,16,6,0,4,45,459,321,12,4,0,1,0,4-4-2,directo,Victoria_Local
+Apertura_2024,Nacional Potosi,Real Santa Cruz,17,6,7,7,52,482,364,7,2,0,3,1,3-5-2,presion_alta,16,6,1,4,48,510,383,16,1,0,3,0,4-4-2,directo,Victoria_Local
+Apertura_2024,Nacional Potosi,Aurora,21,10,0,6,53,490,385,11,2,0,2,1,3-5-2,presion_alta,19,8,4,9,47,351,283,9,2,0,5,0,4-5-1,bloque_medio,Victoria_Visitante
+Apertura_2024,Nacional Potosi,Blooming,21,8,6,7,49,509,348,16,1,0,2,1,4-4-2,presion_alta,21,8,1,9,51,506,425,11,2,1,1,0,4-3-3,posesion,Victoria_Local
+Apertura_2024,Nacional Potosi,Royal Pari,13,4,1,6,55,428,367,10,2,0,3,1,4-4-2,presion_alta,14,4,2,3,45,371,310,14,1,0,4,0,5-3-2,bloque_medio,Victoria_Visitante
+Apertura_2024,Nacional Potosi,Universitario de Vinto,14,6,4,5,51,504,438,14,1,0,4,1,4-4-2,presion_alta,17,8,0,3,49,499,399,12,1,0,4,0,5-3-2,bloque_medio,Victoria_Local
+Apertura_2024,Nacional Potosi,Independiente Petrolero,16,7,0,7,55,525,424,4,1,0,3,1,4-3-3,presion_alta,15,7,4,8,45,499,437,10,2,0,3,0,4-4-2,presion_alta,Victoria_Visitante
+Apertura_2024,Nacional Potosi,Guabira,17,5,3,6,59,456,377,17,1,0,3,1,3-5-2,presion_alta,7,2,2,3,41,446,323,7,2,0,2,0,4-4-2,directo,Victoria_Local
+Apertura_2024,Nacional Potosi,Always Ready,16,7,1,4,53,532,408,7,2,0,2,1,4-3-3,presion_alta,20,8,1,5,47,496,348,12,1,1,4,0,3-4-3,ofensivo,Empate
+Apertura_2024,Nacional Potosi,Bolivar,18,7,3,9,49,432,367,10,3,0,4,1,4-4-2,presion_alta,18,6,5,5,51,434,327,11,2,0,6,0,4-3-3,posesion,Victoria_Visitante
+Apertura_2024,Nacional Potosi,GV San Jose,13,6,2,6,54,448,399,10,2,0,3,1,3-5-2,presion_alta,21,11,4,4,46,525,454,7,1,0,4,0,5-4-1,contraataque,Victoria_Visitante
+Apertura_2024,Nacional Potosi,Oriente Petrolero,18,9,3,7,47,397,313,8,2,0,3,1,4-4-2,presion_alta,15,6,5,8,53,426,370,11,1,0,3,0,4-2-3-1,posesion,Victoria_Visitante
+Apertura_2024,Nacional Potosi,Jorge Wilstermann,14,4,1,6,60,501,361,11,1,0,3,1,3-5-2,presion_alta,16,7,1,7,40,376,335,12,2,0,3,0,5-3-2,bloque_medio,Empate
+Apertura_2024,Blooming,The Strongest,18,6,1,3,55,468,410,10,2,0,6,1,4-3-3,posesion,14,6,2,9,45,446,400,4,2,0,3,0,4-4-2,presion_alta,Victoria_Visitante
+Apertura_2024,Blooming,San Antonio Bulo Bulo,20,10,0,10,57,424,342,15,1,0,4,1,3-4-3,posesion,16,7,2,6,43,509,438,13,1,0,2,0,4-3-3,directo,Victoria_Visitante
+Apertura_2024,Blooming,Real Tomayapo,21,6,1,8,55,534,404,10,2,0,3,1,4-3-3,posesion,18,5,2,4,45,350,312,8,0,1,2,0,4-3-3,directo,Victoria_Visitante
+Apertura_2024,Blooming,Real Santa Cruz,22,11,5,8,61,468,346,9,1,0,2,1,4-2-3-1,posesion,18,8,2,8,39,366,255,13,2,0,2,0,4-3-3,directo,Victoria_Local
+Apertura_2024,Blooming,Aurora,17,5,2,8,55,467,320,12,0,0,4,1,3-4-3,posesion,23,8,4,2,45,365,286,10,1,0,4,0,4-4-2,bloque_medio,Victoria_Visitante
+Apertura_2024,Blooming,Nacional Potosi,18,9,2,5,58,516,413,7,1,0,3,1,3-4-3,posesion,20,8,2,7,42,430,299,9,0,0,4,0,4-3-3,presion_alta,Empate
+Apertura_2024,Blooming,Royal Pari,23,7,2,8,59,460,356,7,2,1,4,1,4-3-3,posesion,16,5,2,6,41,488,415,16,1,0,2,0,5-3-2,bloque_medio,Empate
+Apertura_2024,Blooming,Universitario de Vinto,13,4,3,3,57,484,357,13,0,0,2,1,4-3-3,posesion,20,8,3,9,43,425,297,14,0,0,4,0,4-4-2,bloque_medio,Empate
+Apertura_2024,Blooming,Independiente Petrolero,19,6,0,8,61,568,471,9,1,0,3,1,4-3-3,posesion,18,8,4,7,39,401,337,7,3,0,3,0,3-5-2,presion_alta,Victoria_Visitante
+Apertura_2024,Blooming,Guabira,20,9,3,4,63,520,447,10,1,1,2,1,4-2-3-1,posesion,20,6,1,6,37,480,426,12,0,0,3,0,4-4-2,directo,Victoria_Local
+Apertura_2024,Blooming,Always Ready,21,10,1,6,52,536,439,10,2,0,4,1,4-2-3-1,posesion,17,6,0,7,48,518,354,4,1,0,3,0,3-4-3,ofensivo,Victoria_Local
+Apertura_2024,Blooming,Bolivar,18,5,1,6,52,560,496,13,2,0,5,1,4-3-3,posesion,16,6,4,4,48,446,355,5,2,0,4,0,3-4-3,posesion,Victoria_Visitante
+Apertura_2024,Blooming,GV San Jose,12,5,1,6,58,510,422,11,1,0,6,1,4-3-3,posesion,11,5,3,1,42,408,311,8,2,0,4,0,4-5-1,contraataque,Victoria_Visitante
+Apertura_2024,Blooming,Oriente Petrolero,15,6,1,6,56,482,360,9,1,0,5,1,3-4-3,posesion,9,3,4,8,44,527,421,14,1,0,1,0,4-2-3-1,posesion,Victoria_Visitante
+Apertura_2024,Blooming,Jorge Wilstermann,19,6,2,9,58,527,447,13,2,0,4,1,3-4-3,posesion,13,3,2,8,42,493,413,11,2,0,3,0,4-5-1,bloque_medio,Empate
+Apertura_2024,Royal Pari,The Strongest,14,6,0,5,56,405,341,12,2,0,3,1,5-3-2,bloque_medio,13,4,6,6,44,467,353,9,1,0,1,0,4-4-2,presion_alta,Victoria_Visitante
+Apertura_2024,Royal Pari,San Antonio Bulo Bulo,20,8,1,6,44,352,291,14,0,0,1,1,5-3-2,bloque_medio,18,8,2,8,56,485,393,11,3,0,4,0,5-3-2,directo,Victoria_Visitante
+Apertura_2024,Royal Pari,Real Tomayapo,15,7,2,7,54,518,415,8,2,0,3,1,4-4-2,bloque_medio,19,6,7,3,46,408,361,14,1,0,2,0,4-4-2,directo,Victoria_Visitante
+Apertura_2024,Royal Pari,Real Santa Cruz,10,3,2,5,55,506,435,15,2,0,1,1,4-5-1,bloque_medio,15,5,0,6,45,458,369,14,0,1,2,0,4-3-3,directo,Victoria_Local
+Apertura_2024,Royal Pari,Aurora,18,5,0,5,49,446,395,6,0,0,3,1,4-5-1,bloque_medio,23,9,5,8,51,437,319,10,1,0,4,0,4-5-1,bloque_medio,Victoria_Visitante
+Apertura_2024,Royal Pari,Nacional Potosi,14,4,4,6,52,485,335,12,1,1,4,1,4-5-1,bloque_medio,14,6,3,8,48,484,377,11,2,0,5,0,4-4-2,presion_alta,Victoria_Local
+Apertura_2024,Royal Pari,Blooming,15,6,1,6,44,444,324,12,2,0,3,1,4-4-2,bloque_medio,21,10,1,5,56,471,333,8,2,0,5,0,3-4-3,posesion,Empate
+Apertura_2024,Royal Pari,Universitario de Vinto,12,3,2,4,54,434,339,10,1,0,0,1,4-5-1,bloque_medio,11,3,2,4,46,401,284,8,1,0,3,0,5-3-2,bloque_medio,Empate
+Apertura_2024,Royal Pari,Independiente Petrolero,17,7,2,3,53,468,398,8,0,1,3,1,4-4-2,bloque_medio,10,5,4,3,47,440,304,4,2,0,5,0,4-3-3,presion_alta,Victoria_Visitante
+Apertura_2024,Royal Pari,Guabira,14,5,1,5,57,540,410,11,2,0,4,1,5-3-2,bloque_medio,15,7,2,5,43,512,405,14,1,0,4,0,4-4-2,directo,Victoria_Visitante
+Apertura_2024,Royal Pari,Always Ready,15,5,0,8,46,432,302,15,1,0,3,1,4-4-2,bloque_medio,19,8,2,8,54,400,323,13,1,0,4,0,4-3-3,ofensivo,Victoria_Visitante
+Apertura_2024,Royal Pari,Bolivar,14,4,0,4,47,431,315,11,2,0,2,1,5-3-2,bloque_medio,19,9,4,10,53,562,497,7,3,0,3,0,3-4-3,posesion,Victoria_Visitante
+Apertura_2024,Royal Pari,GV San Jose,17,8,0,7,46,481,349,10,0,0,3,1,4-5-1,bloque_medio,17,8,3,5,54,528,373,12,2,0,6,0,4-5-1,contraataque,Victoria_Visitante
+Apertura_2024,Royal Pari,Oriente Petrolero,10,3,0,3,50,404,278,15,3,0,2,1,5-3-2,bloque_medio,13,4,5,7,50,504,449,15,1,0,2,0,4-3-3,posesion,Victoria_Visitante
+Apertura_2024,Royal Pari,Jorge Wilstermann,13,6,3,3,53,422,328,12,2,0,2,1,4-5-1,bloque_medio,13,5,1,8,47,528,461,7,1,0,2,0,5-3-2,bloque_medio,Victoria_Local
+Apertura_2024,Universitario de Vinto,The Strongest,15,5,1,8,50,506,409,7,0,1,1,1,4-5-1,bloque_medio,25,13,2,8,50,508,390,11,1,0,3,0,3-5-2,presion_alta,Victoria_Visitante
+Apertura_2024,Universitario de Vinto,San Antonio Bulo Bulo,14,6,1,6,52,389,344,6,1,1,3,1,4-5-1,bloque_medio,14,6,1,6,48,469,411,11,1,0,3,0,4-4-2,directo,Empate
+Apertura_2024,Universitario de Vinto,Real Tomayapo,15,5,1,4,54,534,459,9,0,0,3,1,4-4-2,bloque_medio,18,6,3,8,46,468,343,15,2,0,3,0,4-3-3,directo,Victoria_Visitante
+Apertura_2024,Universitario de Vinto,Real Santa Cruz,9,3,2,6,61,494,402,7,1,0,1,1,5-3-2,bloque_medio,8,2,3,4,39,443,329,12,1,0,0,0,4-3-3,directo,Victoria_Visitante
+Apertura_2024,Universitario de Vinto,Aurora,17,7,0,4,50,535,426,9,3,0,2,1,4-4-2,bloque_medio,17,8,0,3,50,456,360,9,0,0,4,0,5-3-2,bloque_medio,Empate
+Apertura_2024,Universitario de Vinto,Nacional Potosi,13,5,0,6,52,530,470,15,1,0,5,1,4-4-2,bloque_medio,12,4,3,6,48,445,309,13,2,0,3,0,4-4-2,presion_alta,Victoria_Visitante
+Apertura_2024,Universitario de Vinto,Blooming,14,4,0,9,45,507,362,10,1,0,2,1,5-3-2,bloque_medio,16,4,0,5,55,423,367,13,2,0,2,0,3-4-3,posesion,Empate
+Apertura_2024,Universitario de Vinto,Royal Pari,19,9,1,3,61,493,356,11,1,0,2,1,4-4-2,bloque_medio,10,3,3,7,39,478,359,13,2,0,4,0,4-5-1,bloque_medio,Victoria_Visitante
+Apertura_2024,Universitario de Vinto,Independiente Petrolero,13,5,1,4,54,540,373,11,1,0,3,1,4-4-2,bloque_medio,12,4,3,6,46,392,277,8,2,0,3,0,4-4-2,presion_alta,Victoria_Visitante
+Apertura_2024,Universitario de Vinto,Guabira,21,10,2,2,54,465,379,7,0,0,4,1,5-3-2,bloque_medio,15,5,3,6,46,440,311,9,0,0,3,0,4-3-3,directo,Victoria_Visitante
+Apertura_2024,Universitario de Vinto,Always Ready,16,6,0,9,50,518,420,14,3,0,4,1,4-4-2,bloque_medio,21,8,5,4,50,475,392,12,0,0,4,0,4-2-4,ofensivo,Victoria_Visitante
+Apertura_2024,Universitario de Vinto,Bolivar,21,9,0,4,44,433,357,12,2,0,2,1,5-3-2,bloque_medio,20,6,3,4,56,500,433,12,2,0,5,0,3-4-3,posesion,Victoria_Visitante
+Apertura_2024,Universitario de Vinto,GV San Jose,15,7,2,3,49,518,415,9,1,0,2,1,4-5-1,bloque_medio,21,6,4,5,51,502,341,14,2,0,4,0,5-4-1,contraataque,Victoria_Visitante
+Apertura_2024,Universitario de Vinto,Oriente Petrolero,15,4,3,5,47,420,291,11,2,0,0,1,5-3-2,bloque_medio,19,7,4,4,53,521,369,12,3,0,4,0,4-3-3,posesion,Victoria_Visitante
+Apertura_2024,Universitario de Vinto,Jorge Wilstermann,17,6,2,11,50,517,383,8,0,0,4,1,4-5-1,bloque_medio,20,7,1,10,50,566,464,11,1,0,2,0,4-4-2,bloque_medio,Victoria_Local
+Apertura_2024,Independiente Petrolero,The Strongest,19,7,0,7,52,486,408,9,2,0,4,1,3-5-2,presion_alta,12,6,1,7,48,418,307,6,1,1,4,0,3-5-2,presion_alta,Victoria_Visitante
+Apertura_2024,Independiente Petrolero,San Antonio Bulo Bulo,17,5,1,6,56,477,324,15,3,0,2,1,4-3-3,presion_alta,18,9,0,11,44,462,329,9,0,0,5,0,4-4-2,directo,Victoria_Local
+Apertura_2024,Independiente Petrolero,Real Tomayapo,19,6,1,5,56,484,339,10,1,0,5,1,4-4-2,presion_alta,15,7,3,5,44,448,359,14,2,0,6,0,4-3-3,directo,Victoria_Visitante
+Apertura_2024,Independiente Petrolero,Real Santa Cruz,15,7,2,3,51,421,342,10,3,0,4,1,3-5-2,presion_alta,12,3,3,2,49,497,386,17,1,0,2,0,5-3-2,directo,Victoria_Visitante
+Apertura_2024,Independiente Petrolero,Aurora,21,10,1,7,52,533,432,12,1,0,1,1,3-5-2,presion_alta,17,8,1,5,48,469,404,13,1,0,5,0,4-5-1,bloque_medio,Empate
+Apertura_2024,Independiente Petrolero,Nacional Potosi,16,6,0,10,48,338,258,10,1,0,5,1,4-3-3,presion_alta,19,5,1,11,52,485,340,12,1,0,4,0,4-3-3,presion_alta,Victoria_Visitante
+Apertura_2024,Independiente Petrolero,Blooming,13,7,3,6,45,482,342,14,0,0,2,1,3-5-2,presion_alta,23,10,1,6,55,448,306,12,0,1,3,0,4-2-3-1,posesion,Victoria_Local
+Apertura_2024,Independiente Petrolero,Royal Pari,13,6,3,6,55,468,341,6,0,0,4,1,4-4-2,presion_alta,12,5,2,4,45,483,367,12,2,0,3,0,5-3-2,bloque_medio,Victoria_Local
+Apertura_2024,Independiente Petrolero,Universitario de Vinto,13,5,1,4,54,405,328,7,2,0,5,1,4-4-2,presion_alta,14,4,1,8,46,392,326,9,0,0,2,0,4-4-2,bloque_medio,Empate
+Apertura_2024,Independiente Petrolero,Guabira,24,8,4,5,55,477,354,13,1,0,2,1,4-4-2,presion_alta,13,4,1,3,45,516,379,14,0,0,3,0,5-3-2,directo,Victoria_Local
+Apertura_2024,Independiente Petrolero,Always Ready,15,5,0,3,47,570,461,12,1,0,4,1,4-3-3,presion_alta,23,11,2,7,53,547,484,12,3,0,4,0,4-3-3,ofensivo,Victoria_Visitante
+Apertura_2024,Independiente Petrolero,Bolivar,20,6,1,3,44,442,335,17,1,0,4,1,4-3-3,presion_alta,18,8,1,5,56,507,430,8,2,0,5,0,4-2-3-1,posesion,Empate
+Apertura_2024,Independiente Petrolero,GV San Jose,12,4,3,5,55,486,429,12,2,0,4,1,4-4-2,presion_alta,14,4,3,6,45,407,320,8,2,0,3,0,5-4-1,contraataque,Empate
+Apertura_2024,Independiente Petrolero,Oriente Petrolero,15,5,0,4,50,439,304,8,1,0,2,1,4-4-2,presion_alta,19,8,2,5,50,517,380,11,1,0,3,0,4-2-3-1,posesion,Victoria_Visitante
+Apertura_2024,Independiente Petrolero,Jorge Wilstermann,22,9,1,2,50,451,385,10,2,0,3,1,3-5-2,presion_alta,17,5,4,6,50,489,376,11,0,0,4,0,4-5-1,bloque_medio,Victoria_Visitante
+Apertura_2024,Guabira,The Strongest,16,5,0,5,50,435,307,9,1,0,0,1,4-4-2,directo,14,5,5,8,50,534,455,8,0,0,6,0,4-4-2,presion_alta,Victoria_Visitante
+Apertura_2024,Guabira,San Antonio Bulo Bulo,24,12,0,4,50,469,371,14,1,0,3,1,4-3-3,directo,17,5,2,4,50,499,395,6,3,0,4,0,5-3-2,directo,Victoria_Visitante
+Apertura_2024,Guabira,Real Tomayapo,16,6,1,8,52,503,432,12,2,0,3,1,4-3-3,directo,14,6,1,7,48,499,369,11,2,0,3,0,5-3-2,directo,Empate
+Apertura_2024,Guabira,Real Santa Cruz,19,9,4,4,57,430,298,12,0,0,1,1,5-3-2,directo,14,7,3,7,43,512,386,8,0,0,3,0,5-3-2,directo,Victoria_Local
+Apertura_2024,Guabira,Aurora,16,8,1,6,54,478,354,9,0,0,1,1,4-3-3,directo,15,6,0,5,46,495,426,15,1,0,4,0,4-5-1,bloque_medio,Victoria_Local
+Apertura_2024,Guabira,Nacional Potosi,17,5,0,3,51,452,401,12,1,0,3,1,5-3-2,directo,22,10,3,9,49,460,376,4,2,0,4,0,3-5-2,presion_alta,Victoria_Visitante
+Apertura_2024,Guabira,Blooming,12,6,0,5,47,430,311,9,0,0,5,1,4-3-3,directo,20,6,4,2,53,531,416,9,0,0,4,0,4-2-3-1,posesion,Victoria_Visitante
+Apertura_2024,Guabira,Royal Pari,11,3,0,6,56,404,350,7,1,0,2,1,5-3-2,directo,15,7,2,2,44,522,418,12,0,0,1,0,4-5-1,bloque_medio,Victoria_Visitante
+Apertura_2024,Guabira,Universitario de Vinto,15,6,3,5,53,488,341,17,1,0,4,1,4-3-3,directo,17,7,2,4,47,444,376,15,2,0,2,0,4-4-2,bloque_medio,Victoria_Local
+Apertura_2024,Guabira,Independiente Petrolero,14,6,4,4,47,571,448,8,2,0,2,1,4-4-2,directo,12,6,0,6,53,479,401,12,2,0,3,0,4-3-3,presion_alta,Victoria_Local
+Apertura_2024,Guabira,Always Ready,15,5,0,5,48,424,357,17,1,0,1,1,4-4-2,directo,17,5,4,8,52,642,451,13,0,0,3,0,3-4-3,ofensivo,Victoria_Visitante
+Apertura_2024,Guabira,Bolivar,15,7,1,7,43,556,402,13,0,0,2,1,5-3-2,directo,22,7,4,10,57,445,311,10,1,0,3,0,4-3-3,posesion,Victoria_Visitante
+Apertura_2024,Guabira,GV San Jose,16,7,3,3,56,497,406,10,4,0,3,1,5-3-2,directo,17,8,1,9,44,480,367,10,2,0,4,0,4-5-1,contraataque,Victoria_Local
+Apertura_2024,Guabira,Oriente Petrolero,15,7,0,5,44,451,380,9,1,0,6,1,5-3-2,directo,11,5,1,8,56,357,301,11,1,0,2,0,4-2-3-1,posesion,Victoria_Visitante
+Apertura_2024,Guabira,Jorge Wilstermann,14,7,2,2,55,446,307,18,0,0,1,1,4-4-2,directo,15,6,2,6,45,466,418,14,0,0,3,0,5-3-2,bloque_medio,Empate
+Apertura_2024,Always Ready,The Strongest,20,9,2,7,54,421,318,10,2,0,3,1,4-2-4,ofensivo,22,8,2,8,46,459,315,11,1,0,2,0,4-3-3,presion_alta,Empate
+Apertura_2024,Always Ready,San Antonio Bulo Bulo,15,5,5,6,55,438,364,5,1,0,3,1,3-4-3,ofensivo,19,7,2,9,45,436,350,10,2,0,3,0,4-3-3,directo,Victoria_Local
+Apertura_2024,Always Ready,Real Tomayapo,22,11,4,6,55,520,438,9,1,0,5,1,4-3-3,ofensivo,12,5,0,7,45,444,364,13,3,0,4,0,5-3-2,directo,Victoria_Local
+Apertura_2024,Always Ready,Real Santa Cruz,14,4,10,3,57,441,305,12,1,0,6,1,4-2-4,ofensivo,13,5,1,5,43,439,323,16,1,0,4,0,4-3-3,directo,Victoria_Local
+Apertura_2024,Always Ready,Aurora,17,6,1,7,55,482,415,7,1,0,1,1,4-2-4,ofensivo,19,8,1,10,45,510,366,10,2,1,3,0,5-3-2,bloque_medio,Empate
+Apertura_2024,Always Ready,Nacional Potosi,17,7,2,8,57,551,384,8,0,0,1,1,4-2-4,ofensivo,17,7,2,8,43,502,394,9,1,0,4,0,3-5-2,presion_alta,Empate
+Apertura_2024,Always Ready,Blooming,19,10,4,9,49,508,411,8,2,0,3,1,4-3-3,ofensivo,15,4,1,8,51,441,329,5,1,1,4,0,3-4-3,posesion,Victoria_Local
+Apertura_2024,Always Ready,Royal Pari,19,6,6,6,61,470,388,10,0,0,5,1,4-3-3,ofensivo,14,5,0,6,39,372,253,18,2,0,2,0,5-3-2,bloque_medio,Victoria_Local
+Apertura_2024,Always Ready,Universitario de Vinto,15,7,0,5,59,505,404,15,1,0,4,1,4-2-4,ofensivo,21,7,1,2,41,462,389,8,1,0,0,0,5-3-2,bloque_medio,Victoria_Visitante
+Apertura_2024,Always Ready,Independiente Petrolero,24,11,1,10,58,473,321,8,2,0,4,1,4-3-3,ofensivo,14,7,0,6,42,486,333,14,1,0,2,0,3-5-2,presion_alta,Victoria_Local
+Apertura_2024,Always Ready,Guabira,19,6,1,9,55,449,380,6,1,0,3,1,4-3-3,ofensivo,19,7,1,4,45,421,311,11,0,0,3,0,4-4-2,directo,Empate
+Apertura_2024,Always Ready,Bolivar,22,8,1,9,54,467,363,12,2,0,4,1,4-3-3,ofensivo,20,7,1,9,46,544,426,4,1,0,5,0,4-2-3-1,posesion,Empate
+Apertura_2024,Always Ready,GV San Jose,20,8,3,8,56,412,321,8,1,0,4,1,4-3-3,ofensivo,17,7,2,8,44,460,390,8,2,0,3,0,4-4-2,contraataque,Victoria_Local
+Apertura_2024,Always Ready,Oriente Petrolero,23,9,3,5,55,507,441,11,2,0,3,1,4-3-3,ofensivo,15,7,1,7,45,423,377,4,2,0,3,0,4-2-3-1,posesion,Victoria_Local
+Apertura_2024,Always Ready,Jorge Wilstermann,22,11,7,9,58,553,391,9,2,1,5,1,4-3-3,ofensivo,14,5,0,6,42,451,353,12,2,1,1,0,5-3-2,bloque_medio,Victoria_Local
+Apertura_2024,Bolivar,The Strongest,21,6,4,6,51,513,458,9,2,0,4,1,4-2-3-1,posesion,22,11,3,4,49,473,346,10,2,1,4,0,4-4-2,presion_alta,Victoria_Local
+Apertura_2024,Bolivar,San Antonio Bulo Bulo,20,7,3,5,55,497,349,4,2,0,4,1,4-3-3,posesion,21,10,1,5,45,551,456,7,2,0,4,0,5-3-2,directo,Victoria_Local
+Apertura_2024,Bolivar,Real Tomayapo,18,9,2,11,59,492,437,8,1,0,4,1,3-4-3,posesion,14,5,1,5,41,422,371,10,1,0,5,0,4-3-3,directo,Victoria_Local
+Apertura_2024,Bolivar,Real Santa Cruz,23,9,2,7,60,504,375,6,0,0,4,1,3-4-3,posesion,13,6,0,2,40,458,332,14,3,0,3,0,4-4-2,directo,Victoria_Local
+Apertura_2024,Bolivar,Aurora,19,6,2,5,53,509,368,13,0,0,5,1,3-4-3,posesion,17,7,2,3,47,422,300,7,3,0,3,0,5-3-2,bloque_medio,Empate
+Apertura_2024,Bolivar,Nacional Potosi,26,10,4,5,56,542,480,10,2,0,3,1,4-3-3,posesion,13,6,0,6,44,412,341,4,1,1,3,0,4-4-2,presion_alta,Victoria_Local
+Apertura_2024,Bolivar,Blooming,20,10,6,7,54,559,396,8,1,0,5,1,4-3-3,posesion,16,6,1,10,46,463,357,10,2,0,2,0,3-4-3,posesion,Victoria_Local
+Apertura_2024,Bolivar,Royal Pari,18,7,2,7,57,493,423,13,1,0,3,1,4-2-3-1,posesion,15,5,2,5,43,450,368,11,1,0,0,0,4-4-2,bloque_medio,Empate
+Apertura_2024,Bolivar,Universitario de Vinto,18,6,1,11,60,441,350,9,1,0,6,1,3-4-3,posesion,15,5,0,4,40,455,344,11,3,0,4,0,4-4-2,bloque_medio,Victoria_Local
+Apertura_2024,Bolivar,Independiente Petrolero,26,10,1,6,58,476,414,14,2,0,4,1,4-2-3-1,posesion,16,7,1,5,42,482,385,8,2,0,2,0,4-3-3,presion_alta,Empate
+Apertura_2024,Bolivar,Guabira,17,5,1,9,63,476,389,8,3,0,3,1,4-3-3,posesion,18,9,0,3,37,506,352,9,2,0,4,0,4-3-3,directo,Victoria_Local
+Apertura_2024,Bolivar,Always Ready,22,7,2,9,53,446,329,10,1,0,4,1,4-2-3-1,posesion,23,11,2,7,47,447,343,11,1,0,5,0,3-4-3,ofensivo,Empate
+Apertura_2024,Bolivar,GV San Jose,23,12,4,4,55,455,407,10,4,0,4,1,4-2-3-1,posesion,18,7,0,7,45,448,353,8,3,0,3,0,4-4-2,contraataque,Victoria_Local
+Apertura_2024,Bolivar,Oriente Petrolero,22,9,2,5,54,507,448,11,1,0,6,1,4-2-3-1,posesion,13,3,1,6,46,427,380,12,1,0,2,0,3-4-3,posesion,Victoria_Local
+Apertura_2024,Bolivar,Jorge Wilstermann,22,10,3,9,56,505,357,6,1,0,3,1,4-3-3,posesion,10,3,1,9,44,443,352,12,2,0,2,0,4-4-2,bloque_medio,Victoria_Local
+Apertura_2024,GV San Jose,The Strongest,24,9,0,6,57,472,419,7,1,0,4,1,4-5-1,contraataque,17,9,3,5,43,358,273,7,3,0,3,0,4-3-3,presion_alta,Victoria_Visitante
+Apertura_2024,GV San Jose,San Antonio Bulo Bulo,17,5,1,8,59,476,415,14,1,0,3,1,4-5-1,contraataque,17,9,4,8,41,460,367,7,2,1,2,0,4-4-2,directo,Victoria_Visitante
+Apertura_2024,GV San Jose,Real Tomayapo,22,7,2,7,52,484,362,14,2,0,1,1,4-5-1,contraataque,14,5,3,7,48,503,395,11,2,1,6,0,5-3-2,directo,Victoria_Visitante
+Apertura_2024,GV San Jose,Real Santa Cruz,20,6,0,6,62,426,342,6,2,0,2,1,5-4-1,contraataque,23,10,2,4,38,495,355,9,0,0,3,0,5-3-2,directo,Victoria_Visitante
+Apertura_2024,GV San Jose,Aurora,23,11,0,7,56,501,357,11,1,0,4,1,5-4-1,contraataque,18,6,1,6,44,505,428,12,2,0,3,0,5-3-2,bloque_medio,Victoria_Visitante
+Apertura_2024,GV San Jose,Nacional Potosi,21,7,3,4,56,430,306,12,2,0,2,1,4-5-1,contraataque,17,7,1,6,44,435,343,9,2,0,3,0,3-5-2,presion_alta,Victoria_Local
+Apertura_2024,GV San Jose,Blooming,19,6,1,5,46,463,405,7,0,0,3,1,4-4-2,contraataque,17,7,3,8,54,524,378,10,2,0,3,0,4-2-3-1,posesion,Victoria_Visitante
+Apertura_2024,GV San Jose,Royal Pari,18,6,4,9,56,504,427,7,2,0,3,1,4-4-2,contraataque,14,6,0,3,44,438,390,15,2,0,4,0,5-3-2,bloque_medio,Victoria_Local
+Apertura_2024,GV San Jose,Universitario de Vinto,15,6,2,9,53,447,355,6,2,0,4,1,4-4-2,contraataque,13,6,0,4,47,444,371,11,0,0,0,0,4-4-2,bloque_medio,Victoria_Local
+Apertura_2024,GV San Jose,Independiente Petrolero,25,10,4,5,59,524,375,9,0,0,4,1,5-4-1,contraataque,20,10,1,9,41,469,408,9,2,0,2,0,4-4-2,presion_alta,Victoria_Local
+Apertura_2024,GV San Jose,Guabira,14,6,5,6,50,413,326,11,2,0,4,1,4-5-1,contraataque,16,6,2,5,50,500,343,6,2,0,5,0,4-4-2,directo,Victoria_Local
+Apertura_2024,GV San Jose,Always Ready,19,7,1,7,52,555,448,10,2,0,3,1,4-4-2,contraataque,22,8,2,3,48,464,335,6,1,0,4,0,4-2-4,ofensivo,Victoria_Visitante
+Apertura_2024,GV San Jose,Bolivar,24,11,1,7,47,417,350,9,0,0,5,1,5-4-1,contraataque,14,4,0,7,53,503,422,8,2,0,4,0,3-4-3,posesion,Victoria_Local
+Apertura_2024,GV San Jose,Oriente Petrolero,19,5,4,8,56,452,375,15,1,0,2,1,4-4-2,contraataque,18,9,1,6,44,517,425,13,1,0,2,0,3-4-3,posesion,Victoria_Local
+Apertura_2024,GV San Jose,Jorge Wilstermann,20,7,2,6,55,489,358,6,0,0,2,1,4-5-1,contraataque,14,4,3,7,45,483,378,13,1,0,3,0,5-3-2,bloque_medio,Victoria_Visitante
+Apertura_2024,Oriente Petrolero,The Strongest,14,6,1,8,55,464,401,14,1,0,4,1,4-3-3,posesion,19,8,4,3,45,445,397,11,2,0,4,0,4-3-3,presion_alta,Victoria_Visitante
+Apertura_2024,Oriente Petrolero,San Antonio Bulo Bulo,19,7,2,5,54,449,362,10,0,0,0,1,4-3-3,posesion,18,7,3,7,46,546,391,10,2,0,3,0,4-3-3,directo,Victoria_Visitante
+Apertura_2024,Oriente Petrolero,Real Tomayapo,14,5,1,3,58,453,393,8,2,0,3,1,4-3-3,posesion,22,11,1,1,42,365,265,17,2,0,2,0,4-3-3,directo,Empate
+Apertura_2024,Oriente Petrolero,Real Santa Cruz,22,10,1,9,58,423,306,12,0,0,4,1,4-2-3-1,posesion,15,7,1,3,42,434,348,17,2,0,1,0,5-3-2,directo,Empate
+Apertura_2024,Oriente Petrolero,Aurora,13,4,2,7,56,566,396,6,1,0,1,1,4-2-3-1,posesion,15,5,1,5,44,437,337,6,1,0,2,0,4-4-2,bloque_medio,Victoria_Local
+Apertura_2024,Oriente Petrolero,Nacional Potosi,18,8,1,3,56,527,459,17,2,0,3,1,3-4-3,posesion,16,7,3,3,44,495,338,6,1,0,3,0,4-4-2,presion_alta,Victoria_Visitante
+Apertura_2024,Oriente Petrolero,Blooming,20,7,3,3,51,452,392,9,2,0,2,1,4-3-3,posesion,20,10,2,5,49,423,367,10,0,0,3,0,4-3-3,posesion,Victoria_Local
+Apertura_2024,Oriente Petrolero,Royal Pari,16,6,2,5,59,442,365,8,2,0,1,1,4-2-3-1,posesion,15,7,2,2,41,406,318,10,0,0,3,0,4-5-1,bloque_medio,Empate
+Apertura_2024,Oriente Petrolero,Universitario de Vinto,21,6,5,7,63,495,397,18,2,0,3,1,4-2-3-1,posesion,15,7,1,3,37,409,292,12,3,0,0,0,4-4-2,bloque_medio,Victoria_Local
+Apertura_2024,Oriente Petrolero,Independiente Petrolero,14,5,3,5,57,477,334,17,2,0,5,1,4-3-3,posesion,15,5,0,4,43,531,398,10,2,0,4,0,4-4-2,presion_alta,Victoria_Local
+Apertura_2024,Oriente Petrolero,Guabira,16,8,0,5,56,514,393,12,1,0,2,1,3-4-3,posesion,11,4,2,6,44,353,245,12,0,0,4,0,4-3-3,directo,Victoria_Visitante
+Apertura_2024,Oriente Petrolero,Always Ready,17,6,2,3,48,485,432,8,1,0,4,1,4-3-3,posesion,15,6,3,7,52,475,396,7,1,0,5,0,4-3-3,ofensivo,Victoria_Visitante
+Apertura_2024,Oriente Petrolero,Bolivar,11,3,0,7,50,422,291,13,1,0,0,1,4-3-3,posesion,15,7,5,5,50,548,453,9,2,0,4,0,3-4-3,posesion,Victoria_Visitante
+Apertura_2024,Oriente Petrolero,GV San Jose,15,8,3,5,51,390,330,5,1,0,3,1,3-4-3,posesion,23,7,4,6,49,493,360,15,1,0,3,0,4-5-1,contraataque,Victoria_Visitante
+Apertura_2024,Oriente Petrolero,Jorge Wilstermann,12,5,0,3,56,513,355,15,0,0,4,1,4-2-3-1,posesion,17,7,2,3,44,426,357,7,2,1,3,0,5-3-2,bloque_medio,Victoria_Visitante
+Apertura_2024,Jorge Wilstermann,The Strongest,19,10,3,3,58,547,376,12,1,0,1,1,4-5-1,bloque_medio,15,4,0,10,42,490,351,12,1,0,4,0,4-4-2,presion_alta,Victoria_Local
+Apertura_2024,Jorge Wilstermann,San Antonio Bulo Bulo,17,5,4,8,57,420,339,7,3,0,3,1,4-4-2,bloque_medio,16,7,0,7,43,474,375,9,2,0,4,0,4-3-3,directo,Victoria_Local
+Apertura_2024,Jorge Wilstermann,Real Tomayapo,19,9,1,6,53,560,476,11,0,1,1,1,4-5-1,bloque_medio,15,4,0,7,47,458,409,9,1,1,4,0,4-3-3,directo,Victoria_Local
+Apertura_2024,Jorge Wilstermann,Real Santa Cruz,24,8,3,6,55,555,432,10,1,0,3,1,4-5-1,bloque_medio,9,2,0,6,45,488,334,11,3,0,2,0,5-3-2,directo,Victoria_Local
+Apertura_2024,Jorge Wilstermann,Aurora,16,6,2,9,51,496,346,7,1,0,3,1,5-3-2,bloque_medio,18,8,3,10,49,417,363,13,2,0,3,0,4-4-2,bloque_medio,Victoria_Visitante
+Apertura_2024,Jorge Wilstermann,Nacional Potosi,15,6,1,5,52,397,320,9,3,0,4,1,4-5-1,bloque_medio,15,7,1,9,48,488,361,8,1,0,3,0,4-4-2,presion_alta,Empate
+Apertura_2024,Jorge Wilstermann,Blooming,16,7,1,9,52,412,325,14,3,0,1,1,4-5-1,bloque_medio,16,5,1,8,48,503,393,7,2,0,4,0,4-3-3,posesion,Empate
+Apertura_2024,Jorge Wilstermann,Royal Pari,15,6,1,4,57,463,366,12,0,0,3,1,4-5-1,bloque_medio,16,6,1,5,43,454,362,15,0,0,3,0,4-4-2,bloque_medio,Empate
+Apertura_2024,Jorge Wilstermann,Universitario de Vinto,15,7,2,10,58,459,394,5,2,1,4,1,5-3-2,bloque_medio,13,5,0,6,42,413,356,13,0,0,2,0,5-3-2,bloque_medio,Victoria_Local
+Apertura_2024,Jorge Wilstermann,Independiente Petrolero,13,5,3,4,51,410,365,10,1,0,2,1,4-4-2,bloque_medio,18,7,0,7,49,529,365,8,1,0,1,0,4-3-3,presion_alta,Victoria_Local
+Apertura_2024,Jorge Wilstermann,Guabira,17,9,2,3,53,461,350,8,2,0,4,1,5-3-2,bloque_medio,14,6,2,6,47,490,336,13,0,1,1,0,4-4-2,directo,Empate
+Apertura_2024,Jorge Wilstermann,Always Ready,22,7,0,7,44,486,401,10,1,0,1,1,4-5-1,bloque_medio,12,4,1,9,56,500,345,6,2,0,4,0,4-2-4,ofensivo,Victoria_Visitante
+Apertura_2024,Jorge Wilstermann,Bolivar,14,6,1,9,47,491,403,8,2,0,2,1,4-4-2,bloque_medio,16,5,2,7,53,566,475,9,0,0,4,0,4-2-3-1,posesion,Victoria_Visitante
+Apertura_2024,Jorge Wilstermann,GV San Jose,19,8,0,4,47,445,319,11,2,0,2,1,4-5-1,bloque_medio,17,7,3,7,53,388,265,14,1,0,3,0,5-4-1,contraataque,Victoria_Visitante
+Apertura_2024,Jorge Wilstermann,Oriente Petrolero,7,3,0,13,54,427,321,5,0,0,4,1,4-5-1,bloque_medio,13,4,2,7,46,434,363,8,0,0,1,0,3-4-3,posesion,Victoria_Visitante
+Clausura_2025,Bolivar,The Strongest,15,5,3,7,52,486,354,7,1,0,2,1,3-4-3,posesion,20,6,1,7,48,509,439,9,3,0,3,0,4-3-3,presion_alta,Victoria_Local
+Clausura_2025,Bolivar,GV San Jose,19,7,4,4,53,431,372,13,3,0,4,1,4-2-3-1,posesion,21,7,1,7,47,498,398,9,1,0,3,0,4-5-1,contraataque,Victoria_Local
+Clausura_2025,Bolivar,Aurora,21,6,6,5,58,523,418,10,0,0,2,1,4-2-3-1,posesion,14,4,2,2,42,467,368,9,3,0,4,0,4-5-1,bloque_medio,Victoria_Local
+Clausura_2025,Bolivar,Always Ready,19,6,3,1,53,469,322,11,1,0,4,1,3-4-3,posesion,19,6,2,5,47,481,332,12,2,0,5,0,4-2-4,ofensivo,Victoria_Local
+Clausura_2025,Bolivar,Nacional Potosi,21,6,5,9,58,428,318,4,0,0,5,1,4-2-3-1,posesion,20,6,2,10,42,357,301,12,2,0,4,0,4-3-3,presion_alta,Victoria_Local
+Clausura_2025,Bolivar,Blooming,20,7,4,5,52,528,394,11,1,0,4,1,3-4-3,posesion,14,5,1,6,48,455,327,13,1,0,1,0,4-3-3,posesion,Victoria_Local
+Clausura_2025,Bolivar,Jorge Wilstermann,24,8,1,6,60,452,364,9,1,0,4,1,4-2-3-1,posesion,10,4,2,7,40,421,310,8,0,0,3,0,5-3-2,bloque_medio,Victoria_Visitante
+Clausura_2025,Bolivar,Real Tomayapo,22,7,3,8,60,460,398,11,2,0,5,1,3-4-3,posesion,20,10,1,7,40,491,370,15,1,0,4,0,5-3-2,directo,Victoria_Local
+Clausura_2025,Bolivar,Independiente Petrolero,26,12,0,7,56,414,296,14,2,0,3,1,3-4-3,posesion,18,8,2,4,44,468,360,15,2,0,4,0,3-5-2,presion_alta,Victoria_Visitante
+Clausura_2025,Bolivar,Oriente Petrolero,18,7,2,7,56,505,404,10,2,0,3,1,3-4-3,posesion,20,6,0,2,44,456,406,8,1,0,4,0,3-4-3,posesion,Victoria_Local
+Clausura_2025,Bolivar,Universitario de Vinto,23,9,4,8,58,441,371,12,0,0,3,1,4-2-3-1,posesion,17,6,0,5,42,418,365,12,1,0,3,0,4-4-2,bloque_medio,Victoria_Local
+Clausura_2025,Bolivar,San Antonio Bulo Bulo,20,7,3,4,54,441,302,13,1,0,0,1,4-3-3,posesion,13,4,1,6,46,514,394,14,0,0,5,0,4-4-2,directo,Victoria_Local
+Clausura_2025,Bolivar,Guabira,17,5,4,6,59,461,324,11,2,0,2,1,4-3-3,posesion,21,9,0,6,41,508,353,12,3,0,3,0,4-3-3,directo,Victoria_Local
+Clausura_2025,Bolivar,Royal Pari,19,9,2,5,55,486,395,6,3,0,2,1,3-4-3,posesion,15,7,0,3,45,433,316,14,1,0,4,0,5-3-2,bloque_medio,Victoria_Local
+Clausura_2025,Bolivar,Real Santa Cruz,17,6,5,9,64,497,397,6,3,0,6,1,3-4-3,posesion,12,4,0,5,36,371,284,8,1,0,4,0,4-3-3,directo,Victoria_Local
+Clausura_2025,The Strongest,Bolivar,24,10,3,9,51,472,376,12,0,0,3,1,4-3-3,presion_alta,20,6,1,9,49,473,354,5,2,0,3,0,4-2-3-1,posesion,Victoria_Local
+Clausura_2025,The Strongest,GV San Jose,22,7,3,9,52,522,394,12,2,0,4,1,3-5-2,presion_alta,25,7,2,7,48,447,330,8,0,0,4,0,5-4-1,contraataque,Victoria_Local
+Clausura_2025,The Strongest,Aurora,25,9,2,7,53,392,338,12,0,0,4,1,3-5-2,presion_alta,16,5,0,8,47,452,328,10,2,0,3,0,4-4-2,bloque_medio,Victoria_Local
+Clausura_2025,The Strongest,Always Ready,20,9,0,9,52,469,372,4,1,0,5,1,4-4-2,presion_alta,22,11,6,6,48,475,365,5,1,0,4,0,4-2-4,ofensivo,Victoria_Visitante
+Clausura_2025,The Strongest,Nacional Potosi,24,7,4,7,59,518,453,10,1,0,3,1,3-5-2,presion_alta,15,7,1,9,41,439,386,12,0,0,3,0,4-4-2,presion_alta,Victoria_Local
+Clausura_2025,The Strongest,Blooming,19,7,1,11,50,388,299,12,2,0,4,1,3-5-2,presion_alta,20,10,3,8,50,466,353,13,1,0,4,0,3-4-3,posesion,Victoria_Visitante
+Clausura_2025,The Strongest,Jorge Wilstermann,21,11,3,4,54,580,498,5,2,0,5,1,4-4-2,presion_alta,17,5,1,8,46,448,352,8,2,0,2,0,5-3-2,bloque_medio,Victoria_Local
+Clausura_2025,The Strongest,Real Tomayapo,18,5,2,9,61,614,493,14,1,0,5,1,4-3-3,presion_alta,11,3,1,3,39,458,382,15,2,0,3,0,4-4-2,directo,Victoria_Local
+Clausura_2025,The Strongest,Independiente Petrolero,26,13,2,5,53,504,406,5,0,0,5,1,4-4-2,presion_alta,10,4,0,7,47,464,344,8,1,0,2,0,4-3-3,presion_alta,Victoria_Local
+Clausura_2025,The Strongest,Oriente Petrolero,21,7,4,5,54,536,433,11,3,0,3,1,4-4-2,presion_alta,14,4,0,5,46,445,332,10,0,0,4,0,3-4-3,posesion,Victoria_Local
+Clausura_2025,The Strongest,Universitario de Vinto,22,9,6,6,54,444,359,5,1,0,4,1,4-4-2,presion_alta,10,5,1,8,46,449,315,8,1,0,5,0,4-5-1,bloque_medio,Victoria_Local
+Clausura_2025,The Strongest,San Antonio Bulo Bulo,22,11,2,8,52,541,378,11,1,1,2,1,4-3-3,presion_alta,14,4,0,7,48,534,371,18,1,0,5,0,4-4-2,directo,Victoria_Local
+Clausura_2025,The Strongest,Guabira,22,10,2,8,58,525,408,14,1,0,5,1,4-4-2,presion_alta,20,6,1,4,42,512,441,14,0,1,4,0,5-3-2,directo,Victoria_Local
+Clausura_2025,The Strongest,Royal Pari,25,9,3,8,58,489,424,6,1,0,3,1,4-4-2,presion_alta,16,7,0,5,42,389,312,8,1,0,1,0,4-5-1,bloque_medio,Victoria_Local
+Clausura_2025,The Strongest,Real Santa Cruz,21,6,3,7,61,517,446,14,1,0,5,1,4-3-3,presion_alta,13,4,0,8,39,455,354,12,3,0,2,0,5-3-2,directo,Victoria_Local
+Clausura_2025,GV San Jose,Bolivar,18,6,1,7,45,409,308,12,0,1,4,1,4-5-1,contraataque,17,7,5,8,55,502,351,12,0,0,6,0,3-4-3,posesion,Victoria_Visitante
+Clausura_2025,GV San Jose,The Strongest,20,10,2,8,46,497,442,9,2,0,3,1,4-5-1,contraataque,21,8,2,9,54,494,421,6,0,0,3,0,3-5-2,presion_alta,Empate
+Clausura_2025,GV San Jose,Aurora,16,7,2,9,57,519,366,8,3,0,4,1,5-4-1,contraataque,17,8,1,7,43,477,396,15,2,0,4,0,4-5-1,bloque_medio,Victoria_Local
+Clausura_2025,GV San Jose,Always Ready,19,9,1,7,48,449,369,11,1,1,4,1,5-4-1,contraataque,18,6,3,6,52,482,408,12,1,0,1,0,4-3-3,ofensivo,Victoria_Visitante
+Clausura_2025,GV San Jose,Nacional Potosi,20,7,1,5,56,515,430,6,2,0,5,1,5-4-1,contraataque,22,10,3,10,44,459,323,10,0,0,4,0,4-3-3,presion_alta,Victoria_Visitante
+Clausura_2025,GV San Jose,Blooming,19,8,3,8,56,540,445,11,0,0,2,1,5-4-1,contraataque,17,5,4,6,44,480,344,11,0,0,2,0,4-3-3,posesion,Victoria_Visitante
+Clausura_2025,GV San Jose,Jorge Wilstermann,15,5,1,5,54,432,375,10,1,0,3,1,4-5-1,contraataque,15,4,3,5,46,418,285,12,2,0,4,0,4-5-1,bloque_medio,Victoria_Visitante
+Clausura_2025,GV San Jose,Real Tomayapo,20,8,1,10,53,421,352,10,1,0,5,1,4-4-2,contraataque,12,4,0,9,47,448,337,5,1,0,4,0,5-3-2,directo,Victoria_Local
+Clausura_2025,GV San Jose,Independiente Petrolero,19,5,2,8,59,425,369,13,0,0,2,1,5-4-1,contraataque,18,7,1,3,41,455,398,6,2,0,0,0,4-3-3,presion_alta,Victoria_Local
+Clausura_2025,GV San Jose,Oriente Petrolero,15,5,1,9,50,400,311,5,1,0,3,1,4-5-1,contraataque,15,4,1,12,50,483,351,13,4,0,3,0,3-4-3,posesion,Empate
+Clausura_2025,GV San Jose,Universitario de Vinto,22,9,2,6,52,441,321,9,0,0,6,1,5-4-1,contraataque,11,4,0,7,48,352,287,15,2,0,3,0,5-3-2,bloque_medio,Victoria_Local
+Clausura_2025,GV San Jose,San Antonio Bulo Bulo,25,13,2,9,51,480,399,10,2,0,3,1,4-4-2,contraataque,22,7,0,4,49,520,428,9,1,0,5,0,4-4-2,directo,Victoria_Local
+Clausura_2025,GV San Jose,Guabira,24,9,4,6,57,465,369,6,1,0,2,1,4-5-1,contraataque,17,6,0,8,43,481,349,9,3,0,2,0,5-3-2,directo,Victoria_Local
+Clausura_2025,GV San Jose,Royal Pari,18,6,3,3,53,491,378,8,2,0,3,1,4-4-2,contraataque,9,2,1,5,47,362,255,11,2,0,2,0,5-3-2,bloque_medio,Victoria_Local
+Clausura_2025,GV San Jose,Real Santa Cruz,19,6,1,7,63,505,419,9,2,0,3,1,5-4-1,contraataque,14,5,1,3,37,415,290,15,0,0,2,0,5-3-2,directo,Empate
+Clausura_2025,Aurora,Bolivar,22,8,0,4,48,432,332,10,3,0,3,1,4-4-2,bloque_medio,21,8,2,7,52,508,378,9,1,0,2,0,4-3-3,posesion,Victoria_Visitante
+Clausura_2025,Aurora,The Strongest,21,11,1,4,52,564,396,5,1,0,4,1,4-5-1,bloque_medio,17,7,5,8,48,550,452,9,2,1,3,0,3-5-2,presion_alta,Victoria_Visitante
+Clausura_2025,Aurora,GV San Jose,21,8,2,4,57,397,286,6,1,0,4,1,4-5-1,bloque_medio,21,6,1,8,43,372,330,9,2,0,4,0,5-4-1,contraataque,Victoria_Local
+Clausura_2025,Aurora,Always Ready,19,10,1,8,49,547,385,10,1,0,6,1,5-3-2,bloque_medio,15,4,4,4,51,498,446,8,2,0,2,0,4-2-4,ofensivo,Victoria_Visitante
+Clausura_2025,Aurora,Nacional Potosi,17,6,4,6,57,517,463,5,2,0,4,1,5-3-2,bloque_medio,14,6,2,8,43,406,352,11,1,0,1,0,4-4-2,presion_alta,Victoria_Local
+Clausura_2025,Aurora,Blooming,23,8,1,5,46,491,403,7,3,0,4,1,5-3-2,bloque_medio,17,8,1,3,54,487,371,12,1,0,2,0,3-4-3,posesion,Empate
+Clausura_2025,Aurora,Jorge Wilstermann,19,7,1,9,60,428,319,10,4,0,2,1,4-4-2,bloque_medio,18,5,3,9,40,457,388,16,2,0,2,0,4-5-1,bloque_medio,Victoria_Visitante
+Clausura_2025,Aurora,Real Tomayapo,16,7,2,6,57,474,363,15,2,0,1,1,4-4-2,bloque_medio,16,7,1,9,43,424,377,11,1,0,3,0,4-3-3,directo,Victoria_Local
+Clausura_2025,Aurora,Independiente Petrolero,19,9,6,8,57,529,380,8,2,0,5,1,4-4-2,bloque_medio,15,6,1,8,43,522,397,13,2,0,4,0,3-5-2,presion_alta,Victoria_Local
+Clausura_2025,Aurora,Oriente Petrolero,18,5,3,7,51,523,369,12,1,0,5,1,5-3-2,bloque_medio,14,6,2,4,49,521,369,10,1,0,4,0,3-4-3,posesion,Victoria_Local
+Clausura_2025,Aurora,Universitario de Vinto,25,9,0,3,57,429,374,12,3,0,6,1,5-3-2,bloque_medio,17,7,0,5,43,422,348,5,0,0,5,0,4-4-2,bloque_medio,Empate
+Clausura_2025,Aurora,San Antonio Bulo Bulo,24,10,2,8,51,444,363,11,2,0,2,1,4-4-2,bloque_medio,14,7,3,5,49,543,445,14,1,0,3,0,4-4-2,directo,Victoria_Visitante
+Clausura_2025,Aurora,Guabira,19,5,2,6,54,472,390,10,1,0,3,1,4-5-1,bloque_medio,17,9,1,4,46,549,426,18,3,0,3,0,5-3-2,directo,Victoria_Local
+Clausura_2025,Aurora,Royal Pari,13,6,5,5,58,496,395,11,1,0,4,1,4-5-1,bloque_medio,14,4,1,9,42,525,464,11,1,0,2,0,4-5-1,bloque_medio,Victoria_Local
+Clausura_2025,Aurora,Real Santa Cruz,18,6,2,6,57,475,348,13,1,0,3,1,4-4-2,bloque_medio,11,5,1,3,43,403,312,10,2,0,3,0,4-4-2,directo,Victoria_Local
+Clausura_2025,Always Ready,Bolivar,17,6,2,3,51,509,348,9,1,0,3,1,4-2-4,ofensivo,20,9,1,9,49,533,417,11,1,0,4,0,3-4-3,posesion,Victoria_Local
+Clausura_2025,Always Ready,The Strongest,16,5,2,6,57,518,408,9,2,0,5,1,4-3-3,ofensivo,21,6,3,10,43,367,314,5,1,0,4,0,4-4-2,presion_alta,Victoria_Visitante
+Clausura_2025,Always Ready,GV San Jose,15,7,2,7,53,443,337,7,2,0,2,1,4-3-3,ofensivo,18,7,0,9,47,525,386,10,0,0,1,0,5-4-1,contraataque,Victoria_Local
+Clausura_2025,Always Ready,Aurora,21,7,2,8,60,513,407,9,2,0,4,1,3-4-3,ofensivo,16,7,1,8,40,480,373,11,4,0,3,0,4-5-1,bloque_medio,Victoria_Local
+Clausura_2025,Always Ready,Nacional Potosi,13,6,2,8,58,483,377,11,1,0,4,1,4-2-4,ofensivo,20,8,1,2,42,418,296,12,2,1,3,0,3-5-2,presion_alta,Victoria_Local
+Clausura_2025,Always Ready,Blooming,20,9,3,7,50,471,368,10,1,0,6,1,4-3-3,ofensivo,19,7,1,8,50,436,390,16,1,0,3,0,3-4-3,posesion,Victoria_Local
+Clausura_2025,Always Ready,Jorge Wilstermann,16,6,2,9,58,450,337,16,1,0,4,1,4-2-4,ofensivo,19,8,1,6,42,442,333,16,0,0,3,0,5-3-2,bloque_medio,Victoria_Local
+Clausura_2025,Always Ready,Real Tomayapo,18,8,2,8,57,451,307,8,2,0,6,1,3-4-3,ofensivo,13,6,1,0,43,435,340,10,3,0,3,0,4-4-2,directo,Victoria_Local
+Clausura_2025,Always Ready,Independiente Petrolero,16,6,2,6,55,503,411,9,0,0,1,1,4-2-4,ofensivo,18,9,2,5,45,465,345,4,2,0,2,0,4-3-3,presion_alta,Empate
+Clausura_2025,Always Ready,Oriente Petrolero,17,8,4,3,53,430,335,6,2,0,2,1,4-2-4,ofensivo,18,9,0,6,47,555,386,17,0,0,1,0,4-2-3-1,posesion,Victoria_Local
+Clausura_2025,Always Ready,Universitario de Vinto,24,11,1,5,59,472,337,9,2,0,3,1,3-4-3,ofensivo,9,4,0,6,41,401,317,10,0,0,2,0,5-3-2,bloque_medio,Victoria_Local
+Clausura_2025,Always Ready,San Antonio Bulo Bulo,22,10,3,4,58,491,372,8,1,0,1,1,3-4-3,ofensivo,18,9,4,6,42,490,411,6,1,0,2,0,4-3-3,directo,Victoria_Visitante
+Clausura_2025,Always Ready,Guabira,21,10,7,8,60,502,430,8,2,0,4,1,4-2-4,ofensivo,19,8,0,4,40,476,385,8,1,0,2,0,4-4-2,directo,Victoria_Local
+Clausura_2025,Always Ready,Royal Pari,20,6,1,3,55,566,433,11,4,0,2,1,4-2-4,ofensivo,8,3,0,7,45,474,324,10,0,0,5,0,5-3-2,bloque_medio,Victoria_Local
+Clausura_2025,Always Ready,Real Santa Cruz,17,6,3,8,61,461,404,6,1,0,3,1,3-4-3,ofensivo,14,7,0,5,39,481,426,15,1,0,2,0,5-3-2,directo,Victoria_Local
+Clausura_2025,Nacional Potosi,Bolivar,21,8,1,8,52,534,379,8,1,0,4,1,4-4-2,presion_alta,18,8,3,4,48,533,422,14,1,0,5,0,3-4-3,posesion,Victoria_Visitante
+Clausura_2025,Nacional Potosi,The Strongest,20,6,2,6,55,550,400,7,1,0,4,1,4-3-3,presion_alta,23,8,0,7,45,494,425,4,1,0,5,0,3-5-2,presion_alta,Victoria_Local
+Clausura_2025,Nacional Potosi,GV San Jose,18,9,4,5,51,468,323,11,1,0,3,1,4-4-2,presion_alta,18,8,2,6,49,440,383,11,1,0,3,0,4-5-1,contraataque,Victoria_Local
+Clausura_2025,Nacional Potosi,Aurora,20,9,0,7,51,478,387,4,1,0,5,1,4-4-2,presion_alta,18,9,0,3,49,471,411,14,2,0,2,0,5-3-2,bloque_medio,Empate
+Clausura_2025,Nacional Potosi,Always Ready,20,9,1,7,49,493,442,13,0,0,5,1,3-5-2,presion_alta,19,8,5,7,51,599,535,7,1,0,5,0,3-4-3,ofensivo,Victoria_Visitante
+Clausura_2025,Nacional Potosi,Blooming,17,8,1,5,50,443,351,7,1,0,5,1,4-4-2,presion_alta,21,9,6,8,50,483,430,7,0,0,2,0,3-4-3,posesion,Victoria_Visitante
+Clausura_2025,Nacional Potosi,Jorge Wilstermann,20,8,2,5,52,373,329,11,1,0,5,1,3-5-2,presion_alta,13,6,2,3,48,576,407,9,2,0,4,0,5-3-2,bloque_medio,Empate
+Clausura_2025,Nacional Potosi,Real Tomayapo,18,9,1,7,54,478,407,8,1,0,2,1,4-3-3,presion_alta,13,4,3,0,46,425,314,12,3,0,3,0,5-3-2,directo,Victoria_Visitante
+Clausura_2025,Nacional Potosi,Independiente Petrolero,24,10,2,12,59,471,378,8,2,0,3,1,4-4-2,presion_alta,20,10,2,8,41,449,367,6,2,0,3,0,3-5-2,presion_alta,Empate
+Clausura_2025,Nacional Potosi,Oriente Petrolero,18,5,0,8,50,488,355,6,0,0,3,1,3-5-2,presion_alta,17,6,0,7,50,486,336,14,1,1,6,0,3-4-3,posesion,Empate
+Clausura_2025,Nacional Potosi,Universitario de Vinto,18,6,6,7,52,446,392,11,2,0,2,1,3-5-2,presion_alta,18,9,1,7,48,432,343,7,0,0,2,0,4-5-1,bloque_medio,Victoria_Local
+Clausura_2025,Nacional Potosi,San Antonio Bulo Bulo,23,8,3,7,54,417,297,14,2,0,4,1,3-5-2,presion_alta,16,5,1,8,46,433,344,16,2,1,3,0,4-3-3,directo,Victoria_Local
+Clausura_2025,Nacional Potosi,Guabira,16,6,3,2,58,475,425,10,2,0,2,1,4-4-2,presion_alta,16,8,1,4,42,460,346,13,1,0,1,0,4-4-2,directo,Victoria_Local
+Clausura_2025,Nacional Potosi,Royal Pari,21,11,3,10,59,452,327,10,0,0,6,1,4-4-2,presion_alta,19,5,1,5,41,541,423,14,2,0,3,0,4-5-1,bloque_medio,Victoria_Local
+Clausura_2025,Nacional Potosi,Real Santa Cruz,16,5,2,2,67,450,318,14,1,0,4,1,3-5-2,presion_alta,11,4,2,4,33,497,433,12,1,0,0,0,4-3-3,directo,Empate
+Clausura_2025,Blooming,Bolivar,16,6,1,11,47,472,409,10,1,0,1,1,4-2-3-1,posesion,18,9,2,6,53,510,427,11,1,0,2,0,3-4-3,posesion,Victoria_Visitante
+Clausura_2025,Blooming,The Strongest,17,9,1,6,59,458,368,10,1,0,4,1,4-2-3-1,posesion,16,5,4,8,41,405,353,12,3,0,3,0,4-3-3,presion_alta,Victoria_Visitante
+Clausura_2025,Blooming,GV San Jose,21,10,2,3,55,507,368,4,1,0,4,1,4-2-3-1,posesion,19,6,4,5,45,454,330,6,3,0,4,0,5-4-1,contraataque,Victoria_Visitante
+Clausura_2025,Blooming,Aurora,18,8,1,5,55,497,425,15,1,0,3,1,3-4-3,posesion,17,9,0,6,45,559,487,9,1,0,4,0,5-3-2,bloque_medio,Victoria_Local
+Clausura_2025,Blooming,Always Ready,16,8,0,4,48,462,409,15,0,0,3,1,4-3-3,posesion,17,6,7,8,52,427,336,11,1,0,4,0,3-4-3,ofensivo,Victoria_Visitante
+Clausura_2025,Blooming,Nacional Potosi,19,5,4,5,60,638,462,13,1,0,4,1,4-2-3-1,posesion,15,6,1,9,40,436,380,9,2,0,1,0,3-5-2,presion_alta,Victoria_Local
+Clausura_2025,Blooming,Jorge Wilstermann,20,9,3,8,55,448,389,10,1,0,6,1,4-2-3-1,posesion,16,7,0,3,45,541,427,11,1,0,2,0,5-3-2,bloque_medio,Victoria_Local
+Clausura_2025,Blooming,Real Tomayapo,21,11,5,5,53,485,350,4,2,0,4,1,3-4-3,posesion,23,8,0,5,47,430,366,13,1,0,3,0,4-4-2,directo,Victoria_Local
+Clausura_2025,Blooming,Independiente Petrolero,22,7,0,5,57,443,361,12,1,0,2,1,4-2-3-1,posesion,16,6,3,7,43,448,354,11,0,0,1,0,3-5-2,presion_alta,Victoria_Visitante
+Clausura_2025,Blooming,Oriente Petrolero,14,7,0,2,55,493,439,13,2,0,2,1,4-3-3,posesion,16,6,0,6,45,496,364,8,1,0,1,0,3-4-3,posesion,Empate
+Clausura_2025,Blooming,Universitario de Vinto,16,6,3,0,63,530,443,8,1,0,2,1,3-4-3,posesion,11,4,1,6,37,381,331,12,3,0,2,0,5-3-2,bloque_medio,Victoria_Local
+Clausura_2025,Blooming,San Antonio Bulo Bulo,17,7,3,6,56,448,365,13,2,0,4,1,3-4-3,posesion,13,5,1,4,44,460,367,10,1,0,3,0,5-3-2,directo,Victoria_Local
+Clausura_2025,Blooming,Guabira,19,7,3,8,58,500,409,9,2,0,3,1,4-3-3,posesion,18,5,4,3,42,442,366,11,0,0,2,0,5-3-2,directo,Victoria_Visitante
+Clausura_2025,Blooming,Royal Pari,18,6,6,7,56,513,394,12,0,0,4,1,4-3-3,posesion,13,6,1,4,44,477,386,15,1,1,3,0,5-3-2,bloque_medio,Victoria_Local
+Clausura_2025,Blooming,Real Santa Cruz,20,7,7,6,58,507,394,13,2,0,4,1,4-3-3,posesion,15,7,0,1,42,458,396,15,1,0,3,0,5-3-2,directo,Victoria_Local
+Clausura_2025,Jorge Wilstermann,Bolivar,15,6,0,4,46,513,357,13,1,0,4,1,4-5-1,bloque_medio,18,6,3,4,54,495,352,8,1,0,5,0,4-2-3-1,posesion,Victoria_Visitante
+Clausura_2025,Jorge Wilstermann,The Strongest,17,6,0,8,50,451,378,11,1,0,2,1,4-4-2,bloque_medio,16,4,4,5,50,445,326,11,2,0,4,0,4-4-2,presion_alta,Victoria_Visitante
+Clausura_2025,Jorge Wilstermann,GV San Jose,18,8,0,8,50,463,394,11,0,0,2,1,4-4-2,bloque_medio,17,7,3,5,50,485,357,13,0,0,5,0,4-5-1,contraataque,Victoria_Visitante
+Clausura_2025,Jorge Wilstermann,Aurora,15,5,1,8,56,516,417,10,0,0,5,1,4-4-2,bloque_medio,21,10,1,6,44,407,291,4,1,0,1,0,4-5-1,bloque_medio,Empate
+Clausura_2025,Jorge Wilstermann,Always Ready,21,10,1,5,48,512,362,9,0,0,4,1,4-4-2,bloque_medio,15,6,5,10,52,557,494,12,2,0,1,0,3-4-3,ofensivo,Victoria_Visitante
+Clausura_2025,Jorge Wilstermann,Nacional Potosi,9,2,4,10,54,476,326,6,1,0,1,1,5-3-2,bloque_medio,12,5,1,9,46,514,353,9,4,0,5,0,3-5-2,presion_alta,Victoria_Local
+Clausura_2025,Jorge Wilstermann,Blooming,16,5,3,9,43,460,369,7,0,0,2,1,4-5-1,bloque_medio,18,7,2,9,57,567,393,16,2,0,3,0,3-4-3,posesion,Victoria_Local
+Clausura_2025,Jorge Wilstermann,Real Tomayapo,13,6,1,7,52,423,355,8,1,0,3,1,4-4-2,bloque_medio,16,5,1,7,48,383,340,14,3,0,3,0,4-4-2,directo,Empate
+Clausura_2025,Jorge Wilstermann,Independiente Petrolero,13,6,0,4,48,426,347,8,1,0,2,1,5-3-2,bloque_medio,11,3,1,7,52,521,440,9,3,0,1,0,4-3-3,presion_alta,Victoria_Visitante
+Clausura_2025,Jorge Wilstermann,Oriente Petrolero,17,5,4,6,52,527,414,11,1,0,4,1,4-5-1,bloque_medio,13,4,0,5,48,501,437,14,2,0,5,0,4-2-3-1,posesion,Victoria_Local
+Clausura_2025,Jorge Wilstermann,Universitario de Vinto,18,7,4,5,56,416,367,10,2,0,4,1,4-4-2,bloque_medio,14,5,1,6,44,482,350,14,2,0,4,0,4-4-2,bloque_medio,Victoria_Local
+Clausura_2025,Jorge Wilstermann,San Antonio Bulo Bulo,14,5,4,7,53,517,428,11,0,0,4,1,5-3-2,bloque_medio,18,5,3,4,47,446,372,10,1,0,5,0,4-3-3,directo,Victoria_Local
+Clausura_2025,Jorge Wilstermann,Guabira,18,8,0,4,54,543,374,6,0,0,4,1,4-5-1,bloque_medio,12,4,0,4,46,558,410,10,1,0,2,0,4-3-3,directo,Empate
+Clausura_2025,Jorge Wilstermann,Royal Pari,16,6,5,6,53,396,348,9,1,0,0,1,4-4-2,bloque_medio,12,3,0,6,47,491,350,4,0,0,0,0,4-5-1,bloque_medio,Victoria_Local
+Clausura_2025,Jorge Wilstermann,Real Santa Cruz,16,7,4,7,54,480,430,12,1,0,5,1,4-5-1,bloque_medio,19,5,0,0,46,386,338,17,0,0,2,0,4-4-2,directo,Victoria_Local
+Clausura_2025,Real Tomayapo,Bolivar,18,7,0,6,49,534,454,8,0,0,1,1,5-3-2,directo,21,8,4,5,51,432,368,10,2,0,4,0,3-4-3,posesion,Victoria_Visitante
+Clausura_2025,Real Tomayapo,The Strongest,20,7,0,5,57,530,449,12,0,1,3,1,5-3-2,directo,20,10,3,7,43,488,406,11,2,0,4,0,3-5-2,presion_alta,Victoria_Visitante
+Clausura_2025,Real Tomayapo,GV San Jose,14,6,1,7,48,474,399,9,2,1,1,1,4-3-3,directo,17,7,3,6,52,514,455,6,3,0,4,0,5-4-1,contraataque,Victoria_Visitante
+Clausura_2025,Real Tomayapo,Aurora,19,5,0,5,51,465,411,9,0,0,5,1,4-3-3,directo,23,12,3,9,49,434,320,9,1,0,4,0,4-5-1,bloque_medio,Victoria_Visitante
+Clausura_2025,Real Tomayapo,Always Ready,15,6,1,3,51,532,388,11,1,0,4,1,4-3-3,directo,20,10,4,8,49,481,361,9,0,0,2,0,3-4-3,ofensivo,Victoria_Visitante
+Clausura_2025,Real Tomayapo,Nacional Potosi,17,5,1,4,55,415,337,12,2,0,2,1,5-3-2,directo,18,7,2,5,45,436,317,12,2,0,3,0,4-4-2,presion_alta,Victoria_Visitante
+Clausura_2025,Real Tomayapo,Blooming,17,5,1,7,47,328,291,8,3,0,3,1,5-3-2,directo,14,6,6,5,53,501,348,12,2,0,3,0,4-2-3-1,posesion,Victoria_Visitante
+Clausura_2025,Real Tomayapo,Jorge Wilstermann,17,6,3,8,52,478,401,16,0,1,3,1,4-3-3,directo,18,8,3,5,48,523,404,15,2,0,2,0,4-4-2,bloque_medio,Empate
+Clausura_2025,Real Tomayapo,Independiente Petrolero,22,7,1,3,53,457,386,16,2,0,2,1,5-3-2,directo,16,4,4,8,47,462,331,15,1,0,4,0,3-5-2,presion_alta,Victoria_Visitante
+Clausura_2025,Real Tomayapo,Oriente Petrolero,20,8,0,5,48,521,365,12,2,0,4,1,4-3-3,directo,16,7,1,6,52,562,414,13,1,0,4,0,3-4-3,posesion,Victoria_Visitante
+Clausura_2025,Real Tomayapo,Universitario de Vinto,17,7,0,9,59,477,376,9,2,0,3,1,5-3-2,directo,20,8,1,8,41,459,388,10,0,0,1,0,5-3-2,bloque_medio,Victoria_Visitante
+Clausura_2025,Real Tomayapo,San Antonio Bulo Bulo,16,7,3,3,54,528,362,12,1,0,5,1,4-4-2,directo,14,5,3,6,46,464,342,8,2,0,4,0,5-3-2,directo,Empate
+Clausura_2025,Real Tomayapo,Guabira,15,5,0,7,56,489,369,14,1,0,2,1,4-3-3,directo,15,5,2,8,44,472,339,10,3,0,2,0,4-3-3,directo,Victoria_Visitante
+Clausura_2025,Real Tomayapo,Royal Pari,20,9,1,5,52,523,459,18,1,0,3,1,4-4-2,directo,17,5,1,6,48,394,278,15,2,0,3,0,4-5-1,bloque_medio,Empate
+Clausura_2025,Real Tomayapo,Real Santa Cruz,13,4,1,2,50,510,367,11,1,0,2,1,4-3-3,directo,14,5,2,4,50,489,385,12,2,0,1,0,4-3-3,directo,Victoria_Visitante
+Clausura_2025,Independiente Petrolero,Bolivar,19,7,0,7,48,484,383,10,1,0,4,1,3-5-2,presion_alta,19,9,0,7,52,470,385,10,1,0,5,0,3-4-3,posesion,Empate
+Clausura_2025,Independiente Petrolero,The Strongest,18,5,2,5,51,361,278,13,2,0,5,1,4-4-2,presion_alta,21,6,1,9,49,475,408,9,2,0,1,0,4-4-2,presion_alta,Victoria_Local
+Clausura_2025,Independiente Petrolero,GV San Jose,19,10,0,5,57,512,460,14,2,0,4,1,4-3-3,presion_alta,16,5,3,9,43,429,377,5,0,0,4,0,4-5-1,contraataque,Victoria_Visitante
+Clausura_2025,Independiente Petrolero,Aurora,17,6,1,7,46,435,323,11,1,0,1,1,3-5-2,presion_alta,17,5,2,9,54,455,373,5,1,0,5,0,4-4-2,bloque_medio,Victoria_Visitante
+Clausura_2025,Independiente Petrolero,Always Ready,19,5,1,5,51,504,405,9,1,0,5,1,4-4-2,presion_alta,24,10,2,5,49,458,376,12,1,0,1,0,3-4-3,ofensivo,Victoria_Visitante
+Clausura_2025,Independiente Petrolero,Nacional Potosi,18,5,1,5,53,547,442,9,1,0,2,1,3-5-2,presion_alta,13,5,6,5,47,482,394,8,1,0,2,0,3-5-2,presion_alta,Victoria_Visitante
+Clausura_2025,Independiente Petrolero,Blooming,18,5,2,6,54,534,389,7,1,0,2,1,3-5-2,presion_alta,19,8,4,7,46,481,382,8,2,0,2,0,3-4-3,posesion,Victoria_Visitante
+Clausura_2025,Independiente Petrolero,Jorge Wilstermann,18,6,1,5,54,502,359,11,1,0,3,1,3-5-2,presion_alta,18,8,4,5,46,477,412,10,0,0,5,0,4-4-2,bloque_medio,Victoria_Visitante
+Clausura_2025,Independiente Petrolero,Real Tomayapo,21,6,1,7,53,380,324,12,1,1,2,1,3-5-2,presion_alta,19,9,0,1,47,509,397,5,1,0,2,0,4-4-2,directo,Victoria_Local
+Clausura_2025,Independiente Petrolero,Oriente Petrolero,18,6,1,2,49,491,376,10,1,0,0,1,4-3-3,presion_alta,13,4,5,4,51,488,436,16,2,0,4,0,4-2-3-1,posesion,Victoria_Visitante
+Clausura_2025,Independiente Petrolero,Universitario de Vinto,18,8,3,8,53,409,294,12,1,0,4,1,3-5-2,presion_alta,17,7,1,5,47,399,278,8,2,0,2,0,4-5-1,bloque_medio,Victoria_Local
+Clausura_2025,Independiente Petrolero,San Antonio Bulo Bulo,15,4,0,5,48,426,304,9,2,0,2,1,3-5-2,presion_alta,17,7,2,7,52,472,414,14,3,0,2,0,4-4-2,directo,Victoria_Visitante
+Clausura_2025,Independiente Petrolero,Guabira,16,6,1,8,53,473,350,8,1,0,1,1,4-3-3,presion_alta,14,4,4,7,47,459,381,14,1,0,3,0,4-3-3,directo,Victoria_Visitante
+Clausura_2025,Independiente Petrolero,Royal Pari,19,9,2,7,58,452,394,8,1,0,4,1,3-5-2,presion_alta,12,5,2,5,42,483,399,11,0,0,3,0,4-4-2,bloque_medio,Empate
+Clausura_2025,Independiente Petrolero,Real Santa Cruz,15,6,2,5,53,532,364,15,2,0,2,1,3-5-2,presion_alta,11,5,0,5,47,401,339,17,1,0,4,0,5-3-2,directo,Victoria_Local
+Clausura_2025,Oriente Petrolero,Bolivar,21,9,0,6,48,491,341,6,1,0,3,1,4-2-3-1,posesion,18,8,6,6,52,491,396,10,2,0,2,0,4-2-3-1,posesion,Victoria_Visitante
+Clausura_2025,Oriente Petrolero,The Strongest,15,4,1,5,56,456,312,10,0,0,4,1,3-4-3,posesion,15,4,3,8,44,450,377,8,3,0,3,0,3-5-2,presion_alta,Victoria_Visitante
+Clausura_2025,Oriente Petrolero,GV San Jose,12,5,3,4,54,521,426,8,1,0,2,1,4-2-3-1,posesion,20,6,3,10,46,529,428,9,1,0,2,0,4-4-2,contraataque,Empate
+Clausura_2025,Oriente Petrolero,Aurora,10,4,4,8,56,504,387,12,2,0,2,1,3-4-3,posesion,17,7,2,6,44,464,365,8,1,0,5,0,4-4-2,bloque_medio,Victoria_Local
+Clausura_2025,Oriente Petrolero,Always Ready,20,10,0,7,49,490,352,13,2,0,3,1,4-3-3,posesion,15,4,4,3,51,492,407,11,1,0,2,0,3-4-3,ofensivo,Victoria_Visitante
+Clausura_2025,Oriente Petrolero,Nacional Potosi,14,5,3,8,54,556,442,9,2,0,2,1,3-4-3,posesion,21,10,2,7,46,494,394,14,2,0,1,0,4-3-3,presion_alta,Victoria_Local
+Clausura_2025,Oriente Petrolero,Blooming,11,3,1,6,50,502,377,15,1,0,2,1,3-4-3,posesion,19,8,4,7,50,454,407,6,1,0,5,0,4-3-3,posesion,Victoria_Visitante
+Clausura_2025,Oriente Petrolero,Jorge Wilstermann,17,6,4,7,55,487,368,13,2,0,3,1,4-3-3,posesion,19,8,1,8,45,526,398,7,1,0,1,0,4-4-2,bloque_medio,Victoria_Local
+Clausura_2025,Oriente Petrolero,Real Tomayapo,11,5,0,6,59,475,333,13,0,0,5,1,3-4-3,posesion,17,6,3,5,41,408,308,17,1,0,3,0,4-4-2,directo,Victoria_Visitante
+Clausura_2025,Oriente Petrolero,Independiente Petrolero,18,7,3,5,57,556,436,10,3,0,2,1,3-4-3,posesion,17,6,2,6,43,439,372,12,2,1,5,0,4-4-2,presion_alta,Victoria_Local
+Clausura_2025,Oriente Petrolero,Universitario de Vinto,16,7,3,6,61,499,378,8,2,0,4,1,3-4-3,posesion,10,4,0,6,39,488,352,8,1,0,3,0,4-5-1,bloque_medio,Victoria_Local
+Clausura_2025,Oriente Petrolero,San Antonio Bulo Bulo,13,6,2,6,53,499,387,11,0,0,3,1,4-3-3,posesion,21,9,2,6,47,476,343,8,0,0,1,0,5-3-2,directo,Empate
+Clausura_2025,Oriente Petrolero,Guabira,15,8,1,8,61,440,384,9,2,0,3,1,4-2-3-1,posesion,19,7,2,3,39,467,378,8,1,0,5,0,4-4-2,directo,Victoria_Visitante
+Clausura_2025,Oriente Petrolero,Royal Pari,14,4,3,6,56,488,355,11,1,0,2,1,4-3-3,posesion,9,3,1,6,44,486,405,9,1,0,3,0,5-3-2,bloque_medio,Victoria_Local
+Clausura_2025,Oriente Petrolero,Real Santa Cruz,16,7,0,7,66,473,424,11,0,0,1,1,4-2-3-1,posesion,14,7,1,7,34,465,351,12,2,0,2,0,4-3-3,directo,Victoria_Visitante
+Clausura_2025,Universitario de Vinto,Bolivar,12,3,1,4,48,435,351,15,2,0,3,1,5-3-2,bloque_medio,18,8,5,9,52,473,392,10,0,0,4,0,4-3-3,posesion,Victoria_Visitante
+Clausura_2025,Universitario de Vinto,The Strongest,12,5,2,6,58,517,383,13,3,0,3,1,4-4-2,bloque_medio,18,7,4,7,42,446,341,10,1,0,4,0,4-4-2,presion_alta,Victoria_Visitante
+Clausura_2025,Universitario de Vinto,GV San Jose,9,3,0,2,53,477,373,15,1,0,4,1,5-3-2,bloque_medio,17,5,5,8,47,489,343,13,1,0,4,0,4-4-2,contraataque,Victoria_Visitante
+Clausura_2025,Universitario de Vinto,Aurora,11,5,0,6,48,533,419,17,2,0,4,1,4-5-1,bloque_medio,20,10,1,8,52,548,405,7,1,0,3,0,5-3-2,bloque_medio,Victoria_Visitante
+Clausura_2025,Universitario de Vinto,Always Ready,14,5,0,6,44,514,379,16,2,0,0,1,4-4-2,bloque_medio,18,7,6,9,56,482,350,16,2,0,3,0,3-4-3,ofensivo,Victoria_Visitante
+Clausura_2025,Universitario de Vinto,Nacional Potosi,15,6,2,3,51,499,386,16,2,0,3,1,4-4-2,bloque_medio,16,6,1,5,49,453,336,11,2,0,3,0,3-5-2,presion_alta,Victoria_Local
+Clausura_2025,Universitario de Vinto,Blooming,21,6,1,7,48,513,355,9,1,0,3,1,4-5-1,bloque_medio,16,5,6,5,52,500,375,6,3,0,4,0,4-2-3-1,posesion,Victoria_Visitante
+Clausura_2025,Universitario de Vinto,Jorge Wilstermann,16,5,2,6,50,434,330,14,2,0,2,1,4-4-2,bloque_medio,17,6,2,6,50,417,339,15,2,0,3,0,5-3-2,bloque_medio,Empate
+Clausura_2025,Universitario de Vinto,Real Tomayapo,13,5,1,5,50,454,320,11,1,0,2,1,5-3-2,bloque_medio,12,4,2,6,50,433,369,12,3,0,3,0,4-4-2,directo,Victoria_Visitante
+Clausura_2025,Universitario de Vinto,Independiente Petrolero,16,5,1,5,54,552,449,11,1,0,3,1,5-3-2,bloque_medio,13,5,1,7,46,461,328,11,2,1,2,0,4-4-2,presion_alta,Empate
+Clausura_2025,Universitario de Vinto,Oriente Petrolero,21,9,0,3,44,486,433,16,0,0,3,1,4-4-2,bloque_medio,16,5,5,6,56,447,344,14,0,0,2,0,3-4-3,posesion,Victoria_Visitante
+Clausura_2025,Universitario de Vinto,San Antonio Bulo Bulo,18,8,0,6,50,523,404,12,1,0,3,1,4-4-2,bloque_medio,22,9,1,8,50,518,375,12,1,0,7,0,5-3-2,directo,Victoria_Visitante
+Clausura_2025,Universitario de Vinto,Guabira,19,9,2,4,49,326,252,11,2,0,1,1,5-3-2,bloque_medio,16,7,4,6,51,496,426,12,2,0,3,0,5-3-2,directo,Victoria_Visitante
+Clausura_2025,Universitario de Vinto,Royal Pari,16,5,1,9,54,406,277,10,1,0,3,1,5-3-2,bloque_medio,14,5,1,5,46,436,356,9,2,0,3,0,4-4-2,bloque_medio,Empate
+Clausura_2025,Universitario de Vinto,Real Santa Cruz,14,4,2,5,54,524,427,9,0,0,2,1,5-3-2,bloque_medio,14,6,0,6,46,407,363,9,1,0,3,0,4-3-3,directo,Victoria_Local
+Clausura_2025,San Antonio Bulo Bulo,Bolivar,17,5,0,6,50,524,369,13,1,0,3,1,4-4-2,directo,19,5,4,6,50,510,424,8,3,0,5,0,4-3-3,posesion,Victoria_Visitante
+Clausura_2025,San Antonio Bulo Bulo,The Strongest,19,9,2,8,56,583,427,5,1,0,4,1,4-4-2,directo,16,5,2,8,44,378,260,15,3,0,3,0,3-5-2,presion_alta,Empate
+Clausura_2025,San Antonio Bulo Bulo,GV San Jose,19,8,1,8,55,391,277,15,0,0,4,1,5-3-2,directo,16,5,2,9,45,493,440,5,2,0,6,0,4-4-2,contraataque,Victoria_Visitante
+Clausura_2025,San Antonio Bulo Bulo,Aurora,15,5,1,5,55,437,379,9,2,0,2,1,5-3-2,directo,13,4,1,7,45,491,439,11,2,0,3,0,4-4-2,bloque_medio,Empate
+Clausura_2025,San Antonio Bulo Bulo,Always Ready,21,9,4,6,52,521,465,9,1,0,3,1,5-3-2,directo,13,5,1,8,48,488,434,6,0,1,4,0,4-2-4,ofensivo,Victoria_Local
+Clausura_2025,San Antonio Bulo Bulo,Nacional Potosi,15,7,1,5,54,538,393,5,0,0,3,1,5-3-2,directo,14,5,2,5,46,467,386,5,3,0,1,0,3-5-2,presion_alta,Victoria_Visitante
+Clausura_2025,San Antonio Bulo Bulo,Blooming,17,6,3,4,48,487,405,4,2,0,3,1,5-3-2,directo,16,5,2,6,52,551,431,10,2,0,3,0,3-4-3,posesion,Victoria_Local
+Clausura_2025,San Antonio Bulo Bulo,Jorge Wilstermann,16,8,3,5,53,497,376,8,1,0,1,1,4-3-3,directo,19,6,0,4,47,477,414,12,1,0,2,0,4-5-1,bloque_medio,Victoria_Local
+Clausura_2025,San Antonio Bulo Bulo,Real Tomayapo,16,7,1,4,55,426,369,7,2,0,3,1,4-4-2,directo,14,6,3,5,45,378,335,11,0,0,1,0,4-3-3,directo,Victoria_Visitante
+Clausura_2025,San Antonio Bulo Bulo,Independiente Petrolero,15,5,4,6,48,445,336,8,2,0,4,1,4-3-3,directo,13,5,1,10,52,499,447,8,2,0,3,0,4-4-2,presion_alta,Victoria_Local
+Clausura_2025,San Antonio Bulo Bulo,Oriente Petrolero,18,9,3,5,50,411,300,7,1,0,2,1,4-4-2,directo,21,9,2,4,50,524,458,8,1,0,3,0,4-2-3-1,posesion,Victoria_Local
+Clausura_2025,San Antonio Bulo Bulo,Universitario de Vinto,14,7,0,8,57,560,422,6,3,0,3,1,4-4-2,directo,18,7,1,5,43,466,386,12,1,0,3,0,4-4-2,bloque_medio,Victoria_Visitante
+Clausura_2025,San Antonio Bulo Bulo,Guabira,23,10,7,4,54,448,354,9,2,0,2,1,4-4-2,directo,18,5,0,8,46,434,380,14,2,0,6,0,4-4-2,directo,Victoria_Local
+Clausura_2025,San Antonio Bulo Bulo,Royal Pari,23,9,5,3,57,513,369,7,2,1,2,1,4-4-2,directo,15,6,4,8,43,454,385,9,0,0,2,0,4-5-1,bloque_medio,Victoria_Local
+Clausura_2025,San Antonio Bulo Bulo,Real Santa Cruz,17,7,4,10,54,470,351,13,0,0,2,1,5-3-2,directo,17,6,1,5,46,432,324,6,2,0,2,0,5-3-2,directo,Victoria_Local
+Clausura_2025,Guabira,Bolivar,20,10,2,5,47,541,444,18,1,1,3,1,4-4-2,directo,18,8,4,9,53,444,366,17,1,0,4,0,4-2-3-1,posesion,Victoria_Visitante
+Clausura_2025,Guabira,The Strongest,14,4,3,6,50,433,314,8,1,0,3,1,5-3-2,directo,18,8,3,10,50,401,305,7,2,0,2,0,4-4-2,presion_alta,Empate
+Clausura_2025,Guabira,GV San Jose,14,5,1,8,48,520,367,8,1,0,2,1,4-4-2,directo,17,7,3,8,52,517,450,6,3,0,6,0,5-4-1,contraataque,Victoria_Visitante
+Clausura_2025,Guabira,Aurora,13,5,1,5,53,469,379,8,2,0,2,1,5-3-2,directo,18,5,1,12,47,461,408,15,1,0,5,0,5-3-2,bloque_medio,Empate
+Clausura_2025,Guabira,Always Ready,19,5,2,3,45,444,391,11,2,0,1,1,4-3-3,directo,19,8,3,8,55,464,327,10,0,0,4,0,3-4-3,ofensivo,Victoria_Visitante
+Clausura_2025,Guabira,Nacional Potosi,16,4,2,5,51,382,330,8,3,0,2,1,4-3-3,directo,22,6,6,7,49,372,329,13,3,0,4,0,4-3-3,presion_alta,Victoria_Visitante
+Clausura_2025,Guabira,Blooming,21,7,1,6,46,483,366,7,1,0,2,1,4-4-2,directo,26,9,5,8,54,549,382,13,0,0,4,0,4-2-3-1,posesion,Victoria_Visitante
+Clausura_2025,Guabira,Jorge Wilstermann,16,5,2,8,55,471,324,9,2,0,2,1,4-3-3,directo,16,8,2,9,45,455,352,12,2,0,3,0,4-5-1,bloque_medio,Empate
+Clausura_2025,Guabira,Real Tomayapo,11,5,4,5,55,448,350,9,2,0,2,1,4-4-2,directo,17,8,2,5,45,447,375,12,1,0,4,0,4-4-2,directo,Victoria_Local
+Clausura_2025,Guabira,Independiente Petrolero,18,8,1,5,58,449,399,15,1,0,1,1,4-3-3,directo,17,8,3,8,42,414,298,12,2,0,4,0,4-4-2,presion_alta,Victoria_Visitante
+Clausura_2025,Guabira,Oriente Petrolero,13,6,2,5,50,519,442,12,0,0,4,1,5-3-2,directo,20,6,2,4,50,458,351,8,1,1,2,0,3-4-3,posesion,Empate
+Clausura_2025,Guabira,Universitario de Vinto,15,5,1,6,55,466,378,11,0,0,3,1,5-3-2,directo,15,6,1,3,45,508,420,11,2,0,2,0,4-5-1,bloque_medio,Empate
+Clausura_2025,Guabira,San Antonio Bulo Bulo,15,7,1,1,50,537,382,12,0,0,2,1,4-4-2,directo,15,6,5,7,50,417,330,12,1,0,2,0,5-3-2,directo,Victoria_Visitante
+Clausura_2025,Guabira,Royal Pari,13,5,1,6,55,487,383,17,1,0,3,1,4-4-2,directo,18,9,4,5,45,484,360,14,2,0,4,0,5-3-2,bloque_medio,Victoria_Visitante
+Clausura_2025,Guabira,Real Santa Cruz,17,8,4,3,54,476,416,16,1,0,3,1,4-3-3,directo,12,5,2,6,46,430,309,16,2,0,2,0,5-3-2,directo,Victoria_Local
+Clausura_2025,Royal Pari,Bolivar,16,7,1,6,47,458,330,13,2,0,3,1,4-4-2,bloque_medio,20,7,4,2,53,494,375,10,0,0,6,0,3-4-3,posesion,Victoria_Visitante
+Clausura_2025,Royal Pari,The Strongest,16,7,0,5,49,449,388,9,0,0,2,1,4-4-2,bloque_medio,18,6,2,6,51,469,346,7,1,0,3,0,4-4-2,presion_alta,Victoria_Visitante
+Clausura_2025,Royal Pari,GV San Jose,15,7,2,5,47,435,350,13,1,0,3,1,4-4-2,bloque_medio,15,6,0,9,53,455,344,9,1,0,4,0,4-5-1,contraataque,Victoria_Local
+Clausura_2025,Royal Pari,Aurora,10,4,2,6,48,465,326,16,2,0,1,1,4-4-2,bloque_medio,14,7,3,6,52,474,373,13,1,0,4,0,4-4-2,bloque_medio,Victoria_Visitante
+Clausura_2025,Royal Pari,Always Ready,14,4,0,9,48,526,371,14,0,0,2,1,5-3-2,bloque_medio,16,4,6,7,52,523,417,11,2,0,3,0,3-4-3,ofensivo,Victoria_Visitante
+Clausura_2025,Royal Pari,Nacional Potosi,12,3,1,2,55,521,375,11,0,0,2,1,5-3-2,bloque_medio,18,7,2,9,45,448,368,7,2,0,5,0,4-3-3,presion_alta,Victoria_Visitante
+Clausura_2025,Royal Pari,Blooming,16,6,4,4,50,441,314,13,2,0,3,1,5-3-2,bloque_medio,22,8,1,7,50,518,368,7,1,0,4,0,4-2-3-1,posesion,Victoria_Local
+Clausura_2025,Royal Pari,Jorge Wilstermann,15,6,0,5,49,374,325,10,0,0,2,1,5-3-2,bloque_medio,16,6,2,5,51,472,399,13,0,0,3,0,4-5-1,bloque_medio,Victoria_Visitante
+Clausura_2025,Royal Pari,Real Tomayapo,22,11,1,6,50,484,415,10,3,0,3,1,5-3-2,bloque_medio,13,5,1,6,50,457,373,14,2,0,3,0,5-3-2,directo,Empate
+Clausura_2025,Royal Pari,Independiente Petrolero,13,4,3,2,54,473,339,12,1,0,4,1,4-5-1,bloque_medio,22,7,0,8,46,425,336,10,2,0,0,0,3-5-2,presion_alta,Victoria_Local
+Clausura_2025,Royal Pari,Oriente Petrolero,14,5,2,7,52,502,364,11,2,0,1,1,4-5-1,bloque_medio,19,8,1,4,48,519,414,13,3,0,3,0,3-4-3,posesion,Victoria_Local
+Clausura_2025,Royal Pari,Universitario de Vinto,17,8,1,5,58,474,395,13,0,0,2,1,4-4-2,bloque_medio,15,6,0,7,42,445,389,13,2,0,6,0,4-5-1,bloque_medio,Victoria_Local
+Clausura_2025,Royal Pari,San Antonio Bulo Bulo,20,10,1,7,56,468,356,9,1,0,2,1,5-3-2,bloque_medio,16,4,2,8,44,518,408,14,3,0,4,0,4-4-2,directo,Victoria_Visitante
+Clausura_2025,Royal Pari,Guabira,12,6,0,4,52,499,431,14,2,0,3,1,4-5-1,bloque_medio,14,7,3,5,48,516,457,14,1,0,3,0,4-4-2,directo,Victoria_Visitante
+Clausura_2025,Royal Pari,Real Santa Cruz,16,8,4,8,55,411,306,12,1,0,3,1,4-4-2,bloque_medio,9,4,3,4,45,493,399,10,0,0,2,0,5-3-2,directo,Victoria_Local
+Clausura_2025,Real Santa Cruz,Bolivar,16,7,0,3,47,453,384,9,1,0,4,1,4-3-3,directo,15,7,6,8,53,405,354,8,0,0,3,0,4-2-3-1,posesion,Victoria_Visitante
+Clausura_2025,Real Santa Cruz,The Strongest,12,3,0,6,46,488,435,10,2,1,3,1,4-3-3,directo,18,7,1,6,54,472,374,10,1,0,4,0,4-3-3,presion_alta,Victoria_Visitante
+Clausura_2025,Real Santa Cruz,GV San Jose,13,5,1,3,45,427,372,10,2,0,1,1,5-3-2,directo,19,9,2,7,55,503,425,9,2,0,4,0,5-4-1,contraataque,Victoria_Visitante
+Clausura_2025,Real Santa Cruz,Aurora,13,4,0,7,47,430,327,5,0,0,1,1,4-3-3,directo,22,12,5,10,53,369,255,10,2,0,2,0,4-4-2,bloque_medio,Victoria_Visitante
+Clausura_2025,Real Santa Cruz,Always Ready,14,6,1,2,48,493,434,12,1,0,0,1,5-3-2,directo,25,7,5,7,52,513,430,7,1,0,5,0,3-4-3,ofensivo,Victoria_Visitante
+Clausura_2025,Real Santa Cruz,Nacional Potosi,14,4,1,5,47,425,332,16,1,0,1,1,4-3-3,directo,15,7,7,6,53,593,525,9,2,0,2,0,3-5-2,presion_alta,Victoria_Visitante
+Clausura_2025,Real Santa Cruz,Blooming,12,5,2,6,51,462,351,12,2,0,1,1,4-4-2,directo,15,7,6,5,49,495,402,8,3,0,2,0,4-3-3,posesion,Victoria_Visitante
+Clausura_2025,Real Santa Cruz,Jorge Wilstermann,16,7,0,5,45,498,412,9,2,0,3,1,4-4-2,directo,9,3,4,7,55,451,326,10,2,0,1,0,5-3-2,bloque_medio,Victoria_Visitante
+Clausura_2025,Real Santa Cruz,Real Tomayapo,13,4,1,3,49,518,460,15,1,0,3,1,4-3-3,directo,12,4,1,10,51,504,356,16,0,0,1,0,4-4-2,directo,Empate
+Clausura_2025,Real Santa Cruz,Independiente Petrolero,13,5,0,1,51,470,333,10,0,0,2,1,4-4-2,directo,18,9,2,7,49,569,503,8,1,1,3,0,3-5-2,presion_alta,Victoria_Visitante
+Clausura_2025,Real Santa Cruz,Oriente Petrolero,14,5,1,7,50,481,370,15,1,0,2,1,4-4-2,directo,20,6,9,7,50,503,405,11,1,0,0,0,4-3-3,posesion,Victoria_Visitante
+Clausura_2025,Real Santa Cruz,Universitario de Vinto,15,5,1,3,58,450,399,12,2,0,2,1,4-3-3,directo,11,4,0,5,42,416,303,12,1,0,3,0,4-5-1,bloque_medio,Victoria_Local
+Clausura_2025,Real Santa Cruz,San Antonio Bulo Bulo,15,7,2,2,48,441,348,14,0,0,0,1,4-3-3,directo,17,8,5,7,52,385,330,12,1,0,1,0,5-3-2,directo,Victoria_Visitante
+Clausura_2025,Real Santa Cruz,Guabira,15,5,1,2,47,427,312,16,2,0,0,1,4-3-3,directo,18,6,3,10,53,517,453,11,1,0,1,0,4-4-2,directo,Victoria_Visitante
+Clausura_2025,Real Santa Cruz,Royal Pari,19,6,1,4,50,395,304,16,1,0,2,1,4-3-3,directo,9,3,1,5,50,499,347,14,1,0,2,0,5-3-2,bloque_medio,Empate
+Apertura_2025,Always Ready,Bolivar,17,5,3,7,58,493,350,11,0,0,4,1,4-2-4,ofensivo,16,8,0,6,42,461,342,11,1,0,5,0,4-3-3,posesion,Victoria_Local
+Apertura_2025,Always Ready,The Strongest,15,4,3,5,55,457,335,17,2,0,4,1,3-4-3,ofensivo,18,8,0,6,45,515,405,9,0,0,3,0,4-3-3,presion_alta,Victoria_Local
+Apertura_2025,Always Ready,San Antonio Bulo Bulo,18,7,4,8,54,477,338,11,2,0,1,1,3-4-3,ofensivo,16,7,1,4,46,434,336,5,0,0,3,0,5-3-2,directo,Victoria_Local
+Apertura_2025,Always Ready,Blooming,29,12,4,7,55,479,359,10,2,0,7,1,4-3-3,ofensivo,22,10,5,7,45,440,316,9,1,0,1,0,4-3-3,posesion,Victoria_Visitante
+Apertura_2025,Always Ready,Independiente Petrolero,21,9,4,8,60,506,385,10,0,0,5,1,4-2-4,ofensivo,20,10,0,6,40,387,266,13,1,0,4,0,4-3-3,presion_alta,Victoria_Local
+Apertura_2025,Always Ready,Nacional Potosi,20,8,3,8,55,546,425,11,3,1,3,1,3-4-3,ofensivo,21,7,1,6,45,463,316,8,0,0,4,0,4-3-3,presion_alta,Victoria_Local
+Apertura_2025,Always Ready,Guabira,24,8,1,6,58,456,400,13,1,0,2,1,3-4-3,ofensivo,10,3,1,1,42,502,411,8,1,0,6,0,4-4-2,directo,Empate
+Apertura_2025,Always Ready,GV San Jose,16,8,3,3,53,571,406,12,2,0,4,1,4-2-4,ofensivo,17,5,2,6,47,444,341,7,0,0,3,0,4-5-1,contraataque,Victoria_Local
+Apertura_2025,Always Ready,Aurora,20,6,3,5,57,451,387,7,3,0,4,1,3-4-3,ofensivo,14,6,0,3,43,526,414,5,2,0,3,0,5-3-2,bloque_medio,Victoria_Local
+Apertura_2025,Always Ready,Real Tomayapo,21,7,2,6,62,507,378,9,1,0,4,1,4-3-3,ofensivo,18,7,3,4,38,412,281,16,0,0,3,0,4-3-3,directo,Victoria_Visitante
+Apertura_2025,Always Ready,Oriente Petrolero,15,4,5,6,53,430,307,10,0,0,3,1,4-3-3,ofensivo,16,6,1,5,47,444,385,10,2,0,2,0,3-4-3,posesion,Victoria_Local
+Apertura_2025,Always Ready,Real Oruro,23,9,3,9,58,485,413,10,2,0,3,1,3-4-3,ofensivo,10,4,1,6,42,459,376,10,3,0,4,0,4-4-2,directo,Victoria_Local
+Apertura_2025,Always Ready,Universitario de Vinto,23,11,5,2,56,476,366,6,3,0,3,1,4-2-4,ofensivo,15,6,1,5,44,443,348,12,0,0,4,0,5-3-2,bloque_medio,Victoria_Local
+Apertura_2025,Always Ready,ABB,16,7,5,5,61,501,443,10,1,1,4,1,4-3-3,ofensivo,20,7,0,5,39,433,314,11,0,0,1,0,4-4-2,bloque_medio,Victoria_Local
+Apertura_2025,Always Ready,Jorge Wilstermann,19,9,0,5,56,426,289,12,2,0,2,1,4-2-4,ofensivo,14,6,0,3,44,457,324,11,2,0,6,0,4-5-1,bloque_medio,Empate
+Apertura_2025,Bolivar,Always Ready,20,8,3,5,50,514,426,8,1,0,4,1,3-4-3,posesion,21,10,3,8,50,446,393,14,3,0,2,0,4-3-3,ofensivo,Empate
+Apertura_2025,Bolivar,The Strongest,21,10,1,5,54,531,394,6,0,0,5,1,4-2-3-1,posesion,18,7,3,9,46,466,330,8,0,0,6,0,4-4-2,presion_alta,Victoria_Visitante
+Apertura_2025,Bolivar,San Antonio Bulo Bulo,23,9,1,7,55,520,456,15,1,0,5,1,3-4-3,posesion,16,6,3,8,45,374,290,4,0,0,3,0,4-4-2,directo,Victoria_Visitante
+Apertura_2025,Bolivar,Blooming,15,7,4,10,51,507,353,10,3,0,3,1,3-4-3,posesion,17,5,0,7,49,580,443,4,1,0,4,0,3-4-3,posesion,Victoria_Local
+Apertura_2025,Bolivar,Independiente Petrolero,20,7,4,8,59,502,434,7,3,0,3,1,4-3-3,posesion,20,6,2,2,41,388,322,11,1,0,4,0,4-3-3,presion_alta,Victoria_Local
+Apertura_2025,Bolivar,Nacional Potosi,20,9,1,6,58,514,381,11,3,0,2,1,4-2-3-1,posesion,24,9,1,8,42,449,398,12,1,0,3,0,4-3-3,presion_alta,Empate
+Apertura_2025,Bolivar,Guabira,20,9,3,5,58,460,336,4,1,0,5,1,3-4-3,posesion,15,6,0,5,42,496,442,8,1,0,2,0,4-4-2,directo,Victoria_Local
+Apertura_2025,Bolivar,GV San Jose,16,5,3,7,56,497,404,12,2,0,3,1,4-3-3,posesion,24,9,2,7,44,501,429,8,1,0,4,0,5-4-1,contraataque,Victoria_Local
+Apertura_2025,Bolivar,Aurora,21,11,1,4,59,408,353,11,2,0,5,1,4-3-3,posesion,18,7,1,6,41,556,485,7,2,0,3,0,5-3-2,bloque_medio,Empate
+Apertura_2025,Bolivar,Real Tomayapo,22,8,1,9,56,599,486,5,2,0,3,1,4-2-3-1,posesion,14,7,1,3,44,398,292,8,1,0,2,0,4-3-3,directo,Empate
+Apertura_2025,Bolivar,Oriente Petrolero,23,8,1,9,53,467,377,8,2,0,5,1,4-3-3,posesion,16,5,1,4,47,471,390,11,1,0,1,0,3-4-3,posesion,Empate
+Apertura_2025,Bolivar,Real Oruro,20,6,2,7,58,526,384,10,4,1,2,1,4-2-3-1,posesion,13,4,0,5,42,523,443,10,1,0,4,0,5-3-2,directo,Victoria_Local
+Apertura_2025,Bolivar,Universitario de Vinto,26,8,5,6,59,446,356,12,2,0,4,1,3-4-3,posesion,19,7,1,3,41,442,337,14,1,0,2,0,5-3-2,bloque_medio,Victoria_Local
+Apertura_2025,Bolivar,ABB,21,8,5,6,57,483,388,9,2,0,5,1,3-4-3,posesion,11,3,0,6,43,546,411,11,1,0,4,0,4-5-1,bloque_medio,Victoria_Local
+Apertura_2025,Bolivar,Jorge Wilstermann,21,7,1,5,56,469,379,7,2,0,4,1,3-4-3,posesion,17,5,1,7,44,470,339,15,1,0,2,0,4-4-2,bloque_medio,Empate
+Apertura_2025,The Strongest,Always Ready,19,9,1,7,48,516,407,11,1,0,3,1,3-5-2,presion_alta,19,8,1,4,52,403,317,8,0,0,3,0,4-3-3,ofensivo,Empate
+Apertura_2025,The Strongest,Bolivar,21,7,2,7,49,452,386,5,0,1,4,1,4-4-2,presion_alta,17,8,1,9,51,414,313,10,1,0,5,0,4-3-3,posesion,Victoria_Local
+Apertura_2025,The Strongest,San Antonio Bulo Bulo,14,6,1,7,57,571,480,6,1,0,2,1,4-4-2,presion_alta,15,5,1,6,43,420,303,9,2,0,4,0,5-3-2,directo,Empate
+Apertura_2025,The Strongest,Blooming,24,7,3,4,53,463,370,6,0,0,4,1,4-4-2,presion_alta,21,9,1,4,47,388,327,14,1,0,2,0,4-2-3-1,posesion,Victoria_Local
+Apertura_2025,The Strongest,Independiente Petrolero,16,5,5,8,51,502,394,7,1,0,4,1,4-4-2,presion_alta,15,7,0,8,49,405,298,6,2,0,1,0,4-4-2,presion_alta,Victoria_Local
+Apertura_2025,The Strongest,Nacional Potosi,21,10,0,11,56,511,384,10,3,0,4,1,4-4-2,presion_alta,21,10,1,8,44,552,466,7,0,0,3,0,3-5-2,presion_alta,Victoria_Visitante
+Apertura_2025,The Strongest,Guabira,19,7,2,7,57,499,426,15,1,0,5,1,4-4-2,presion_alta,19,6,0,5,43,510,375,9,2,0,3,0,4-3-3,directo,Victoria_Local
+Apertura_2025,The Strongest,GV San Jose,21,10,4,9,53,427,358,11,1,1,5,1,4-3-3,presion_alta,24,10,2,8,47,374,331,5,0,0,3,0,4-5-1,contraataque,Victoria_Local
+Apertura_2025,The Strongest,Aurora,16,7,3,7,50,509,437,10,2,0,3,1,3-5-2,presion_alta,16,8,2,7,50,377,309,8,1,0,1,0,4-5-1,bloque_medio,Victoria_Local
+Apertura_2025,The Strongest,Real Tomayapo,19,6,3,7,56,499,428,12,0,0,6,1,4-4-2,presion_alta,21,11,0,1,44,444,390,8,2,0,3,0,4-4-2,directo,Victoria_Local
+Apertura_2025,The Strongest,Oriente Petrolero,16,8,3,6,54,471,416,7,2,0,3,1,4-4-2,presion_alta,16,7,0,3,46,403,327,5,1,0,4,0,4-2-3-1,posesion,Victoria_Local
+Apertura_2025,The Strongest,Real Oruro,24,11,2,6,60,457,357,10,2,0,3,1,4-3-3,presion_alta,17,5,1,9,40,531,469,12,1,0,2,0,4-4-2,directo,Victoria_Local
+Apertura_2025,The Strongest,Universitario de Vinto,22,7,4,4,55,541,432,11,1,0,4,1,4-4-2,presion_alta,14,5,1,3,45,490,388,14,2,0,5,0,5-3-2,bloque_medio,Victoria_Local
+Apertura_2025,The Strongest,ABB,20,6,2,9,61,468,379,5,0,0,5,1,3-5-2,presion_alta,13,3,2,8,39,450,377,11,1,0,3,0,5-3-2,bloque_medio,Empate
+Apertura_2025,The Strongest,Jorge Wilstermann,20,7,2,7,56,479,380,10,2,0,4,1,3-5-2,presion_alta,12,5,2,5,44,457,410,11,2,0,2,0,4-4-2,bloque_medio,Empate
+Apertura_2025,San Antonio Bulo Bulo,Always Ready,22,6,2,6,45,453,376,14,1,0,3,1,5-3-2,directo,15,4,6,6,55,544,429,11,2,0,3,0,4-2-4,ofensivo,Victoria_Visitante
+Apertura_2025,San Antonio Bulo Bulo,Bolivar,20,6,2,8,45,498,420,11,0,0,3,1,4-3-3,directo,24,10,2,3,55,442,387,7,1,0,5,0,3-4-3,posesion,Empate
+Apertura_2025,San Antonio Bulo Bulo,The Strongest,14,5,1,6,57,464,375,9,3,0,3,1,4-4-2,directo,18,5,2,7,43,390,304,6,2,0,6,0,3-5-2,presion_alta,Victoria_Visitante
+Apertura_2025,San Antonio Bulo Bulo,Blooming,14,5,4,6,54,496,342,11,2,0,1,1,4-3-3,directo,18,7,2,4,46,505,372,11,1,0,2,0,4-3-3,posesion,Victoria_Local
+Apertura_2025,San Antonio Bulo Bulo,Independiente Petrolero,15,6,1,8,55,436,353,17,0,0,4,1,4-4-2,directo,19,9,0,4,45,406,338,15,0,0,2,0,4-3-3,presion_alta,Victoria_Local
+Apertura_2025,San Antonio Bulo Bulo,Nacional Potosi,17,6,2,9,49,446,363,16,1,0,3,1,5-3-2,directo,20,6,2,7,51,418,361,7,0,0,3,0,3-5-2,presion_alta,Empate
+Apertura_2025,San Antonio Bulo Bulo,Guabira,21,10,2,6,57,517,391,7,2,1,5,1,5-3-2,directo,16,6,2,5,43,448,307,8,1,0,2,0,4-3-3,directo,Empate
+Apertura_2025,San Antonio Bulo Bulo,GV San Jose,18,9,3,6,54,507,408,10,1,0,3,1,4-3-3,directo,14,6,4,5,46,484,354,9,1,0,3,0,5-4-1,contraataque,Victoria_Visitante
+Apertura_2025,San Antonio Bulo Bulo,Aurora,15,6,2,3,54,560,481,10,1,0,6,1,5-3-2,directo,21,9,2,5,46,476,357,10,2,0,2,0,4-5-1,bloque_medio,Empate
+Apertura_2025,San Antonio Bulo Bulo,Real Tomayapo,20,8,1,7,55,595,535,7,0,0,3,1,4-3-3,directo,15,7,0,2,45,424,303,11,2,0,1,0,5-3-2,directo,Victoria_Local
+Apertura_2025,San Antonio Bulo Bulo,Oriente Petrolero,13,6,2,10,50,429,353,15,2,0,5,1,5-3-2,directo,22,12,2,1,50,515,372,12,0,1,3,0,4-2-3-1,posesion,Empate
+Apertura_2025,San Antonio Bulo Bulo,Real Oruro,20,6,4,3,55,521,370,13,2,0,1,1,5-3-2,directo,12,4,3,7,45,448,355,10,0,0,4,0,5-3-2,directo,Victoria_Local
+Apertura_2025,San Antonio Bulo Bulo,Universitario de Vinto,18,8,4,4,56,517,403,9,1,0,4,1,4-3-3,directo,22,8,4,9,44,484,413,10,3,0,4,0,4-5-1,bloque_medio,Empate
+Apertura_2025,San Antonio Bulo Bulo,ABB,10,5,4,9,59,448,369,7,1,0,2,1,5-3-2,directo,13,6,3,6,41,533,371,8,1,0,3,0,5-3-2,bloque_medio,Victoria_Local
+Apertura_2025,San Antonio Bulo Bulo,Jorge Wilstermann,15,6,4,3,50,426,347,13,2,0,3,1,4-4-2,directo,15,6,1,7,50,503,367,9,2,0,2,0,4-5-1,bloque_medio,Victoria_Local
+Apertura_2025,Blooming,Always Ready,20,10,4,7,50,438,343,13,3,0,3,1,4-3-3,posesion,24,11,4,9,50,487,378,7,2,0,3,0,4-3-3,ofensivo,Empate
+Apertura_2025,Blooming,Bolivar,13,5,4,5,50,489,385,5,2,0,3,1,4-3-3,posesion,16,7,2,6,50,482,357,9,1,0,1,0,4-3-3,posesion,Victoria_Local
+Apertura_2025,Blooming,The Strongest,21,11,0,3,53,548,374,9,1,0,3,1,4-3-3,posesion,21,11,2,6,47,522,404,11,1,0,4,0,4-3-3,presion_alta,Victoria_Visitante
+Apertura_2025,Blooming,San Antonio Bulo Bulo,19,9,3,8,56,558,478,6,2,0,3,1,4-2-3-1,posesion,20,6,2,5,44,455,380,9,2,0,3,0,5-3-2,directo,Victoria_Local
+Apertura_2025,Blooming,Independiente Petrolero,22,10,2,5,54,487,355,10,0,0,4,1,3-4-3,posesion,13,6,3,6,46,429,374,11,2,0,3,0,4-3-3,presion_alta,Victoria_Visitante
+Apertura_2025,Blooming,Nacional Potosi,14,5,2,6,57,468,410,11,1,0,3,1,4-2-3-1,posesion,18,6,1,7,43,476,388,11,2,0,3,0,3-5-2,presion_alta,Victoria_Local
+Apertura_2025,Blooming,Guabira,15,6,3,4,57,428,309,16,0,0,3,1,3-4-3,posesion,11,3,0,6,43,455,396,11,2,0,2,0,4-3-3,directo,Victoria_Local
+Apertura_2025,Blooming,GV San Jose,18,8,1,6,55,426,318,7,2,0,4,1,3-4-3,posesion,20,10,2,4,45,511,366,12,2,0,4,0,4-5-1,contraataque,Victoria_Visitante
+Apertura_2025,Blooming,Aurora,14,5,4,8,53,513,456,7,1,0,6,1,4-3-3,posesion,21,10,4,8,47,470,364,9,2,0,4,0,4-4-2,bloque_medio,Empate
+Apertura_2025,Blooming,Real Tomayapo,15,4,2,7,58,549,447,11,0,0,4,1,4-3-3,posesion,20,6,0,6,42,451,320,12,4,0,5,0,4-4-2,directo,Victoria_Local
+Apertura_2025,Blooming,Oriente Petrolero,15,6,3,12,53,468,362,9,1,0,3,1,4-3-3,posesion,14,7,1,7,47,469,320,11,1,1,2,0,3-4-3,posesion,Victoria_Local
+Apertura_2025,Blooming,Real Oruro,16,8,0,5,57,588,413,11,2,0,2,1,4-3-3,posesion,15,5,0,5,43,462,401,12,1,1,1,0,4-4-2,directo,Empate
+Apertura_2025,Blooming,Universitario de Vinto,15,6,3,6,57,463,318,9,1,1,0,1,3-4-3,posesion,11,3,0,2,43,527,392,12,1,0,1,0,4-4-2,bloque_medio,Victoria_Local
+Apertura_2025,Blooming,ABB,19,7,3,5,60,486,352,11,2,1,3,1,4-2-3-1,posesion,19,9,0,3,40,502,415,14,0,0,2,0,4-5-1,bloque_medio,Victoria_Local
+Apertura_2025,Blooming,Jorge Wilstermann,17,5,2,5,60,488,336,10,2,0,4,1,3-4-3,posesion,15,6,2,2,40,480,351,8,2,0,4,0,5-3-2,bloque_medio,Empate
+Apertura_2025,Independiente Petrolero,Always Ready,13,5,0,4,47,419,295,6,1,1,2,1,4-3-3,presion_alta,16,6,2,10,53,469,372,9,2,0,4,0,3-4-3,ofensivo,Victoria_Visitante
+Apertura_2025,Independiente Petrolero,Bolivar,20,7,0,5,48,479,423,12,1,0,5,1,3-5-2,presion_alta,18,9,2,6,52,527,457,10,2,0,3,0,4-2-3-1,posesion,Victoria_Visitante
+Apertura_2025,Independiente Petrolero,The Strongest,17,5,0,7,59,521,464,12,0,0,4,1,3-5-2,presion_alta,17,7,3,9,41,421,321,9,3,0,4,0,4-3-3,presion_alta,Victoria_Visitante
+Apertura_2025,Independiente Petrolero,San Antonio Bulo Bulo,17,7,1,4,58,427,328,16,1,0,2,1,4-3-3,presion_alta,21,8,2,4,42,428,338,12,2,0,5,0,5-3-2,directo,Victoria_Visitante
+Apertura_2025,Independiente Petrolero,Blooming,14,5,0,5,49,546,442,10,1,0,4,1,4-4-2,presion_alta,23,11,0,10,51,545,431,10,4,0,3,0,3-4-3,posesion,Empate
+Apertura_2025,Independiente Petrolero,Nacional Potosi,18,8,3,10,49,455,344,7,1,0,2,1,3-5-2,presion_alta,15,4,3,8,51,443,372,12,1,0,1,0,4-3-3,presion_alta,Empate
+Apertura_2025,Independiente Petrolero,Guabira,17,7,2,9,52,471,353,9,0,0,1,1,4-4-2,presion_alta,17,6,1,4,48,466,390,13,0,0,3,0,5-3-2,directo,Victoria_Local
+Apertura_2025,Independiente Petrolero,GV San Jose,17,7,1,4,50,453,319,12,0,0,5,1,3-5-2,presion_alta,20,7,3,7,50,512,403,7,1,0,2,0,5-4-1,contraataque,Victoria_Visitante
+Apertura_2025,Independiente Petrolero,Aurora,18,5,3,7,49,483,362,7,1,0,1,1,4-4-2,presion_alta,10,4,0,7,51,447,347,12,2,0,4,0,5-3-2,bloque_medio,Victoria_Local
+Apertura_2025,Independiente Petrolero,Real Tomayapo,16,6,1,9,54,483,427,14,0,0,2,1,3-5-2,presion_alta,12,3,2,8,46,537,481,9,1,0,0,0,4-4-2,directo,Victoria_Visitante
+Apertura_2025,Independiente Petrolero,Oriente Petrolero,21,10,3,6,54,388,348,8,0,0,3,1,4-4-2,presion_alta,7,3,1,6,46,557,437,10,1,0,2,0,3-4-3,posesion,Victoria_Local
+Apertura_2025,Independiente Petrolero,Real Oruro,18,9,5,9,60,506,447,19,0,0,4,1,3-5-2,presion_alta,13,6,4,5,40,472,420,12,0,0,3,0,5-3-2,directo,Victoria_Local
+Apertura_2025,Independiente Petrolero,Universitario de Vinto,19,8,1,8,56,490,377,10,1,0,3,1,4-4-2,presion_alta,20,9,2,5,44,569,494,13,2,0,3,0,4-4-2,bloque_medio,Victoria_Visitante
+Apertura_2025,Independiente Petrolero,ABB,22,8,2,5,59,487,365,13,0,0,5,1,4-3-3,presion_alta,16,6,3,7,41,417,338,10,2,0,3,0,4-4-2,bloque_medio,Victoria_Visitante
+Apertura_2025,Independiente Petrolero,Jorge Wilstermann,21,10,2,6,49,442,359,9,2,0,4,1,4-3-3,presion_alta,18,9,1,10,51,469,368,9,3,0,4,0,4-5-1,bloque_medio,Victoria_Local
+Apertura_2025,Nacional Potosi,Always Ready,18,5,3,7,49,456,367,9,1,0,4,1,4-4-2,presion_alta,17,8,6,7,51,496,343,12,2,0,3,0,3-4-3,ofensivo,Victoria_Visitante
+Apertura_2025,Nacional Potosi,Bolivar,19,6,0,6,50,517,405,8,0,0,3,1,4-3-3,presion_alta,16,8,2,7,50,448,340,7,2,0,3,0,3-4-3,posesion,Victoria_Visitante
+Apertura_2025,Nacional Potosi,The Strongest,20,6,0,9,53,561,405,12,1,0,1,1,4-3-3,presion_alta,15,6,4,5,47,429,376,8,2,0,4,0,4-4-2,presion_alta,Victoria_Visitante
+Apertura_2025,Nacional Potosi,San Antonio Bulo Bulo,17,6,1,10,55,470,354,8,0,1,4,1,4-3-3,presion_alta,20,7,3,4,45,508,406,7,0,0,3,0,4-4-2,directo,Victoria_Visitante
+Apertura_2025,Nacional Potosi,Blooming,16,4,2,9,48,452,388,13,2,0,4,1,4-3-3,presion_alta,12,5,3,9,52,524,433,11,2,0,4,0,4-3-3,posesion,Victoria_Visitante
+Apertura_2025,Nacional Potosi,Independiente Petrolero,15,5,3,6,61,429,358,7,0,0,4,1,4-3-3,presion_alta,23,11,2,5,39,421,307,13,1,0,5,0,4-3-3,presion_alta,Victoria_Local
+Apertura_2025,Nacional Potosi,Guabira,17,7,2,5,54,438,350,14,0,0,3,1,4-3-3,presion_alta,18,8,0,4,46,430,386,18,3,0,3,0,5-3-2,directo,Victoria_Local
+Apertura_2025,Nacional Potosi,GV San Jose,17,7,1,6,56,454,404,12,3,0,3,1,4-3-3,presion_alta,20,9,6,8,44,483,426,9,1,0,5,0,5-4-1,contraataque,Victoria_Visitante
+Apertura_2025,Nacional Potosi,Aurora,21,10,0,5,52,482,369,9,2,0,2,1,3-5-2,presion_alta,20,6,1,10,48,468,415,12,2,0,3,0,4-5-1,bloque_medio,Victoria_Visitante
+Apertura_2025,Nacional Potosi,Real Tomayapo,22,9,2,8,53,526,439,9,2,0,4,1,4-4-2,presion_alta,21,8,1,6,47,377,278,15,1,0,2,0,4-4-2,directo,Victoria_Local
+Apertura_2025,Nacional Potosi,Oriente Petrolero,16,4,2,5,52,328,228,9,1,1,4,1,3-5-2,presion_alta,11,4,0,8,48,472,339,10,0,0,3,0,4-3-3,posesion,Victoria_Local
+Apertura_2025,Nacional Potosi,Real Oruro,17,6,5,9,57,399,333,13,2,0,2,1,4-4-2,presion_alta,15,4,3,5,43,561,450,13,1,0,3,0,4-3-3,directo,Victoria_Local
+Apertura_2025,Nacional Potosi,Universitario de Vinto,16,5,1,7,56,510,397,12,2,0,6,1,4-3-3,presion_alta,20,6,3,5,44,380,298,15,0,0,3,0,5-3-2,bloque_medio,Victoria_Visitante
+Apertura_2025,Nacional Potosi,ABB,17,8,3,7,58,452,373,9,2,0,2,1,4-3-3,presion_alta,12,6,2,7,42,419,350,14,2,0,2,0,5-3-2,bloque_medio,Victoria_Local
+Apertura_2025,Nacional Potosi,Jorge Wilstermann,17,6,3,6,58,570,501,9,2,0,2,1,4-3-3,presion_alta,17,5,1,9,42,465,352,18,1,0,2,0,4-5-1,bloque_medio,Victoria_Local
+Apertura_2025,Guabira,Always Ready,18,9,0,5,52,513,441,12,1,0,3,1,4-3-3,directo,19,9,4,3,48,468,369,5,0,0,4,0,4-2-4,ofensivo,Victoria_Visitante
+Apertura_2025,Guabira,Bolivar,20,9,1,6,46,551,413,14,1,0,3,1,5-3-2,directo,23,11,3,6,54,531,452,15,1,0,4,0,4-3-3,posesion,Victoria_Visitante
+Apertura_2025,Guabira,The Strongest,12,4,2,5,56,458,318,9,2,0,4,1,4-4-2,directo,26,10,3,7,44,434,308,6,0,0,5,0,4-3-3,presion_alta,Victoria_Visitante
+Apertura_2025,Guabira,San Antonio Bulo Bulo,18,6,2,6,55,463,324,8,3,0,3,1,4-3-3,directo,22,10,1,5,45,459,391,8,3,0,4,0,4-3-3,directo,Victoria_Local
+Apertura_2025,Guabira,Blooming,19,5,1,4,46,441,363,12,0,0,2,1,4-3-3,directo,16,8,2,5,54,564,395,8,1,0,4,0,4-3-3,posesion,Victoria_Visitante
+Apertura_2025,Guabira,Independiente Petrolero,16,5,2,6,55,539,392,11,1,0,4,1,5-3-2,directo,16,8,1,6,45,410,328,11,1,0,4,0,3-5-2,presion_alta,Victoria_Local
+Apertura_2025,Guabira,Nacional Potosi,22,11,1,6,53,383,280,11,1,0,5,1,5-3-2,directo,20,8,2,5,47,449,326,11,2,0,2,0,4-3-3,presion_alta,Victoria_Visitante
+Apertura_2025,Guabira,GV San Jose,12,4,0,6,51,555,427,12,1,0,2,1,4-4-2,directo,22,10,5,8,49,478,406,9,1,0,3,0,5-4-1,contraataque,Victoria_Visitante
+Apertura_2025,Guabira,Aurora,19,6,2,4,50,485,397,11,0,0,3,1,4-3-3,directo,18,7,0,6,50,506,428,10,2,0,4,0,4-4-2,bloque_medio,Victoria_Local
+Apertura_2025,Guabira,Real Tomayapo,12,5,3,8,54,373,307,12,2,0,2,1,4-3-3,directo,15,8,3,6,46,551,489,11,2,0,4,0,4-4-2,directo,Empate
+Apertura_2025,Guabira,Oriente Petrolero,19,9,1,3,48,468,370,10,1,0,4,1,5-3-2,directo,13,6,1,7,52,495,436,10,0,0,3,0,4-2-3-1,posesion,Empate
+Apertura_2025,Guabira,Real Oruro,16,5,3,10,56,449,354,12,1,0,2,1,4-3-3,directo,12,5,5,9,44,423,374,15,1,0,3,0,4-3-3,directo,Victoria_Visitante
+Apertura_2025,Guabira,Universitario de Vinto,14,5,2,6,53,581,461,12,1,0,2,1,4-4-2,directo,13,7,3,3,47,407,290,14,3,0,3,0,4-5-1,bloque_medio,Victoria_Visitante
+Apertura_2025,Guabira,ABB,17,8,0,7,56,529,426,13,1,0,3,1,4-3-3,directo,17,8,0,10,44,412,367,12,2,0,1,0,5-3-2,bloque_medio,Empate
+Apertura_2025,Guabira,Jorge Wilstermann,14,6,2,4,52,452,397,6,2,0,3,1,4-3-3,directo,15,5,2,8,48,416,363,13,1,0,6,0,4-4-2,bloque_medio,Empate
+Apertura_2025,GV San Jose,Always Ready,22,10,2,8,54,472,387,10,1,0,2,1,5-4-1,contraataque,17,6,1,8,46,455,346,12,0,0,2,0,4-2-4,ofensivo,Victoria_Local
+Apertura_2025,GV San Jose,Bolivar,14,6,2,9,51,529,391,9,0,0,1,1,4-4-2,contraataque,19,8,3,8,49,462,330,11,1,0,2,0,3-4-3,posesion,Victoria_Visitante
+Apertura_2025,GV San Jose,The Strongest,20,10,3,9,53,485,370,9,2,0,2,1,4-4-2,contraataque,18,8,1,6,47,491,412,6,1,0,4,0,3-5-2,presion_alta,Victoria_Local
+Apertura_2025,GV San Jose,San Antonio Bulo Bulo,22,12,2,6,55,546,397,11,1,0,5,1,4-4-2,contraataque,19,7,3,7,45,457,407,11,2,0,3,0,4-3-3,directo,Victoria_Visitante
+Apertura_2025,GV San Jose,Blooming,19,7,0,6,52,531,474,13,1,0,4,1,4-4-2,contraataque,16,6,0,9,48,432,365,9,2,0,5,0,4-2-3-1,posesion,Empate
+Apertura_2025,GV San Jose,Independiente Petrolero,15,7,1,9,56,498,440,13,1,0,4,1,4-4-2,contraataque,21,11,1,7,44,447,377,5,1,0,4,0,3-5-2,presion_alta,Empate
+Apertura_2025,GV San Jose,Nacional Potosi,18,6,2,5,54,454,367,8,0,0,4,1,4-4-2,contraataque,16,7,5,9,46,419,357,10,1,1,2,0,3-5-2,presion_alta,Victoria_Visitante
+Apertura_2025,GV San Jose,Guabira,21,10,6,7,58,551,426,5,1,0,4,1,5-4-1,contraataque,10,3,3,6,42,377,277,13,0,0,2,0,5-3-2,directo,Victoria_Local
+Apertura_2025,GV San Jose,Aurora,19,6,0,9,57,497,408,11,2,0,3,1,4-4-2,contraataque,15,8,1,6,43,492,392,9,2,0,1,0,4-5-1,bloque_medio,Victoria_Visitante
+Apertura_2025,GV San Jose,Real Tomayapo,16,5,5,6,55,471,320,15,0,0,4,1,4-5-1,contraataque,15,5,0,11,45,454,349,12,3,0,2,0,4-3-3,directo,Victoria_Local
+Apertura_2025,GV San Jose,Oriente Petrolero,21,8,0,8,54,435,366,11,3,0,3,1,4-5-1,contraataque,15,4,1,8,46,469,389,9,1,0,3,0,4-3-3,posesion,Victoria_Visitante
+Apertura_2025,GV San Jose,Real Oruro,17,8,5,8,55,520,457,12,1,0,5,1,4-5-1,contraataque,16,5,0,3,45,466,408,14,1,0,4,0,5-3-2,directo,Victoria_Local
+Apertura_2025,GV San Jose,Universitario de Vinto,19,10,1,7,54,473,390,7,1,0,3,1,4-5-1,contraataque,14,5,4,7,46,467,385,13,1,0,1,0,4-4-2,bloque_medio,Victoria_Visitante
+Apertura_2025,GV San Jose,ABB,20,7,1,7,62,561,391,9,1,0,2,1,5-4-1,contraataque,15,7,1,4,38,411,313,7,1,0,3,0,5-3-2,bloque_medio,Empate
+Apertura_2025,GV San Jose,Jorge Wilstermann,15,8,2,6,58,566,465,8,1,0,2,1,4-5-1,contraataque,18,8,3,4,42,431,386,13,1,0,2,0,4-5-1,bloque_medio,Victoria_Visitante
+Apertura_2025,Aurora,Always Ready,15,4,0,4,49,470,354,4,0,0,5,1,5-3-2,bloque_medio,12,6,2,8,51,449,357,11,1,1,3,0,4-3-3,ofensivo,Victoria_Visitante
+Apertura_2025,Aurora,Bolivar,24,7,0,7,54,520,372,5,2,0,2,1,5-3-2,bloque_medio,17,9,2,9,46,447,378,8,0,0,4,0,4-2-3-1,posesion,Victoria_Visitante
+Apertura_2025,Aurora,The Strongest,19,7,2,4,50,520,396,5,2,0,4,1,5-3-2,bloque_medio,19,10,1,10,50,505,404,12,2,0,2,0,3-5-2,presion_alta,Victoria_Local
+Apertura_2025,Aurora,San Antonio Bulo Bulo,15,6,6,7,55,443,379,8,1,0,4,1,5-3-2,bloque_medio,20,9,4,5,45,424,331,16,1,0,1,0,4-4-2,directo,Victoria_Local
+Apertura_2025,Aurora,Blooming,16,6,1,6,49,516,355,14,1,0,3,1,4-5-1,bloque_medio,15,7,4,7,51,498,387,14,0,0,2,0,4-3-3,posesion,Victoria_Visitante
+Apertura_2025,Aurora,Independiente Petrolero,25,8,4,9,52,410,295,12,0,0,7,1,4-4-2,bloque_medio,23,12,3,6,48,468,420,12,1,0,4,0,4-4-2,presion_alta,Victoria_Local
+Apertura_2025,Aurora,Nacional Potosi,19,5,3,5,58,438,307,8,1,0,2,1,5-3-2,bloque_medio,12,4,5,4,42,377,290,7,2,0,2,0,3-5-2,presion_alta,Victoria_Visitante
+Apertura_2025,Aurora,Guabira,18,6,1,8,57,515,431,11,3,0,5,1,4-4-2,bloque_medio,16,4,1,6,43,520,448,15,1,0,2,0,4-3-3,directo,Empate
+Apertura_2025,Aurora,GV San Jose,18,9,0,7,47,516,429,10,2,0,3,1,4-5-1,bloque_medio,20,8,5,3,53,499,357,10,2,0,2,0,5-4-1,contraataque,Victoria_Visitante
+Apertura_2025,Aurora,Real Tomayapo,21,9,4,3,58,436,388,10,1,0,5,1,4-5-1,bloque_medio,9,3,3,7,42,460,388,9,2,1,3,0,5-3-2,directo,Victoria_Local
+Apertura_2025,Aurora,Oriente Petrolero,20,9,5,4,53,437,366,18,1,0,2,1,4-4-2,bloque_medio,16,8,3,6,47,527,388,13,0,0,3,0,4-2-3-1,posesion,Victoria_Local
+Apertura_2025,Aurora,Real Oruro,15,7,1,5,56,453,342,10,2,0,2,1,4-5-1,bloque_medio,15,5,0,8,44,483,356,7,0,0,1,0,4-3-3,directo,Victoria_Local
+Apertura_2025,Aurora,Universitario de Vinto,17,8,3,10,60,514,445,12,1,0,1,1,4-5-1,bloque_medio,14,4,1,8,40,451,350,12,1,0,4,0,4-4-2,bloque_medio,Victoria_Local
+Apertura_2025,Aurora,ABB,19,10,2,3,56,427,313,15,0,0,6,1,4-5-1,bloque_medio,7,3,0,4,44,421,315,10,0,0,2,0,4-4-2,bloque_medio,Victoria_Local
+Apertura_2025,Aurora,Jorge Wilstermann,20,9,2,4,54,409,344,12,3,0,3,1,4-5-1,bloque_medio,15,4,3,4,46,480,343,10,3,1,1,0,4-5-1,bloque_medio,Victoria_Visitante
+Apertura_2025,Real Tomayapo,Always Ready,16,6,1,6,50,462,389,7,0,0,3,1,4-4-2,directo,17,7,3,8,50,463,388,7,2,0,2,0,3-4-3,ofensivo,Victoria_Visitante
+Apertura_2025,Real Tomayapo,Bolivar,22,7,2,7,48,509,447,15,2,0,3,1,4-3-3,directo,18,9,1,9,52,394,305,13,3,0,4,0,3-4-3,posesion,Victoria_Local
+Apertura_2025,Real Tomayapo,The Strongest,12,6,2,4,55,432,339,10,2,0,3,1,5-3-2,directo,22,7,2,8,45,430,319,6,2,0,5,0,4-3-3,presion_alta,Empate
+Apertura_2025,Real Tomayapo,San Antonio Bulo Bulo,13,4,2,8,52,450,362,10,2,0,5,1,4-3-3,directo,12,4,1,4,48,515,354,15,1,0,4,0,5-3-2,directo,Victoria_Local
+Apertura_2025,Real Tomayapo,Blooming,16,8,0,8,50,531,430,10,0,0,2,1,4-4-2,directo,19,7,0,6,50,520,457,10,2,0,5,0,3-4-3,posesion,Empate
+Apertura_2025,Real Tomayapo,Independiente Petrolero,15,5,1,8,60,551,405,16,2,0,4,1,4-4-2,directo,13,5,0,9,40,425,366,15,0,0,3,0,4-3-3,presion_alta,Victoria_Local
+Apertura_2025,Real Tomayapo,Nacional Potosi,12,4,1,5,50,347,256,9,2,1,4,1,4-3-3,directo,15,5,5,5,50,500,403,5,4,0,3,0,4-3-3,presion_alta,Victoria_Visitante
+Apertura_2025,Real Tomayapo,Guabira,17,9,4,6,57,488,376,11,0,0,4,1,4-4-2,directo,12,4,2,6,43,492,381,11,1,0,3,0,5-3-2,directo,Victoria_Local
+Apertura_2025,Real Tomayapo,GV San Jose,19,5,0,9,48,556,430,8,2,0,2,1,4-3-3,directo,22,8,2,6,52,500,408,8,1,0,3,0,4-5-1,contraataque,Victoria_Visitante
+Apertura_2025,Real Tomayapo,Aurora,24,8,2,2,52,488,365,14,1,0,4,1,4-4-2,directo,15,6,2,7,48,534,473,6,2,0,3,0,4-5-1,bloque_medio,Empate
+Apertura_2025,Real Tomayapo,Oriente Petrolero,18,9,3,6,55,485,346,8,0,0,3,1,4-3-3,directo,14,6,3,4,45,424,344,12,0,0,5,0,4-3-3,posesion,Empate
+Apertura_2025,Real Tomayapo,Real Oruro,11,4,0,5,51,455,346,8,1,0,4,1,4-4-2,directo,14,7,0,6,49,468,350,11,1,1,2,0,5-3-2,directo,Empate
+Apertura_2025,Real Tomayapo,Universitario de Vinto,19,8,2,7,52,455,331,5,1,0,3,1,4-3-3,directo,14,5,2,0,48,446,312,13,1,0,2,0,4-4-2,bloque_medio,Empate
+Apertura_2025,Real Tomayapo,ABB,14,5,3,7,57,520,381,13,2,0,3,1,4-3-3,directo,13,6,1,4,43,411,300,13,3,0,2,0,5-3-2,bloque_medio,Victoria_Local
+Apertura_2025,Real Tomayapo,Jorge Wilstermann,17,8,1,5,47,469,347,15,2,0,3,1,4-3-3,directo,15,7,3,6,53,417,366,10,1,0,2,0,4-5-1,bloque_medio,Victoria_Visitante
+Apertura_2025,Oriente Petrolero,Always Ready,18,8,0,4,50,491,431,9,0,0,2,1,4-3-3,posesion,18,7,4,10,50,481,408,14,1,0,4,0,4-2-4,ofensivo,Victoria_Visitante
+Apertura_2025,Oriente Petrolero,Bolivar,16,8,0,5,55,456,360,13,0,0,3,1,4-3-3,posesion,15,7,4,8,45,488,336,7,0,1,5,0,4-2-3-1,posesion,Victoria_Visitante
+Apertura_2025,Oriente Petrolero,The Strongest,19,9,1,7,54,464,387,10,1,0,3,1,4-3-3,posesion,24,9,5,11,46,403,287,8,1,0,5,0,4-3-3,presion_alta,Victoria_Visitante
+Apertura_2025,Oriente Petrolero,San Antonio Bulo Bulo,10,5,3,6,54,472,388,13,2,0,5,1,4-2-3-1,posesion,15,7,3,10,46,565,487,10,3,0,5,0,4-3-3,directo,Empate
+Apertura_2025,Oriente Petrolero,Blooming,24,10,1,7,52,474,357,14,1,0,4,1,4-3-3,posesion,19,9,2,4,48,524,365,12,0,0,4,0,3-4-3,posesion,Victoria_Visitante
+Apertura_2025,Oriente Petrolero,Independiente Petrolero,13,5,2,6,52,488,415,7,1,0,3,1,3-4-3,posesion,20,8,3,6,48,498,445,9,1,0,3,0,3-5-2,presion_alta,Victoria_Visitante
+Apertura_2025,Oriente Petrolero,Nacional Potosi,16,8,1,9,52,487,333,6,1,0,3,1,4-2-3-1,posesion,17,7,2,6,48,442,314,12,2,0,5,0,3-5-2,presion_alta,Victoria_Visitante
+Apertura_2025,Oriente Petrolero,Guabira,19,6,2,8,55,566,400,16,0,0,2,1,4-3-3,posesion,18,8,3,3,45,436,323,8,2,0,4,0,4-4-2,directo,Victoria_Visitante
+Apertura_2025,Oriente Petrolero,GV San Jose,13,4,2,7,57,498,394,11,1,0,3,1,4-3-3,posesion,16,5,3,5,43,461,391,11,0,0,3,0,5-4-1,contraataque,Victoria_Visitante
+Apertura_2025,Oriente Petrolero,Aurora,15,7,0,3,54,471,406,13,2,0,2,1,4-3-3,posesion,18,6,3,7,46,509,376,8,2,0,4,0,4-5-1,bloque_medio,Victoria_Visitante
+Apertura_2025,Oriente Petrolero,Real Tomayapo,19,6,0,6,58,495,391,13,1,0,2,1,4-3-3,posesion,13,5,4,8,42,399,349,14,1,0,3,0,4-3-3,directo,Victoria_Visitante
+Apertura_2025,Oriente Petrolero,Real Oruro,19,6,1,7,55,472,350,7,1,0,4,1,4-2-3-1,posesion,11,4,3,4,45,432,383,13,0,0,1,0,4-3-3,directo,Victoria_Visitante
+Apertura_2025,Oriente Petrolero,Universitario de Vinto,17,6,3,8,59,505,376,8,0,0,3,1,3-4-3,posesion,17,5,1,5,41,433,335,8,2,0,4,0,5-3-2,bloque_medio,Victoria_Local
+Apertura_2025,Oriente Petrolero,ABB,12,4,0,7,65,439,368,15,1,0,2,1,3-4-3,posesion,11,5,2,7,35,352,285,12,2,1,6,0,5-3-2,bloque_medio,Victoria_Visitante
+Apertura_2025,Oriente Petrolero,Jorge Wilstermann,19,8,1,5,60,532,381,8,0,0,4,1,4-2-3-1,posesion,16,8,3,6,40,394,342,11,2,0,5,0,4-4-2,bloque_medio,Victoria_Visitante
+Apertura_2025,Real Oruro,Always Ready,17,5,1,7,49,552,377,13,1,0,4,1,4-3-3,directo,17,8,2,7,51,437,305,13,1,0,5,0,4-2-4,ofensivo,Victoria_Visitante
+Apertura_2025,Real Oruro,Bolivar,17,9,2,5,51,466,378,10,0,0,2,1,5-3-2,directo,16,5,6,8,49,500,367,6,0,0,6,0,4-3-3,posesion,Victoria_Visitante
+Apertura_2025,Real Oruro,The Strongest,14,5,0,3,46,520,374,11,1,0,4,1,4-4-2,directo,17,9,3,10,54,486,332,11,1,1,7,0,4-4-2,presion_alta,Victoria_Visitante
+Apertura_2025,Real Oruro,San Antonio Bulo Bulo,14,6,2,5,49,482,374,14,0,0,2,1,4-4-2,directo,17,9,3,8,51,456,371,13,3,0,3,0,4-4-2,directo,Victoria_Visitante
+Apertura_2025,Real Oruro,Blooming,14,4,3,6,52,456,390,17,1,0,1,1,5-3-2,directo,16,8,2,9,48,512,425,8,2,0,4,0,4-2-3-1,posesion,Victoria_Local
+Apertura_2025,Real Oruro,Independiente Petrolero,16,5,2,4,54,440,376,14,1,0,2,1,4-3-3,directo,17,5,0,6,46,511,391,11,0,1,1,0,4-3-3,presion_alta,Victoria_Local
+Apertura_2025,Real Oruro,Nacional Potosi,12,5,0,5,55,537,455,11,3,1,3,1,4-4-2,directo,19,8,2,11,45,422,307,8,1,0,3,0,4-3-3,presion_alta,Victoria_Visitante
+Apertura_2025,Real Oruro,Guabira,10,3,1,2,50,479,375,12,1,0,4,1,5-3-2,directo,16,6,1,4,50,514,456,16,2,0,1,0,4-3-3,directo,Empate
+Apertura_2025,Real Oruro,GV San Jose,16,6,0,4,50,454,366,13,0,0,1,1,4-3-3,directo,22,9,4,7,50,438,378,9,2,0,4,0,5-4-1,contraataque,Victoria_Visitante
+Apertura_2025,Real Oruro,Aurora,19,8,0,3,47,414,282,14,2,0,5,1,4-3-3,directo,16,8,3,9,53,363,291,7,0,0,3,0,4-4-2,bloque_medio,Victoria_Visitante
+Apertura_2025,Real Oruro,Real Tomayapo,12,3,2,11,47,376,309,10,1,0,2,1,4-3-3,directo,17,8,4,7,53,464,321,9,1,0,3,0,4-3-3,directo,Victoria_Visitante
+Apertura_2025,Real Oruro,Oriente Petrolero,17,8,2,10,45,492,430,8,1,0,2,1,5-3-2,directo,15,4,3,7,55,488,371,10,1,0,3,0,3-4-3,posesion,Victoria_Visitante
+Apertura_2025,Real Oruro,Universitario de Vinto,18,9,4,7,53,424,326,8,0,0,2,1,4-3-3,directo,15,6,3,6,47,483,424,10,1,0,3,0,4-5-1,bloque_medio,Victoria_Local
+Apertura_2025,Real Oruro,ABB,15,5,2,6,55,567,455,12,1,1,3,1,4-4-2,directo,17,6,0,7,45,397,289,11,1,0,2,0,4-4-2,bloque_medio,Victoria_Local
+Apertura_2025,Real Oruro,Jorge Wilstermann,14,7,1,7,49,473,420,14,1,0,1,1,4-3-3,directo,16,6,3,2,51,414,291,12,2,0,3,0,5-3-2,bloque_medio,Victoria_Visitante
+Apertura_2025,Universitario de Vinto,Always Ready,20,9,0,4,48,467,333,12,1,0,3,1,4-5-1,bloque_medio,11,4,7,7,52,507,402,10,2,0,4,0,4-2-4,ofensivo,Victoria_Visitante
+Apertura_2025,Universitario de Vinto,Bolivar,17,9,1,3,45,524,411,12,3,0,1,1,5-3-2,bloque_medio,17,5,3,10,55,574,481,11,1,0,3,0,4-3-3,posesion,Victoria_Visitante
+Apertura_2025,Universitario de Vinto,The Strongest,15,4,1,5,50,435,374,10,0,0,2,1,5-3-2,bloque_medio,22,11,4,8,50,412,303,12,1,0,2,0,4-3-3,presion_alta,Victoria_Visitante
+Apertura_2025,Universitario de Vinto,San Antonio Bulo Bulo,16,6,2,6,55,403,335,14,1,0,3,1,4-4-2,bloque_medio,17,7,3,3,45,458,399,7,2,0,2,0,4-4-2,directo,Victoria_Visitante
+Apertura_2025,Universitario de Vinto,Blooming,11,4,0,7,46,543,411,14,0,0,2,1,5-3-2,bloque_medio,15,8,5,9,54,489,357,12,1,0,4,0,3-4-3,posesion,Victoria_Visitante
+Apertura_2025,Universitario de Vinto,Independiente Petrolero,11,5,2,4,51,464,380,10,1,0,2,1,4-4-2,bloque_medio,22,9,5,8,49,383,280,14,1,0,2,0,4-4-2,presion_alta,Victoria_Visitante
+Apertura_2025,Universitario de Vinto,Nacional Potosi,13,6,1,5,52,474,389,9,2,0,1,1,5-3-2,bloque_medio,18,7,1,6,48,405,339,8,2,1,1,0,4-3-3,presion_alta,Empate
+Apertura_2025,Universitario de Vinto,Guabira,13,5,3,6,52,399,304,6,2,0,0,1,5-3-2,bloque_medio,17,7,4,4,48,459,324,16,1,0,2,0,4-3-3,directo,Victoria_Visitante
+Apertura_2025,Universitario de Vinto,GV San Jose,16,5,0,3,57,484,335,8,2,0,1,1,4-5-1,bloque_medio,19,9,3,7,43,419,300,8,3,0,4,0,4-5-1,contraataque,Victoria_Visitante
+Apertura_2025,Universitario de Vinto,Aurora,22,7,0,9,47,490,348,13,0,0,2,1,4-5-1,bloque_medio,20,7,3,9,53,504,419,9,1,0,1,0,4-5-1,bloque_medio,Victoria_Visitante
+Apertura_2025,Universitario de Vinto,Real Tomayapo,20,8,0,4,56,509,434,18,1,0,1,1,4-4-2,bloque_medio,16,5,1,9,44,602,493,14,1,0,2,0,4-3-3,directo,Victoria_Visitante
+Apertura_2025,Universitario de Vinto,Oriente Petrolero,17,8,0,5,54,512,349,8,0,0,4,1,4-5-1,bloque_medio,13,5,1,6,46,399,309,4,2,0,3,0,3-4-3,posesion,Victoria_Visitante
+Apertura_2025,Universitario de Vinto,Real Oruro,14,4,1,5,54,533,445,13,2,0,3,1,4-5-1,bloque_medio,11,5,2,6,46,389,324,12,1,0,4,0,4-3-3,directo,Victoria_Visitante
+Apertura_2025,Universitario de Vinto,ABB,16,5,2,4,50,410,350,8,0,0,3,1,5-3-2,bloque_medio,10,4,2,4,50,467,413,9,2,0,2,0,5-3-2,bloque_medio,Empate
+Apertura_2025,Universitario de Vinto,Jorge Wilstermann,17,9,1,4,54,452,348,10,2,0,5,1,5-3-2,bloque_medio,17,7,3,4,46,438,380,14,1,0,3,0,4-5-1,bloque_medio,Victoria_Visitante
+Apertura_2025,ABB,Always Ready,16,6,0,6,48,449,357,13,2,0,3,1,4-4-2,bloque_medio,21,6,3,7,52,522,396,6,1,0,4,0,3-4-3,ofensivo,Victoria_Visitante
+Apertura_2025,ABB,Bolivar,15,7,0,5,47,510,412,10,3,0,2,1,5-3-2,bloque_medio,20,8,3,6,53,575,429,12,2,0,4,0,4-3-3,posesion,Victoria_Visitante
+Apertura_2025,ABB,The Strongest,13,5,0,6,52,449,322,11,2,0,4,1,4-5-1,bloque_medio,19,9,5,4,48,461,318,10,3,0,4,0,4-4-2,presion_alta,Victoria_Visitante
+Apertura_2025,ABB,San Antonio Bulo Bulo,17,6,0,6,50,461,326,10,2,0,4,1,5-3-2,bloque_medio,15,5,2,7,50,500,350,12,2,1,2,0,5-3-2,directo,Victoria_Visitante
+Apertura_2025,ABB,Blooming,18,6,0,5,45,435,340,14,2,0,3,1,5-3-2,bloque_medio,15,5,1,4,55,522,450,12,2,0,3,0,3-4-3,posesion,Victoria_Visitante
+Apertura_2025,ABB,Independiente Petrolero,16,6,8,6,46,423,329,11,2,0,3,1,4-4-2,bloque_medio,19,6,1,7,54,460,392,9,1,0,3,0,4-4-2,presion_alta,Victoria_Local
+Apertura_2025,ABB,Nacional Potosi,18,9,2,2,50,424,353,13,2,0,2,1,5-3-2,bloque_medio,15,5,5,10,50,459,397,13,2,0,3,0,3-5-2,presion_alta,Victoria_Visitante
+Apertura_2025,ABB,Guabira,16,5,1,6,52,479,342,12,1,0,3,1,4-4-2,bloque_medio,14,6,3,7,48,454,373,9,1,1,2,0,4-4-2,directo,Victoria_Visitante
+Apertura_2025,ABB,GV San Jose,18,8,1,3,54,497,437,9,1,0,3,1,4-4-2,bloque_medio,21,9,3,6,46,475,324,6,0,0,5,0,4-5-1,contraataque,Victoria_Visitante
+Apertura_2025,ABB,Aurora,11,3,1,5,50,436,378,10,2,0,4,1,5-3-2,bloque_medio,21,6,5,5,50,446,380,7,0,0,3,0,4-5-1,bloque_medio,Victoria_Visitante
+Apertura_2025,ABB,Real Tomayapo,14,6,1,2,53,512,353,15,0,0,5,1,5-3-2,bloque_medio,19,7,2,5,47,358,320,5,1,1,2,0,5-3-2,directo,Victoria_Visitante
+Apertura_2025,ABB,Oriente Petrolero,14,5,5,5,49,505,430,12,1,0,5,1,4-5-1,bloque_medio,19,6,4,6,51,394,322,11,2,0,3,0,4-3-3,posesion,Victoria_Local
+Apertura_2025,ABB,Real Oruro,12,6,2,7,47,463,318,12,2,0,1,1,5-3-2,bloque_medio,18,9,0,8,53,408,357,9,3,0,1,0,4-3-3,directo,Victoria_Local
+Apertura_2025,ABB,Universitario de Vinto,16,6,1,5,58,397,356,10,0,0,3,1,4-5-1,bloque_medio,10,4,2,5,42,371,286,15,2,0,2,0,4-4-2,bloque_medio,Victoria_Visitante
+Apertura_2025,ABB,Jorge Wilstermann,13,6,1,7,56,461,378,9,1,1,3,1,4-4-2,bloque_medio,16,8,7,6,44,481,380,8,2,0,1,0,5-3-2,bloque_medio,Victoria_Visitante
+Apertura_2025,Jorge Wilstermann,Always Ready,16,4,1,6,51,503,389,11,0,1,6,1,4-5-1,bloque_medio,18,5,1,7,49,496,348,7,2,0,3,0,4-2-4,ofensivo,Empate
+Apertura_2025,Jorge Wilstermann,Bolivar,17,7,0,3,48,467,357,11,1,0,3,1,5-3-2,bloque_medio,20,8,4,5,52,475,330,12,0,0,3,0,3-4-3,posesion,Victoria_Visitante
+Apertura_2025,Jorge Wilstermann,The Strongest,17,6,1,5,57,441,326,7,3,0,3,1,4-4-2,bloque_medio,17,6,2,4,43,452,373,11,2,0,5,0,4-3-3,presion_alta,Victoria_Visitante
+Apertura_2025,Jorge Wilstermann,San Antonio Bulo Bulo,16,8,1,7,56,440,358,13,2,0,3,1,4-5-1,bloque_medio,25,9,1,6,44,436,345,15,2,0,1,0,5-3-2,directo,Empate
+Apertura_2025,Jorge Wilstermann,Blooming,16,7,3,8,50,468,396,11,1,0,2,1,4-5-1,bloque_medio,19,7,3,6,50,494,390,10,3,0,2,0,4-2-3-1,posesion,Empate
+Apertura_2025,Jorge Wilstermann,Independiente Petrolero,16,6,0,6,49,534,476,11,1,0,3,1,4-5-1,bloque_medio,15,4,2,7,51,520,419,9,1,0,4,0,4-3-3,presion_alta,Victoria_Visitante
+Apertura_2025,Jorge Wilstermann,Nacional Potosi,19,6,2,5,55,496,383,7,3,0,4,1,5-3-2,bloque_medio,17,8,2,8,45,490,341,11,2,0,1,0,3-5-2,presion_alta,Empate
+Apertura_2025,Jorge Wilstermann,Guabira,19,8,1,4,54,426,348,13,1,0,0,1,5-3-2,bloque_medio,14,7,1,6,46,388,330,12,2,0,1,0,4-3-3,directo,Empate
+Apertura_2025,Jorge Wilstermann,GV San Jose,18,6,1,6,55,522,405,11,1,0,3,1,4-4-2,bloque_medio,18,7,0,6,45,493,426,7,0,0,2,0,4-5-1,contraataque,Victoria_Local
+Apertura_2025,Jorge Wilstermann,Aurora,20,8,1,4,58,471,381,9,1,0,4,1,4-4-2,bloque_medio,22,9,3,5,42,417,328,15,1,0,2,0,4-4-2,bloque_medio,Victoria_Visitante
+Apertura_2025,Jorge Wilstermann,Real Tomayapo,13,6,1,6,55,419,370,14,1,0,4,1,5-3-2,bloque_medio,15,6,1,6,45,494,382,12,1,0,2,0,4-3-3,directo,Empate
+Apertura_2025,Jorge Wilstermann,Oriente Petrolero,11,5,0,6,48,451,358,6,0,0,5,1,4-4-2,bloque_medio,17,8,2,7,52,442,392,8,1,0,2,0,3-4-3,posesion,Victoria_Visitante
+Apertura_2025,Jorge Wilstermann,Real Oruro,17,5,3,8,60,537,384,9,1,0,4,1,5-3-2,bloque_medio,16,7,0,6,40,437,372,9,2,1,3,0,4-3-3,directo,Victoria_Local
+Apertura_2025,Jorge Wilstermann,Universitario de Vinto,17,6,4,1,53,539,482,15,1,0,4,1,4-5-1,bloque_medio,21,11,2,2,47,494,437,13,3,0,0,0,4-5-1,bloque_medio,Victoria_Local
+Apertura_2025,Jorge Wilstermann,ABB,19,9,1,4,58,531,436,7,0,0,3,1,4-5-1,bloque_medio,14,5,0,5,42,448,366,9,1,0,4,0,4-5-1,bloque_medio,Victoria_Local

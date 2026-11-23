@@ -25,6 +25,14 @@
             </div>
         @endif
 
+        @if(session('error'))
+            <div class="alert alert-danger alert-dismissible fade show border-0 mb-4" role="alert"
+                 style="background:rgba(220,38,38,0.1);border-left:3px solid #dc2626 !important;color:#fca5a5;">
+                <i class="bi bi-exclamation-triangle-fill me-2"></i>{{ session('error') }}
+                <button type="button" class="btn-close" data-bs-dismiss="alert" style="filter:invert(1);opacity:0.5;"></button>
+            </div>
+        @endif
+
         {{-- HEADER DE TABLA --}}
         <div class="d-flex align-items-center justify-content-between mb-3 flex-wrap gap-2">
             <div>
@@ -155,7 +163,10 @@
                                                         <small class="text-muted d-block mt-2 text-center">Descargará un ZIP con Excel + carpeta de fotos</small>
                                                     </div>
                                                     <div class="mt-3">
-                                                        <button type="button" class="btn-modal-pri w-100" style="background:#2563eb; justify-content:center;" data-bs-toggle="modal" data-bs-target="#modalImportar{{ $e->id }}">
+                                                        <button type="button" class="btn-modal-pri w-100" style="background:#2563eb; justify-content:center;"
+                                                                data-bs-toggle="modal"
+                                                                data-bs-target="#modalImportar{{ $e->id }}"
+                                                                data-bs-dismiss="modal">
                                                             <i class="bi bi-upload me-2"></i> Importar Plantilla
                                                         </button>
                                                     </div>
@@ -329,6 +340,9 @@
 
                         {{-- ══════════════════════════════════════════
                              MODAL IMPORTAR PLANTILLA
+                             CORRECCIÓN: IDs agregados a los inputs
+                             (excelFile{{ $e->id }}, zipFile{{ $e->id }},
+                              btnImportar{{ $e->id }})
                         ══════════════════════════════════════════ --}}
                         <div class="modal fade" id="modalImportar{{ $e->id }}" tabindex="-1" aria-hidden="true">
                             <div class="modal-dialog modal-dialog-centered">
@@ -336,7 +350,7 @@
                                     <div class="modal-header-custom" style="background:rgba(37,99,235,0.08);border-bottom-color:rgba(37,99,235,0.2);">
                                         <div style="display:flex;align-items:center;gap:10px;">
                                             <i class="bi bi-upload" style="color:#60a5fa;"></i>
-                                            <span style="font-weight:600;color:#f0f0eb;">Importar Plantilla - {{ $e->nombre }}</span>
+                                            <span style="font-weight:600;color:#f0f0eb;">Importar Plantilla — {{ $e->nombre }}</span>
                                         </div>
                                         <button type="button" class="modal-close-btn" data-bs-dismiss="modal">
                                             <i class="bi bi-x-lg"></i>
@@ -354,18 +368,35 @@
                                                 </ol>
                                             </div>
 
-                                            <div class="mb-3">
-                                                <label class="form-label-custom">Archivo Excel (.xlsx) <span class="text-danger">*</span></label>
-                                                <input type="file" name="excel" class="form-input-custom" accept=".xlsx,.xls" required>
+                                            <div class="mb-3 mt-3">
+                                                <label class="form-label-custom">
+                                                    Archivo Excel (.xlsx) <span class="text-danger">*</span>
+                                                </label>
+                                                {{-- ✅ FIX: id="excelFile{{ $e->id }}" agregado --}}
+                                                <input type="file"
+                                                       name="excel"
+                                                       id="excelFile{{ $e->id }}"
+                                                       class="form-input-custom"
+                                                       accept=".xlsx,.xls"
+                                                       required>
                                                 <div class="small text-muted mt-1">Hoja "JUGADORES" llena</div>
                                             </div>
+
                                             <div class="mb-3">
                                                 <label class="form-label-custom">Archivo ZIP con fotos (opcional)</label>
-                                                <input type="file" name="fotos" class="form-input-custom" accept=".zip">
+                                                {{-- ✅ FIX: id="zipFile{{ $e->id }}" agregado --}}
+                                                <input type="file"
+                                                       name="fotos"
+                                                       id="zipFile{{ $e->id }}"
+                                                       class="form-input-custom"
+                                                       accept=".zip">
                                                 <div class="small text-muted mt-1">Carpeta "fotos/" dentro del ZIP</div>
                                             </div>
+
                                             <div class="form-check">
-                                                <input class="form-check-input" type="checkbox" name="sobreescribir" id="sobreescribir{{ $e->id }}" value="1" style="background:#1e1e1e; border-color:rgba(255,255,255,0.1);">
+                                                <input class="form-check-input" type="checkbox" name="sobreescribir"
+                                                       id="sobreescribir{{ $e->id }}" value="1"
+                                                       style="background:#1e1e1e; border-color:rgba(255,255,255,0.1);">
                                                 <label class="form-check-label" style="color:#a0a09a;" for="sobreescribir{{ $e->id }}">
                                                     Sobreescribir jugadores existentes con los mismos nombres
                                                 </label>
@@ -373,7 +404,11 @@
                                         </div>
                                         <div class="modal-footer-custom">
                                             <button type="button" class="btn-modal-sec" data-bs-dismiss="modal">Cancelar</button>
-                                            <button type="submit" class="btn-modal-pri" style="background:#2563eb;">
+                                            {{-- ✅ FIX: id="btnImportar{{ $e->id }}" agregado --}}
+                                            <button type="submit"
+                                                    id="btnImportar{{ $e->id }}"
+                                                    class="btn-modal-pri"
+                                                    style="background:#2563eb;">
                                                 <i class="bi bi-upload me-2"></i> Importar
                                             </button>
                                         </div>
@@ -649,30 +684,22 @@
             border: 1px solid rgba(255,255,255,0.06);
             align-items: center;
         }
-        .player-avatar {
-            flex-shrink: 0;
-        }
+        .player-avatar { flex-shrink: 0; }
         .player-avatar-img {
-            width: 42px;
-            height: 42px;
+            width: 42px; height: 42px;
             border-radius: 50%;
             object-fit: cover;
             border: 2px solid #2e7d32;
         }
         .player-avatar-placeholder {
-            width: 42px;
-            height: 42px;
+            width: 42px; height: 42px;
             border-radius: 50%;
             background: #2e7d32;
             color: #fff;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+            display: flex; align-items: center; justify-content: center;
             font-weight: 700;
         }
-        .player-info {
-            min-width: 0;
-        }
+        .player-info { min-width: 0; }
         .player-name {
             font-weight: 600;
             font-size: 0.9rem;
@@ -681,10 +708,7 @@
             overflow: hidden;
             text-overflow: ellipsis;
         }
-        .player-position {
-            font-size: 0.75rem;
-            color: #a0a09a;
-        }
+        .player-position { font-size: 0.75rem; color: #a0a09a; }
 
         /* Formularios */
         .form-label-custom {
@@ -713,9 +737,7 @@
             box-shadow: 0 0 0 3px rgba(26,122,60,0.2);
         }
         .form-input-custom::placeholder { color: #3a3a3a; }
-        .form-input-custom[type="file"] {
-            padding: 0.4rem 0.85rem;
-        }
+        .form-input-custom[type="file"] { padding: 0.4rem 0.85rem; }
         .form-input-custom[type="file"]::file-selector-button {
             background: #2e2e2e;
             border: 1px solid rgba(255,255,255,0.1);
@@ -753,6 +775,7 @@
             align-items: center;
             gap: 6px;
             transition: background 0.15s;
+            text-decoration: none;
         }
         .btn-modal-pri:hover { background: #23a352; }
 
@@ -769,9 +792,7 @@
         .swal2-cancel  { background: #2e2e2e !important; border-radius: 8px !important; color: #a0a09a !important; }
 
         /* Paginación personalizada */
-        .pagination {
-            justify-content: center;
-        }
+        .pagination { justify-content: center; }
         .pagination .page-link {
             background: #1e1e1e;
             border-color: rgba(255,255,255,0.1);
@@ -794,9 +815,9 @@
     <script>
         // Eliminar equipo con confirmación
         document.querySelectorAll('.delete-btn').forEach(btn => {
-            btn.addEventListener('click', function() {
-                const form = this.closest('form');
-                const row = this.closest('tr');
+            btn.addEventListener('click', function () {
+                const form   = this.closest('form');
+                const row    = this.closest('tr');
                 const nombre = row.querySelector('td:nth-child(3) span')?.innerText || 'este equipo';
                 Swal.fire({
                     title: '¿Eliminar equipo?',
@@ -811,7 +832,13 @@
                     cancelButtonColor: '#2e2e2e',
                 }).then(result => {
                     if (result.isConfirmed) {
-                        Swal.fire({ title: 'Procesando...', text: 'Eliminando equipo', allowOutsideClick: false, background: '#161616', didOpen: () => Swal.showLoading() });
+                        Swal.fire({
+                            title: 'Procesando...',
+                            text: 'Eliminando equipo',
+                            allowOutsideClick: false,
+                            background: '#161616',
+                            didOpen: () => Swal.showLoading()
+                        });
                         form.submit();
                     }
                 });
@@ -821,30 +848,24 @@
         // Reabrir modal de creación si hubo errores de validación
         @if ($errors->any())
             document.addEventListener('DOMContentLoaded', function () {
-                let modal = new bootstrap.Modal(document.getElementById('modalCreateEquipo'));
-                modal.show();
+                new bootstrap.Modal(document.getElementById('modalCreateEquipo')).show();
             });
         @endif
 
         // Filtro federación → división
         function filtrarDivisionesPorFederacion(fedSelect) {
-            const federacionId = fedSelect.value;
-            const container = fedSelect.closest('.modal-content') || document;
+            const federacionId   = fedSelect.value;
+            const container      = fedSelect.closest('.modal-content') || document;
             const divisionSelect = container.querySelector('.select-division');
             if (!divisionSelect) return;
             const currentValue = divisionSelect.value;
             Array.from(divisionSelect.options).forEach(opt => {
-                if (!opt.value) {
-                    opt.hidden = false;
-                    opt.disabled = false;
-                    return;
-                }
+                if (!opt.value) { opt.hidden = false; opt.disabled = false; return; }
                 const optFed = opt.getAttribute('data-federacion');
                 if (!federacionId) {
-                    opt.hidden = true;
-                    opt.disabled = true;
+                    opt.hidden = true; opt.disabled = true;
                 } else {
-                    opt.hidden = optFed !== federacionId;
+                    opt.hidden   = optFed !== federacionId;
                     opt.disabled = optFed !== federacionId;
                 }
             });
@@ -859,50 +880,83 @@
             });
         });
 
-        // Validación de importación con SweetAlert
+        // ✅ Validación + confirmación de importación (IDs corregidos)
         @foreach($equipos as $e)
-        const form{{ $e->id }} = document.getElementById('formImportar{{ $e->id }}');
-        if (form{{ $e->id }}) {
-            form{{ $e->id }}.addEventListener('submit', function(e) {
+        (function () {
+            const form = document.getElementById('formImportar{{ $e->id }}');
+            if (!form) return;
+
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+
                 const excelFile = document.getElementById('excelFile{{ $e->id }}');
+                const zipFile   = document.getElementById('zipFile{{ $e->id }}');
+                const btnImport = document.getElementById('btnImportar{{ $e->id }}');
+
+                // Validar Excel
                 if (!excelFile || !excelFile.files.length) {
-                    e.preventDefault();
-                    Swal.fire({ icon: 'error', title: 'Archivo requerido', text: 'Selecciona un archivo Excel', background: '#161616', color: '#f0f0eb' });
+                    Swal.fire({
+                        icon: 'error',
+                        title: 'Archivo requerido',
+                        text: 'Selecciona un archivo Excel (.xlsx o .xls)',
+                        background: '#161616',
+                        color: '#f0f0eb',
+                        confirmButtonColor: '#2563eb'
+                    });
                     return;
                 }
+
                 const fileName = excelFile.files[0].name.toLowerCase();
                 if (!fileName.endsWith('.xlsx') && !fileName.endsWith('.xls')) {
-                    e.preventDefault();
-                    Swal.fire({ icon: 'error', title: 'Formato incorrecto', text: 'El archivo debe ser Excel (.xlsx o .xls)', background: '#161616', color: '#f0f0eb' });
+                    Swal.fire({
+                        icon: 'error',
+                        title: 'Formato incorrecto',
+                        text: 'El archivo debe ser Excel (.xlsx o .xls)',
+                        background: '#161616',
+                        color: '#f0f0eb',
+                        confirmButtonColor: '#2563eb'
+                    });
                     return;
                 }
-                const zipFile = document.getElementById('zipFile{{ $e->id }}');
-                if (zipFile && zipFile.files.length > 0 && !zipFile.files[0].name.toLowerCase().endsWith('.zip')) {
-                    e.preventDefault();
-                    Swal.fire({ icon: 'error', title: 'Formato ZIP incorrecto', text: 'El archivo de fotos debe ser un ZIP', background: '#161616', color: '#f0f0eb' });
-                    return;
+
+                // Validar ZIP (opcional)
+                if (zipFile && zipFile.files.length > 0) {
+                    if (!zipFile.files[0].name.toLowerCase().endsWith('.zip')) {
+                        Swal.fire({
+                            icon: 'error',
+                            title: 'Formato ZIP incorrecto',
+                            text: 'El archivo de fotos debe ser un ZIP',
+                            background: '#161616',
+                            color: '#f0f0eb',
+                            confirmButtonColor: '#2563eb'
+                        });
+                        return;
+                    }
                 }
-                e.preventDefault();
+
+                // Confirmación final
                 Swal.fire({
                     title: '¿Importar plantilla?',
-                    html: `Se importarán los jugadores al equipo <strong>{{ $e->nombre }}</strong><br><small>Asegúrate de que los tipos de jugador coincidan con la guía</small>`,
+                    html: `Se importarán los jugadores al equipo <strong>{{ $e->nombre }}</strong><br><small style="color:#a0a09a;">Asegúrate de que los tipos de jugador coincidan con la guía.</small>`,
                     icon: 'question',
                     showCancelButton: true,
                     confirmButtonText: 'Sí, importar',
                     cancelButtonText: 'Cancelar',
                     background: '#161616',
                     color: '#f0f0eb',
-                    confirmButtonColor: '#3085d6',
+                    confirmButtonColor: '#2563eb',
                     cancelButtonColor: '#2e2e2e',
-                }).then((result) => {
+                }).then(result => {
                     if (result.isConfirmed) {
-                        const btn = document.getElementById('btnImportar{{ $e->id }}');
-                        if (btn) { btn.innerHTML = '<i class="bi bi-hourglass-split me-2"></i> Procesando...'; btn.disabled = true; }
-                        form{{ $e->id }}.submit();
+                        if (btnImport) {
+                            btnImport.innerHTML = '<i class="bi bi-hourglass-split me-2"></i> Procesando...';
+                            btnImport.disabled  = true;
+                        }
+                        form.submit();
                     }
                 });
             });
-        }
+        })();
         @endforeach
     </script>
     @endpush
