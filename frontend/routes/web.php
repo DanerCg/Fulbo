@@ -75,6 +75,9 @@ Route::middleware(['auth'])->group(function () {
     Route::resource('user', UserController::class);
     Route::resource('role', RoleController::class);
 
+    // ---------------------- PLATAFORMA QA (AUTOMATIZACIÓN DE PRUEBAS) ----------------------
+    Route::view('/qa', 'qa.index')->name('qa.index');
+
     Route::resource('tacticas-predefinidas', TacticasPredefinidasController::class)
         ->parameters(['tacticas-predefinidas' => 'tactica']);
 

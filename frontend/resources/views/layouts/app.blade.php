@@ -486,6 +486,12 @@
 
         <hr class="sidebar-divider">
 
+                {{-- CALIDAD --}}
+        <div class="sidebar-section">Calidad</div>
+        <a class="sidebar-link {{ request()->routeIs('qa.*') ? 'active' : '' }}" href="{{ route('qa.index') }}">
+            <i class="bi bi-bug-fill"></i> QA Automatizado
+        </a>
+
 
     </aside>
     @endauth
